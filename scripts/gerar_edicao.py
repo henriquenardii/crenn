@@ -355,6 +355,22 @@ def _plantao(u, img_base):
             + _fontes(u, "#ffffff") + '</td></tr></table></td></tr>')
 
 
+def _estreia(img_base):
+    """Bloco de demonstração do plantão, usado só na edição de estreia (não é notícia)."""
+    return (f'<tr><td style="padding:14px 20px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'bgcolor="#200406" style="background:#200406;border:2px solid #ff3b30"><tr><td style="padding:16px 18px">'
+            f'<div style="{LED}font-size:19px;letter-spacing:1px;color:#ff3b30;border-bottom:1px solid #6e1418;padding-bottom:10px">'
+            f'● ESTREIA · CONHEÇA O PLANTÃO CRENN</div>'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:14px 0 4px">'
+            f'<img src="{img_base}plantao.gif" width="240" height="210" alt="O Cre em pixel art leva um susto e a cabeça explode" '
+            f'style="display:block;width:240px;max-width:100%;height:auto;border:2px solid #6e1418"></td></tr>'
+            f'<tr><td align="center" style="{LED}font-size:11px;letter-spacing:1px;color:#ffb3ad;padding-bottom:8px">CRE AO VIVO · DEMONSTRAÇÃO</td></tr></table>'
+            f'<p style="margin:6px 0 0;{TXT}font-size:15px;line-height:1.6;color:#ffe1de">Quando acontecer algo realmente grande '
+            f'(a queda de um governo, uma decisão histórica, um choque na economia), o CreNN abre com este plantão vermelho e o Cre reage '
+            f'ao vivo. Hoje não teve nada desse tamanho: isto é só uma demonstração para a estreia. Para tragédias, ele não explode, '
+            f'só leva um susto.</p></td></tr></table></td></tr>')
+
+
 def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
     """compacto: 0 = tudo completo; 1 = histórias 'baixa' resumidas; 2 = também as 'media'."""
     site = site_url.rstrip("/") + "/" if site_url else ""
@@ -395,6 +411,8 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
                  f'Abrir a edição no site &rarr;</a></td></tr>')
     if urg:
         L.append(_plantao(urg, img_base))
+    elif img_base and "8 de dezembro de 2026" in ed.get("edicao", ""):
+        L.append(_estreia(img_base))  # só na edição de estreia: demonstração do plantão
     L.append(_secao("BRASIL E MUNDO"))
     for i, h in enumerate(mundo):
         L.append(_cartao(h, modo(h), manchete=(i == 0 and not urg)))
