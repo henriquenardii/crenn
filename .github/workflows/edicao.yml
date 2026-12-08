@@ -1,0 +1,63 @@
+name: Edição das 7h
+
+on:
+  schedule:
+    - cron: "45 8 * * *"   # 05:45 em Brasília (o GitHub usa UTC). O e-mail sai às 7h.
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "normal = agenda o envio | teste = só a prévia para você | sem-ia = testa e-mail e site sem gastar com o Claude"
+        type: choice
+        options: [teste, normal, sem-ia]
+        default: teste
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: crenn-edicao
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Gerar edição, atualizar o site e agendar o e-mail
+        env:
+          MODO: ${{ github.event_name == 'schedule' && 'normal' || inputs.modo }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
+          EMAIL_PREVIA: ${{ vars.EMAIL_PREVIA }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          MODELO: ${{ vars.MODELO }}
+        run: python scripts/gerar_edicao.py
+      - name: Guardar a edição no repositório
+        run: |
+          git config user.name "CreNN bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Edição $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  publicar:
+    needs: gerar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
