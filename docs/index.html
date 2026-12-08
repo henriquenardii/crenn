@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreNN · Tá na pauta, tá no CreNN</title>
+<meta name="description" content="Política do Brasil, do mundo e de Goiás explicada todo dia às 7h, no site e no e-mail.">
+<meta property="og:title" content="CreNN · Tá na pauta, tá no CreNN">
+<meta property="og:description" content="Política do Brasil, do mundo e de Goiás explicada todo dia às 7h.">
+<link rel="alternate" type="application/rss+xml" title="CreNN" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@500;700;900&family=Libre+Franklin:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE everyday: o jornal pessoal do Cre, sério no conteúdo, vivo no visual
+   IDEA um painel de cotações em LED de bolsa, com pontos acesos em laranja e azul sobre azul-marinho
+   PICTURE letreiro de manchetes correndo no topo + nome em LED + painel das 4 editorias como um quadro de cotações
+   COLOUR azul-noite #061331, laranja LED #ff8a1f, âmbar #ffc24a, azul LED #7fb4ff, branco-azulado #e2ecff
+   TYPE Doto (matriz de pontos) para nome, números e rótulos; Libre Franklin para ler
+   LAYOUT letreiro, cabeçalho, painel em 4 colunas (rola de lado no celular), manchete, lista, agenda */
+:root{color-scheme:dark;--bg:#061331;--deep:#030b1f;--card:#0c2152;--card2:#13306e;--f1:#0d2659;--f2:#081a42;--halo:#12357c;--dotc:rgba(127,180,255,.07);--ink:#e2ecff;--ink2:#d3def3;--mute:#93a8cc;--rule:#1d3670;--alta:#ff8a1f;--amb:#ffc24a;--media:#7fb4ff;--baixa:#8193b3;--ga:255,138,31;--gm:127,180,255;--gb:255,194,74;--on:#1a0a00}
+:root[data-pal=terminal]{--bg:#03130b;--deep:#010a05;--card:#072315;--card2:#0c3520;--f1:#0a2e1a;--f2:#041a0e;--halo:#0d4a26;--dotc:rgba(80,255,150,.07);--ink:#dcffe9;--ink2:#c2ecd2;--mute:#86b99a;--rule:#15402a;--alta:#3dff8f;--amb:#ffd04a;--media:#7ae0ff;--baixa:#6f9c82;--ga:61,255,143;--gm:122,224,255;--gb:255,208,74;--on:#012010}
+:root[data-pal=ambar]{--bg:#140c03;--deep:#0a0601;--card:#241605;--card2:#352108;--f1:#2b1a06;--f2:#170e02;--halo:#4a2a06;--dotc:rgba(255,176,0,.07);--ink:#fff1dc;--ink2:#f0dcbf;--mute:#c2a680;--rule:#3e2a0e;--alta:#ffb000;--amb:#ffe08a;--media:#4fd8e6;--baixa:#a08a68;--ga:255,176,0;--gm:79,216,230;--gb:255,224,138;--on:#201200}
+:root[data-pal=plantao]{--bg:#0d0606;--deep:#070303;--card:#1c0c0c;--card2:#2c1212;--f1:#251010;--f2:#140707;--halo:#4a1010;--dotc:rgba(255,80,80,.07);--ink:#ffe9e6;--ink2:#f0d4d0;--mute:#c09a96;--rule:#3d1a1a;--alta:#ff3b30;--amb:#ffffff;--media:#ffb3a8;--baixa:#9a7c78;--ga:255,59,48;--gm:255,179,168;--gb:255,255,255;--on:#ffffff}
+:root[data-pal=oceano]{--bg:#021619;--deep:#010c0e;--card:#06272c;--card2:#0a3940;--f1:#083036;--f2:#031b1f;--halo:#0a4a52;--dotc:rgba(0,229,255,.07);--ink:#dcfbff;--ink2:#c2e9ee;--mute:#86b5bb;--rule:#11424a;--alta:#ff5d8f;--amb:#00e5ff;--media:#7dffcf;--baixa:#6f9da3;--ga:255,93,143;--gm:125,255,207;--gb:0,229,255;--on:#2a0010}
+:root{--glow:0 0 6px rgba(var(--ga),.55),0 0 18px rgba(var(--ga),.25);--glowm:0 0 8px rgba(var(--gm),.55),0 0 22px rgba(var(--gm),.22);--glowb:0 0 8px rgba(var(--gb),.45)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip;background:radial-gradient(ellipse 90% 60% at 70% -10%,var(--halo) 0%,transparent 60%),radial-gradient(circle,var(--dotc) 1px,transparent 1.4px) 0 0/6px 6px,var(--bg);transition:background-color .4s}
+.dot{font-family:Doto,"Courier New",monospace;font-weight:900;letter-spacing:.02em}
+h1,h2,h3{font-weight:800;letter-spacing:-.01em;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(22px,3.2vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.fl{display:inline-block;width:21px;height:14px;vertical-align:-2px;border-radius:1px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.tick{overflow:hidden;background:var(--deep);border-bottom:1px solid var(--rule);white-space:nowrap;position:relative}
+.tick::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--deep),transparent 6%,transparent 94%,var(--deep))}
+.trail{display:inline-flex;gap:44px;padding:10px 0;animation:run var(--dur,90s) linear infinite}
+.tick:hover .trail{animation-play-state:paused}
+.ti{display:inline-flex;align-items:center;gap:8px;font-size:17px}
+.ti .dot{font-size:19px}
+.ti.alta .dot{color:var(--alta);text-shadow:var(--glow)}
+.ti.media .dot{color:var(--media);text-shadow:var(--glowm)}
+.ti.baixa .dot{color:var(--baixa)}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-label="Letreiro de manchetes"><div class="trail" id="tick"><span class="ti"><span class="dot">CARREGANDO EDIÇÃO…</span></span></div></div>
+
+<style>
+.mast{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-bottom:16px;border-bottom:2px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:clamp(16px,2.6vw,30px)}
+.radar{position:relative;width:clamp(96px,13vw,150px);aspect-ratio:1;flex:none;border-radius:50%;background:var(--deep);box-shadow:inset 0 0 0 2px var(--rule),0 0 24px rgba(var(--gm),.18)}
+.radar .sw{position:absolute;inset:7%;border-radius:50%;background:conic-gradient(from 0deg,rgba(var(--gm),.55),rgba(var(--gm),0) 28%,transparent);animation:spin 3s linear infinite}
+.radar .in{position:absolute;inset:26%;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(var(--gm),.28)}
+.radar .rd{position:absolute;width:3.8%;aspect-ratio:1;border-radius:50%;background:var(--media);box-shadow:0 0 6px var(--media);opacity:.2;animation:tk 3s linear infinite}
+.radar .pg{position:absolute;left:66%;top:26%;width:6%;aspect-ratio:1;border-radius:50%;background:var(--alta);box-shadow:0 0 10px var(--alta);animation:pg 3s ease-out infinite}
+.radar .c{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(26px,3.6vw,42px);color:var(--ink);text-shadow:0 0 10px rgba(var(--gm),.7)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tk{0%,100%{opacity:.2}10%{opacity:1}}
+@keyframes pg{0%,70%{opacity:0;transform:scale(.4)}75%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.8)}}
+.name{font-size:clamp(48px,8vw,96px);line-height:.9;color:var(--alta);margin:0;position:relative;padding:4px 0;animation:on 1.4s steps(1) 1}
+.name .a{animation:br 3s ease-in-out infinite}
+.name .b{color:var(--media);animation:brb 3s ease-in-out 1.5s infinite;text-shadow:var(--glowm)}
+.name .f{display:inline-block;animation:fk 4.2s steps(1) infinite}
+.name .sw{position:absolute;top:0;bottom:0;left:0;width:18%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.16),transparent);transform:skewX(-18deg);animation:sw 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes br{0%,100%{text-shadow:0 0 6px rgba(var(--ga),.55),0 0 18px rgba(var(--ga),.25)}50%{text-shadow:0 0 10px rgba(var(--ga),.9),0 0 34px rgba(var(--ga),.5)}}
+@keyframes brb{0%,100%{text-shadow:0 0 6px rgba(var(--gm),.5),0 0 18px rgba(var(--gm),.2)}50%{text-shadow:0 0 10px rgba(var(--gm),.9),0 0 34px rgba(var(--gm),.45)}}
+@keyframes fk{0%,86%,100%{opacity:1}87%{opacity:.15}89%{opacity:1}91%{opacity:.3}93%{opacity:1}}
+@keyframes sw{0%{transform:translateX(-150%) skewX(-18deg)}60%,100%{transform:translateX(650%) skewX(-18deg)}}
+.sub{font-size:15px;color:var(--mute);margin-top:6px}
+.slogan{font-size:clamp(18px,2.2vw,24px);color:var(--amb);text-shadow:var(--glowb);margin-top:12px;min-height:1.3em;transition:opacity .45s}
+.slogan.off{opacity:0}
+.ti.vin .dot{color:var(--amb);text-shadow:var(--glowb)}
+@keyframes on{0%{opacity:.15}12%{opacity:1}18%{opacity:.3}26%{opacity:1}}
+.meta{text-align:right;font-size:14px;color:var(--mute)}
+.pals{display:flex;gap:8px;justify-content:flex-end;align-items:center;margin-bottom:10px;font-size:13px}
+.pals button{width:30px;height:30px;border-radius:50%;border:2px solid var(--rule);cursor:pointer;padding:0;position:relative}
+.pals button::after{content:"";position:absolute;inset:-7px}
+.pals button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--bg),0 0 10px rgba(var(--ga),.6)}
+.pals button:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+@media(max-width:700px){.pals{justify-content:flex-start}}
+.meta .dot{display:block;font-size:22px;color:var(--amb);text-shadow:var(--glowb)}
+.hello{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 28px;align-items:baseline;margin-top:20px}
+.hi{font-size:clamp(28px,3.4vw,38px);color:var(--ink);white-space:nowrap}
+.lede{font-size:clamp(17px,1.8vw,19px);line-height:1.6;max-width:74ch;margin:0}
+@media(max-width:700px){.hello{grid-template-columns:minmax(0,1fr)}.meta{text-align:left}}
+</style>
+<header class="band" style="padding-bottom:0">
+ <div class="wrap">
+  <div class="mast">
+   <div class="brand"><div class="radar" aria-hidden="true"><div class="sw"></div><div class="in"></div><div id="ring"></div><span class="pg"></span><div class="c dot">Cre</div></div><div><h1 class="name dot" aria-label="CreNN"><span class="a" aria-hidden="true">CR<span class="f">E</span></span><span class="b" aria-hidden="true">NN</span></h1><div class="slogan dot" id="slogan" aria-live="off">TÁ NA PAUTA, TÁ NO CRENN.</div><div class="sub">O jornal do Cremosinho · política do Brasil e do mundo</div></div></div>
+   <div class="meta"><div class="pals" id="pals" role="group" aria-label="Cores do painel"></div><span class="dot" id="num">EDIÇÃO —</span><div id="edicao">Carregando a edição…</div><div id="atual"></div><a class="cta" href="#assinar">Receba às 7h por e-mail</a></div>
+  </div>
+  <div class="hello"><div class="hi dot" id="hi"></div><p class="lede" id="resumo"></p></div>
+ </div>
+</header>
+
+<style>
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;margin-bottom:14px}
+.bhead h3{font-size:24px;color:var(--amb)}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);align-items:center}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.col{display:flex;flex-direction:column;gap:6px;background:rgba(3,11,31,.55);border:1px solid var(--rule);padding:12px}
+.col h4{margin:0 0 6px;font-size:15px;font-weight:800;display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.col h4 .n{margin-left:auto;font-size:24px;color:var(--amb);text-shadow:var(--glowb)}
+.ico{width:20px;height:20px;flex:none;color:var(--media)}
+.chip{display:flex;gap:8px;align-items:flex-start;text-decoration:none;font-size:14px;line-height:1.32;padding:8px 9px;background:var(--card);border-left:3px solid var(--baixa);transition:background .2s}
+.chip:hover{background:var(--card2)}
+.chip:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+.chip.alta{border-color:var(--alta);font-weight:700}
+.chip.media{border-color:var(--media)}
+.chip.baixa{color:var(--ink2)}
+.tri{flex:none;font-size:13px;line-height:1.5}
+.alta .tri,.tri.alta{color:var(--alta);text-shadow:var(--glow)}
+.media .tri,.tri.media{color:var(--media)}
+.baixa .tri,.tri.baixa{color:var(--baixa)}
+@media(max-width:960px){.cols{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.col{flex:0 0 min(80vw,300px);scroll-snap-align:start}}
+.front{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,44px);padding:24px;background:linear-gradient(135deg,var(--f1),var(--f2));border:1px solid var(--rule)}
+.kick{font-size:16px;color:var(--alta);text-shadow:var(--glow);margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.front h2{font-size:clamp(28px,3.4vw,42px)}
+.front p{margin:0 0 12px}
+.why{border-left:3px solid var(--alta);padding-left:14px}
+@media(max-width:760px){.front{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--rule);flex-wrap:wrap}
+.tabs button{font-family:inherit;font-size:16px;font-weight:800;min-height:48px;padding:0 20px;background:transparent;color:var(--mute);border:0;border-bottom:3px solid transparent;margin-bottom:-2px;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--alta);text-shadow:0 0 10px rgba(var(--ga),.35)}
+.tabs button:focus-visible{outline:2px solid var(--amb);outline-offset:-2px}
+.quem{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.qc{background:var(--card);border:1px solid var(--rule);padding:14px}
+.qc h4{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--mute)}
+.qc .nm{font-size:19px;font-weight:800;line-height:1.25}
+.qc p{margin:6px 0 0;font-size:14px;color:var(--ink2)}
+.qc ul{margin:6px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:5px}
+.qc li{font-size:13px;background:var(--deep);border:1px solid var(--rule);padding:3px 7px}
+.qc li b{color:var(--amb);font-weight:700}
+</style>
+<nav class="band" style="padding-bottom:0" aria-label="Seções do jornal"><div class="wrap"><div class="tabs" role="tablist" id="tabs">
+<button type="button" role="tab" data-tab="mundo" aria-selected="true">Brasil e mundo</button>
+<button type="button" role="tab" data-tab="goias" aria-selected="false" id="tabGo">Goiás e Goiânia</button>
+</div></div></nav>
+<section class="band" aria-label="Painel da edição">
+ <div class="wrap">
+  <div class="bhead"><h3 class="dot">PAINEL DA EDIÇÃO</h3><div class="key"><span><span class="tri alta">▲</span> Alta</span><span><span class="tri media">▶</span> Média</span><span><span class="tri baixa">▼</span> Baixa</span><span>Toque para ler</span></div></div>
+  <div class="cols" id="board"></div>
+ </div>
+</section>
+<section class="band" style="padding-top:0">
+ <div class="wrap front" id="lead"></div>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);padding:12px 0;z-index:2;border-bottom:1px solid var(--rule)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font-family:inherit;font-size:14px;font-weight:600;min-height:40px;padding:0 14px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.seg button[aria-pressed=true]{background:var(--alta);color:var(--on);border-color:var(--alta);box-shadow:var(--glow)}
+.seg button:focus-visible{outline:2px solid var(--amb);outline-offset:1px}
+.count{font-size:18px;color:var(--amb);margin-left:auto}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-top:16px}
+.story{padding:20px;background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--baixa)}
+.story.alta{border-top-color:var(--alta)}.story.media{border-top-color:var(--media)}
+.story .tag{font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px;color:var(--mute)}
+.lvl{font-size:16px}
+.lvl.alta{color:var(--alta);text-shadow:var(--glow)}.lvl.media{color:var(--media)}.lvl.baixa{color:var(--baixa)}
+.story h3{font-size:clamp(20px,2.1vw,24px);margin-bottom:8px}
+.story dl{margin:0}
+.story dt{font-weight:700;font-size:14px;margin-top:10px;color:var(--amb)}
+.story dd{margin:2px 0 0;color:var(--ink2)}
+.src{font-size:14px;color:var(--mute);margin-top:12px}
+.src a{color:var(--media);text-underline-offset:2px}
+.story.flash{animation:fl 1.6s ease}
+@keyframes fl{0%{box-shadow:0 0 0 2px var(--amb),0 0 24px rgba(var(--gb),.4)}100%{box-shadow:none}}
+.empty{padding:28px 0;color:var(--mute)}
+@media(max-width:760px){.list{grid-template-columns:minmax(0,1fr)}.count{margin-left:0;width:100%}}
+</style>
+<section class="band" id="quemSec" hidden style="padding-top:0"><div class="wrap"><h3 class="dot" style="font-size:22px;color:var(--amb);margin:0">QUEM É QUEM EM GOIÁS</h3><div class="quem" id="quem"></div></div></section>
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="tools" role="toolbar" aria-label="Filtros">
+   <div class="seg" id="fNivel" aria-label="Importância"></div>
+   <div class="seg" id="fReg" aria-label="Editoria"></div>
+   <span class="count dot" id="count"></span>
+  </div>
+  <div class="list" id="list"></div>
+ </div>
+</section>
+
+<style>
+.agenda{background:var(--deep);border-top:1px solid var(--rule)}
+.agenda h2{font-size:clamp(26px,3vw,34px);color:var(--amb);margin-bottom:16px}
+.ag{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:4px 22px;align-items:baseline;padding:12px 0;border-top:1px solid var(--rule)}
+.ag .d{font-size:26px;color:var(--alta);text-shadow:var(--glow);white-space:nowrap;min-width:6.2em}
+.ag .r{font-size:14px;color:var(--mute);white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+@media(max-width:600px){.ag{grid-template-columns:minmax(0,1fr)}.ag .d{font-size:22px}}
+.foot{font-size:14px;color:var(--mute);background:var(--deep)}
+.foot p{max-width:75ch;margin:0 0 8px}
+</style>
+<style>
+.deb{border-top:1px solid var(--rule)}
+.deb .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,3vw,44px)}
+.deb h2{font-size:clamp(26px,3vw,36px);color:var(--amb);text-shadow:var(--glowb);margin-bottom:10px}
+.deb p.d{margin:0 0 14px;color:var(--ink2)}
+.deb label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px;color:var(--mute)}
+.deb select,.deb textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--rule);padding:10px 12px}
+.deb select:focus-visible,.deb textarea:focus-visible{outline:2px solid var(--amb);outline-offset:1px}
+.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.quick button,.send,.clr{font-family:inherit;font-size:14px;font-weight:600;min-height:40px;padding:0 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.quick button:hover,.clr:hover{background:var(--card2)}
+.send{background:var(--alta);color:var(--on);border-color:var(--alta);box-shadow:var(--glow);font-weight:800;min-width:120px}
+.send[disabled]{opacity:.5;cursor:wait}
+.chat{display:flex;flex-direction:column;background:var(--deep);border:1px solid var(--rule);min-height:440px}
+.log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;max-height:560px}
+.msg{padding:10px 14px;max-width:88%;white-space:pre-wrap;line-height:1.55}
+.msg.eu{align-self:flex-end;background:var(--card2);border-right:3px solid var(--alta)}
+.msg.cre{align-self:flex-start;background:var(--card);border-left:3px solid var(--media)}
+.msg .who{display:block;font-size:13px;color:var(--mute);margin-bottom:2px}
+.msg.err{border-left-color:var(--alta);color:var(--ink2)}
+.hint{color:var(--mute);font-size:15px;margin:auto;text-align:center;max-width:34ch;padding:20px}
+.compose{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px;padding:10px;border-top:1px solid var(--rule)}
+.compose textarea{resize:vertical;min-height:52px;max-height:200px}
+.row2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 10px 10px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.clr{min-height:34px;font-size:13px}
+.debbtn{margin-top:12px;font-family:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 12px;border:1px solid var(--media);background:transparent;color:var(--media);cursor:pointer}
+.debbtn:hover{background:var(--card2)}
+@media(max-width:820px){.deb .in{grid-template-columns:minmax(0,1fr)}.chat{min-height:380px}}
+.studio{max-width:860px;margin:0 auto clamp(18px,3vw,30px);border:2px solid var(--rule);background:var(--deep);box-shadow:0 0 30px rgba(var(--gm),.12)}
+.studio canvas{display:block;width:100%;aspect-ratio:192/84;image-rendering:pixelated;image-rendering:crisp-edges}
+.studio .cap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 12px;font-size:13px;color:var(--mute);border-top:1px solid var(--rule)}
+</style>
+<style>
+.cta{display:inline-block;margin-top:10px;padding:7px 14px;border:2px solid var(--amb);color:var(--amb);text-decoration:none;font-weight:700;font-size:14px}
+.cta:hover,.cta:focus-visible{background:var(--amb);color:var(--deep)}
+.sub-box{max-width:860px;margin:0 auto;border:2px solid var(--rule);background:var(--card);padding:clamp(18px,3vw,28px)}
+.sub-box h2{margin:0 0 6px;color:var(--amb)}
+.sub-box p{margin:0 0 14px;line-height:1.6}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{flex:1 1 240px;min-width:0;padding:12px 14px;font:inherit;font-size:16px;background:var(--deep);color:var(--ink);border:2px solid var(--rule)}
+.sub-form input:focus-visible{outline:2px solid var(--amb);outline-offset:1px}
+.sub-form button{padding:12px 20px;font:inherit;font-weight:700;background:var(--amb);color:var(--deep);border:0;cursor:pointer}
+.sub-note{font-size:13px;color:var(--mute);margin-top:10px}
+.deb-soon{max-width:860px;margin:0 auto;text-align:center;color:var(--mute);line-height:1.6}
+html.nodeb .deb .wrap.in,html.nodeb .debbtn{display:none}
+html:not(.nodeb) .deb-soon{display:none}
+</style>
+<section class="band" id="assinar" style="padding-top:0">
+ <div class="sub-box">
+  <h2 class="dot">RECEBA O CRENN NO E-MAIL</h2>
+  <p>Todo dia às 7h: a política do Brasil, do mundo e de Goiás, explicada sem enrolação. De graça.</p>
+  <form class="sub-form" id="subForm" method="post" target="_blank">
+   <input type="email" name="email" id="subEmail" required autocomplete="email" placeholder="seu@email.com" aria-label="Seu e-mail">
+   <input type="hidden" name="embed" value="1">
+   <button type="submit">Quero receber</button>
+  </form>
+  <p class="sub-note" id="subNote">Você vai receber um e-mail para confirmar a inscrição. Dá para sair quando quiser, com um clique.</p>
+ </div>
+</section>
+
+<section class="band deb" id="debate">
+ <figure class="studio" style="margin-top:0"><canvas id="stage" width="192" height="84" role="img" aria-label="Estúdio do CreNN em pixel art: o Claude, um bonequinho laranja em forma de estrela com raios, e o Cre, de cabelo castanho escuro penteado para trás, estilo príncipe, cavanhaque, corrente prateada e suéter marrom, sentados lado a lado numa bancada de telejornal"></canvas><figcaption class="cap"><span class="dot" style="color:var(--amb)">ESTÚDIO CRENN · AO VIVO</span><span id="stcap">Esperando a primeira pergunta</span></figcaption></figure>
+ <p class="deb-soon"><b class="dot" style="color:var(--amb)">DEBATE NO CRENN · EM BREVE</b><br>Em breve você vai poder debater as notícias da edição com o Claude aqui mesmo.</p>
+ <div class="wrap in">
+  <div>
+   <h2 class="dot">DEBATE NO CRENN</h2>
+   <p class="d">Escolha um assunto e diga o que você pensa. Eu trago o outro lado, os fatos da edição e as perguntas que valem a pena. Não tomo partido: o objetivo é você pensar melhor, não concordar comigo.</p>
+   <label for="dTema">Assunto</label>
+   <select id="dTema"><option value="">Toda a edição</option></select>
+   <label>Atalhos</label>
+   <div class="quick" id="quick">
+    <button type="button" data-q="Me explica esse assunto do zero, como se eu não soubesse nada.">Me explica do zero</button>
+    <button type="button" data-q="Quais são os melhores argumentos de cada lado nessa história?">Os dois lados</button>
+    <button type="button" data-q="O que pode acontecer a partir de agora? Quais são os cenários?">O que vem agora</button>
+    <button type="button" data-q="Como isso afeta a vida de quem mora em Goiânia?">Como isso me afeta</button>
+   </div>
+  </div>
+  <div class="chat" aria-label="Conversa">
+   <div class="log" id="log" aria-live="polite"><p class="hint" id="hint">Ex.: "Acho que o STF não deveria validar a Lei da Dosimetria." Eu respondo com os argumentos do outro lado e os fatos.</p></div>
+   <form class="compose" id="form">
+    <textarea id="q" rows="2" placeholder="Sua opinião ou pergunta…" aria-label="Sua mensagem"></textarea>
+    <button class="send" id="send" type="submit">Enviar</button>
+   </form>
+   <div class="row2"><span id="dstat">Enter envia · Shift+Enter quebra linha</span><button class="clr" type="button" id="clr">Limpar conversa</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="band agenda">
+ <div class="wrap">
+  <h2 class="dot">O QUE VEM POR AÍ</h2>
+  <div id="agenda"></div>
+ </div>
+</section>
+<footer class="band foot" style="padding-top:0">
+ <div class="wrap">
+  <p>Edição diária às 7h (Brasília), no site e no e-mail. Cada história é escrita a partir de vários veículos, com links para as fontes; confira os detalhes no original antes de tomar decisões.</p>
+  <p>O nível de importância é uma avaliação editorial do alcance e das consequências de cada fato, não um julgamento de valor.</p>
+  <p>O CreNN é escrito com inteligência artificial (Claude, da Anthropic) a partir das fontes citadas em cada história, e pode conter erros. <a href="feed.xml">Feed RSS</a> · <a href="#assinar">Receber por e-mail</a></p>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NIV={alta:'ALTA',media:'MÉDIA',baixa:'BAIXA'},TRI={alta:'▲',media:'▶',baixa:'▼'},ORD={alta:0,media:1,baixa:2};
+const SLG=['Tá na pauta, tá no CreNN.','Notícia quentinha, explicação cremosinha.','Cremosinho informa: a notícia que desce redondinho.'];
+const REG=['Brasil','EUA e Europa','Conflitos e geopolítica','América Latina e economia'];
+const REGGO=['Goiânia','Governo de Goiás','Deputados e vereadores','No seu bolso'];
+/* bandeiras desenhadas: viewBox 30x20 */
+const H=c=>c.map((x,i)=>`<rect y="${i*20/c.length}" width="30" height="${20/c.length+.1}" fill="${x}"/>`).join('');
+const V=c=>c.map((x,i)=>`<rect x="${i*10}" width="10.1" height="20" fill="${x}"/>`).join('');
+const star=(cx,cy,r,f)=>{let p='';for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?r*.42:r;p+=`${(cx+rr*Math.cos(a)).toFixed(2)},${(cy+rr*Math.sin(a)).toFixed(2)} `}return`<polygon points="${p}" fill="${f}"/>`};
+const FL={
+ br:`<rect width="30" height="20" fill="#009c3b"/><polygon points="15,2.2 27.6,10 15,17.8 2.4,10" fill="#ffdf00"/><circle cx="15" cy="10" r="4.3" fill="#002776"/>`,
+ us:`<rect width="30" height="20" fill="#fff"/>${[0,2,4,6,8,10,12].map(i=>`<rect y="${i*20/13}" width="30" height="${20/13}" fill="#b22234"/>`).join('')}<rect width="12.5" height="${20*7/13}" fill="#3c3b6e"/>`,
+ eu:`<rect width="30" height="20" fill="#003399"/>${[...Array(12)].map((_,i)=>`<circle cx="${(15+6*Math.cos(i*Math.PI/6)).toFixed(2)}" cy="${(10+6*Math.sin(i*Math.PI/6)).toFixed(2)}" r=".9" fill="#ffcc00"/>`).join('')}`,
+ il:`<rect width="30" height="20" fill="#fff"/><rect y="2.2" width="30" height="2.4" fill="#0038b8"/><rect y="15.4" width="30" height="2.4" fill="#0038b8"/><path d="M15 6.2l3.3 5.7h-6.6zM15 13.8l-3.3-5.7h6.6z" fill="none" stroke="#0038b8" stroke-width=".9"/>`,
+ ir:H(['#239f40','#fff','#da0000']),ua:H(['#0057b7','#ffd700']),ru:H(['#fff','#0039a6','#d52b1e']),de:H(['#000','#dd0000','#ffce00']),
+ ps:`${H(['#000','#fff','#149954'])}<polygon points="0,0 11,10 0,20" fill="#ce1126"/>`,
+ ve:`${H(['#ffcc00','#00247d','#cf142b'])}`,
+ ar:`${H(['#74acdf','#fff','#74acdf'])}<circle cx="15" cy="10" r="2.2" fill="#f6b40e"/>`,
+ uy:`<rect width="30" height="20" fill="#fff"/>${[1,3,5,7].map(i=>`<rect y="${i*20/9}" width="30" height="${20/9}" fill="#0038a8"/>`).join('')}<rect width="12" height="${20*5/9}" fill="#fff"/><circle cx="6" cy="5.5" r="2.6" fill="#fcd116"/>`,
+ co:`<rect width="30" height="10" fill="#fcd116"/><rect y="10" width="30" height="5" fill="#003893"/><rect y="15" width="30" height="5" fill="#ce1126"/>`,
+ cl:`<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#d52b1e"/><rect width="10" height="10" fill="#0039a6"/>${star(5,5,3,'#fff')}`,
+ cn:`<rect width="30" height="20" fill="#de2910"/>${star(6,6,3.6,'#ffde00')}`,
+ tw:`<rect width="30" height="20" fill="#fe0000"/><rect width="15" height="10" fill="#000095"/><circle cx="7.5" cy="5" r="2.6" fill="#fff"/>`,
+ gb:`<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.5"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.4"/>`,
+ fr:V(['#002395','#fff','#ed2939']),mx:V(['#006847','#fff','#ce1126']),it:V(['#009246','#fff','#ce2b37']),
+ jp:`<rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="5.6" fill="#bc002d"/>`,
+ lb:`${H(['#ed1c24','#fff','#ed1c24'])}<circle cx="15" cy="10" r="2.6" fill="#00a651"/>`,
+ go:`${[...Array(8)].map((_,i)=>`<rect y="${i*2.5}" width="30" height="2.6" fill="${i%2?'#ffd700':'#00843d'}"/>`).join('')}<rect width="12" height="10" fill="#0033a0"/>${[[6,2.2],[6,8],[3,5],[9,4.6],[7.4,6.3]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r=".9" fill="#fff"/>`).join('')}`,
+ sy:`${H(['#007a3d','#fff','#000'])}`,qa:`<rect width="30" height="20" fill="#8a1538"/><rect width="9" height="20" fill="#fff"/>`
+};
+const flag=c=>FL[c]?`<svg class="fl" viewBox="0 0 30 20" role="img" aria-label="${esc(c.toUpperCase())}">${FL[c]}</svg>`:'';
+const flags=a=>(a||[]).map(flag).join('');
+const ICO={
+ globo:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>`,
+ pin:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>`,
+ pred:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10h20L12 3z"/></svg>`,
+ pess:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c.3-2.6 1.9-4.5 4-4.5 2.2 0 4 2 4 4.5"/></svg>`,
+ moeda:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8.5c-.6-.9-1.7-1.5-3-1.5-1.9 0-3 1-3 2.3 0 3.2 6 1.7 6 4.8 0 1.3-1.2 2.4-3 2.4-1.4 0-2.6-.6-3.2-1.6M12 5.5v13"/></svg>`,
+ graf:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 20h18"/><path d="M4 16l5-5 4 3 7-8"/><path d="M15 6h5v5"/></svg>`
+};
+const RF={'Goiânia':ICO.pin,'Governo de Goiás':flag('go'),'Deputados e vereadores':ICO.pess,'No seu bolso':ICO.moeda,'Brasil':flag('br'),'EUA e Europa':flag('us')+flag('eu'),'Conflitos e geopolítica':ICO.globo,'América Latina e economia':ICO.graf};
+let D=null,fN='todas',fR='todas',tab=location.hash==='#goias'?'goias':'mundo';
+const cur=()=>tab==='goias'&&D&&D.goias?{h:D.goias.historias||[],reg:REGGO,resumo:D.goias.resumo||'',agenda:D.goias.agenda||[]}:{h:D?D.historias:[],reg:REG,resumo:D?D.resumo:'',agenda:D?D.agenda||[]:[]};
+try{const s=JSON.parse(localStorage.getItem('bp-f')||'{}');fN=s.n||'todas';fR=s.r||'todas'}catch(e){}
+const save=()=>{try{localStorage.setItem('bp-f',JSON.stringify({n:fN,r:fR}))}catch(e){}};
+
+function segs(){
+  const nv=[['todas','Todas'],['alta','▲ Alta'],['media','▶ Média'],['baixa','▼ Baixa']];
+  $('fNivel').innerHTML=nv.map(([k,l])=>`<button type="button" data-n="${k}" aria-pressed="${fN===k}">${l}</button>`).join('');
+  $('fReg').innerHTML=[`<button type="button" data-r="todas" aria-pressed="${fR==='todas'}">Todas as editorias</button>`,...cur().reg.map(r=>`<button type="button" data-r="${esc(r)}" aria-pressed="${fR===r}">${RF[r]}${esc(r)}</button>`)].join('');
+}
+function card(h){
+  const f=(h.fontes||[]).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nome)}</a>`).join(' · ');
+  return `<article class="story ${esc(h.nivel)}" id="s-${esc(h.id)}"><div class="tag"><span class="lvl dot ${esc(h.nivel)}">${TRI[h.nivel]||''} ${NIV[h.nivel]||''}</span>${flags(h.paises)}<span>${esc(h.regiao)}</span></div>
+  <h3>${esc(h.titulo)}</h3><dl><dt>O que aconteceu</dt><dd>${esc(h.aconteceu)}</dd><dt>Por que importa</dt><dd>${esc(h.importa)}</dd><dt>O que observar</dt><dd>${esc(h.observar)}</dd>${h.afeta?`<dt>Como isso te afeta</dt><dd>${esc(h.afeta)}</dd>`:''}</dl>
+  ${f?`<div class="src">Fontes: ${f}</div>`:''}<button type="button" class="debbtn" data-deb="${esc(h.id)}">Debater esta história</button></article>`;
+}
+function list(){
+  const all=cur().h,hs=all.filter(h=>(fN==='todas'||h.nivel===fN)&&(fR==='todas'||h.regiao===fR)).sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
+  $('list').innerHTML=hs.length?hs.map(card).join(''):'<p class="empty">Nenhuma história com esses filtros nesta edição.</p>';
+  $('count').textContent=`${hs.length}/${all.length} HISTÓRIAS`;
+}
+function render(){
+  $('num').textContent='EDIÇÃO Nº '+String(D.numero).padStart(3,'0');
+  $('edicao').textContent=D.edicao;
+  $('atual').textContent='Atualizado em '+D.atualizado;
+  const hr=new Date().getHours();
+  $('hi').textContent=(D.saudacao||((hr>=4&&hr<12)?'Bom dia':'Boa noite'))+(window.claude?.use?', Cre!':', leitor!');
+  const C=cur();$('resumo').textContent=C.resumo;
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));
+  $('tabGo').hidden=!D.goias;
+  const hs=[...C.h].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
+  const tk=[...D.historias,...(D.goias?.historias||[])].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
+  const one=tk.map((h,i)=>`<span class="ti ${esc(h.nivel)}"><span class="dot">${TRI[h.nivel]}</span>${flags(h.paises)}<span>${esc(h.titulo)}</span></span>`+(i%4===3?`<span class="ti vin"><span class="dot">★ ${esc(SLG[((i+1)/4-1)%SLG.length].toUpperCase())} ★</span></span>`:'')).join('');
+  $('tick').innerHTML=one+one;
+  $('tick').style.setProperty('--dur',Math.max(60,tk.length*9)+'s');
+  const L=hs[0];
+  if(L)$('lead').innerHTML=`<div><div class="kick dot">▲ MANCHETE ${flags(L.paises)}</div><h2>${esc(L.titulo)}</h2></div><div><p>${esc(L.aconteceu)}</p><p class="why"><b>Por que importa.</b> ${esc(L.importa)}</p><p><b>O que observar.</b> ${esc(L.observar)}</p></div>`;
+  $('board').innerHTML=C.reg.map(r=>{const it=hs.filter(h=>h.regiao===r);
+    return `<div class="col"><h4>${RF[r]}<span>${esc(r)}</span><span class="n dot">${String(it.length).padStart(2,'0')}</span></h4>${it.map(h=>`<a class="chip ${esc(h.nivel)}" href="#s-${esc(h.id)}" data-id="${esc(h.id)}"><span class="tri">${TRI[h.nivel]}</span><span>${esc(h.titulo)}</span></a>`).join('')||'<span style="font-size:14px;color:var(--mute)">Sem destaques nesta edição.</span>'}</div>`}).join('');
+  $('agenda').innerHTML=C.agenda.map(a=>`<div class="ag"><span class="d dot">${esc(String(a.data).toUpperCase())}</span><span>${esc(a.item)}</span><span class="r">${esc(a.regiao)}</span></div>`).join('');
+  $('dTema').innerHTML='<option value="">Toda a edição</option>'+hs.map(h=>`<option value="${esc(h.id)}">${esc(h.titulo)}</option>`).join('');
+  const Q=D.goias?.quem;$('quemSec').hidden=!(tab==='goias'&&Q);
+  if(Q)$('quem').innerHTML=Q.map(q=>`<div class="qc"><h4>${esc(q.cargo)}</h4><div class="nm">${esc(q.nome)}</div>${q.nota?`<p>${esc(q.nota)}</p>`:''}${q.lista?`<ul>${q.lista.map(x=>`<li>${esc(x.nome)} <b>${esc(x.partido)}</b></li>`).join('')}</ul>`:''}</div>`).join('');
+  segs();list();
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b||b.dataset.tab===tab)return;tab=b.dataset.tab;fR='todas';save();try{history.replaceState(null,'',tab==='goias'?'#goias':location.pathname+location.search)}catch(_){}if(D)render()});
+window.addEventListener('hashchange',()=>{const t=location.hash==='#goias'?'goias':'mundo';if(t!==tab){tab=t;fR='todas';if(D)render()}});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-n],button[data-r]');
+  if(b){if(b.dataset.n)fN=b.dataset.n;if(b.dataset.r)fR=b.dataset.r;save();segs();list();return}
+  const c=e.target.closest('a.chip');
+  if(c){e.preventDefault();fN='todas';fR='todas';save();segs();list();const el=$('s-'+c.dataset.id);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}
+});
+{const el=$('slogan');let k=0;el.textContent=SLG[0].toUpperCase();
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{el.classList.add('off');setTimeout(()=>{k=(k+1)%SLG.length;el.textContent=SLG[k].toUpperCase();el.classList.remove('off')},450)},5000);}
+$('ring').innerHTML=[...Array(24)].map((_,i)=>{const a=i/24*Math.PI*2-Math.PI/2;return `<span class="rd" style="left:${(50+45.7*Math.cos(a)-1.9).toFixed(2)}%;top:${(50+45.7*Math.sin(a)-1.9).toFixed(2)}%;animation-delay:${(i/24*3).toFixed(2)}s"></span>`}).join('');
+const PAL=[['noite','Noite','linear-gradient(135deg,#ff8a1f 50%,#7fb4ff 50%)'],['terminal','Terminal','linear-gradient(135deg,#3dff8f 50%,#ffd04a 50%)'],['ambar','Âmbar','linear-gradient(135deg,#ffb000 50%,#4fd8e6 50%)'],['plantao','Plantão','linear-gradient(135deg,#ff3b30 50%,#ffffff 50%)'],['oceano','Oceano','linear-gradient(135deg,#ff5d8f 50%,#00e5ff 50%)']];
+let pal='noite';try{pal=localStorage.getItem('crenn-pal')||'noite'}catch(e){}
+const setPal=k=>{pal=k;if(k==='noite')document.documentElement.removeAttribute('data-pal');else document.documentElement.setAttribute('data-pal',k);try{localStorage.setItem('crenn-pal',k)}catch(e){}
+ $('pals').innerHTML='<span>Cores</span>'+PAL.map(([id,n,g])=>`<button type="button" data-pal="${id}" title="${n}" aria-label="Cores ${n}" aria-pressed="${pal===id}" style="background:${g}"></button>`).join('')};
+setPal(pal);
+$('pals').addEventListener('click',e=>{const b=e.target.closest('button[data-pal]');if(b)setPal(b.dataset.pal)});
+/* estúdio em pixel art */
+const STU=(()=>{const cv=$('stage');if(!cv||!cv.getContext)return{set(){}};const g=cv.getContext('2d');
+ const CL=["............pOOp............", "......p.....pOOp.....p......", ".....pOp....pOOp....pOp.....", "....pOOOp...pOOp...pOOOp....", "....pOOOOppppOOppppOOOOp....", ".....pOOOOOOOOOOOOOOOOp.....", "......pOOOOOOOOOOOOOOp......", ".......pOLLOOOOOOOOOp.......", ".......pOLOOOOOOOOOOp.......", "..pppppOLOOOOOOOOOOOOppppp..", ".pOOOOOOOOOOOOOOOOOOOOODDDp.", ".pOOOOOOOOOOOOOOOOOOOODDDDp.", ".pOOOOOOOOOOOOOOOOOOODDDDDp.", "..pppppOOOOOOOOOOOOODppppp..", ".......pOOOOOOOOOOODp.......", ".......pOOOOOOOOOODDp.......", "......pOOOOOOOOOODDDDp......", ".....pOOOOOOOOOODDDDDDp.....", "....pOOOOppppOOppppDDDDp....", "....pOOOp...pODp...pDDDp....", ".....pOp....pDDp....pDp.....", "......p.....pDDp.....p......", ".........ppppDDpppp.........", ".......ppOOOOOOOODDpp.......", ".....ppOOOOOOOOOODDDDpp.....", "...ppOOOOOOOOOOOODDDDDDpp...", "..pOOOOOOOOOOOOOODDDDDDDDp..", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp."];
+ const US=["............................", "........oooooooooooo........", ".......oHHHHhhHHHHHHo.......", "......oHHhhHHHHHhhHHHo......", "......oHhhHHHHHHHhhHHo......", ".....oHhHHHHHHHHHHHhHHo.....", ".....oHHHHssssssHHHhHHo.....", ".....oHHHsSSSSSSssHHHHo.....", "....oHHHsSSSSSSSSSsHHHHo....", "....oHHdSSSSSSSSSSssdHHo....", "....ohHdSbbbSSSSbbbsdHho....", "....ohHdSSSSSSSSSSssdHho....", "....oHsSSSqkSSSSqkssseHo....", "....oHSeSSkkSSSSkkssesHo....", "....oHSSSSSSSSSSSSssssHo....", "....oHHdSSSSSSsSSSssdHHo....", ".....oHdSrSSSseSSSsrdHo.....", ".....oHHdSSlmmmmlSsdHHo.....", "......oHdSSSllllSSsdHo......", "......oHHdSSSddSSSdHHo......", ".......ooooSSddSSoooo.......", "..........osssssso..........", ".........oossssssoo.........", "........oKKKKKKKKKKo........", "......ooWKKcTTTTcKKWoo......", "....ooWWWKKKccccKKKWWWoo....", ".oooWWWWWWWWTZZTWWWWWWWWooo.", "oWWWWWWWWWWWWZZWWWWWWWWWWWWo", "oWWWWWWWWWwWWZZWWwWWWWWWWWWo", "oWWWWwWWWWWWWZZWWWWWWWwWWWWo", "oWWWWWWWWWWWWZZWWWWwWWWWWWWo", "oWWWWWWWwWWWWZZWWWWWWWWWWWWo", "oWWWWWwWWWWWWZZWWWWWwWWWWWWo", "oWWWWWWWWWWWWZZWWWWWWWWWWWWo"];
+ const PC={p:'#7a3412',O:'#f0883e',D:'#c9652a',L:'#ffc08a'},PU={o:'#1e140e',H:'#3b2a1f',h:'#5e4535',d:'#2a1c14',S:'#f1c9a8',s:'#dcaa86',e:'#b98463',r:'#f0b19c',b:'#3b2a1f',k:'#22170f',q:'#ffffff',m:'#4e3727',l:'#9a5444',W:'#6b4a30',w:'#80593b',K:'#4f3523',T:'#f3f3f0',Z:'#a89c90',c:'#d3d8de'};
+ const FONT={A:['010','101','111','101','101'],B:['110','101','110','101','110'],C:['011','100','100','100','011'],D:['110','101','101','101','110'],E:['111','100','110','100','111'],I:['111','010','010','010','111'],L:['100','100','100','100','111'],N:['1001','1101','1011','1001','1001'],O:['010','101','101','101','010'],R:['110','101','110','101','101'],T:['111','010','010','010','010'],U:['101','101','101','101','111'],V:['101','101','101','101','010']};
+ const px=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+ const gw=ch=>(FONT[ch]?FONT[ch][0].length:3)+1;
+ const txt=(t,x,y,c,k=1)=>{for(const ch of t){const f=FONT[ch];if(f)f.forEach((row,j)=>[...row].forEach((b,i)=>{if(b==='1')px(x+i*k,y+j*k,k,k,c)}));x+=gw(ch)*k}};
+ const tw=(t,k=1)=>[...t].reduce((a,ch)=>a+gw(ch)*k,0)-k;
+ const spr=(S,P,x,y)=>S.forEach((row,j)=>[...row].forEach((c,i)=>{if(P[c])px(x+i,y+j,1,1,P[c])}));
+ let C={},t=0,st={cl:'idle',eu:'idle'},bl={cl:0,eu:0},euT=0;
+ const col=()=>{const cs=getComputedStyle(document.documentElement);for(const k of['alta','media','amb','ink','deep','card','card2','rule','bg','mute'])C[k]=cs.getPropertyValue('--'+k).trim()||'#888'};
+ const bubble=(x,y,dots,talk)=>{px(x,y,15,8,'#eef2f8');px(x+1,y-1,13,1,'#eef2f8');px(x+1,y+8,13,1,'#eef2f8');px(x+(talk==='l'?2:11),y+9,2,2,'#eef2f8');
+  if(dots)for(let i=0;i<3;i++)px(x+3+i*4,y+3,2,2,i<=((t>>2)%3)?'#1f2b48':'#b9c3d4');
+  else{px(x+3,y+2,9,1,'#1f2b48');px(x+3,y+4,(t>>1)%2?7:9,1,'#1f2b48');px(x+3,y+6,(t>>1)%2?5:3,1,'#1f2b48')}};
+ function draw(){
+  px(0,0,192,84,C.bg);
+  for(let y=2;y<56;y+=4)for(let x=2;x<192;x+=4)px(x,y,1,1,C.rule);
+  // telão
+  px(64,4,64,38,C.rule);px(66,6,60,34,C.deep);
+  if((t>>3)%2===0)px(70,10,3,3,'#ff3b30');txt('AO VIVO',75,9,C.ink);
+  const W1=tw('CRENN',2),x0=66+((60-W1)>>1);txt('CRE',x0,18,C.alta,2);txt('NN',x0+tw('CRE',2)+2,18,C.media,2);
+  txt('DEBATE',66+((60-tw('DEBATE'))>>1),32,C.amb);
+  // cadeiras
+  [[27,C.card2],[133,C.card2]].forEach(([x,c])=>{px(x+2,16,28,40,c);px(x,18,32,38,c);px(x+3,17,26,1,C.rule)});
+  // personagens
+  const bc=(t>>3)%2,bu=((t>>3)+1)%2;
+  const cx=29,cy=25+bc,ux=135,uy=25+bu;
+  spr(CL,PC,cx,cy);
+  if(bl.cl>0){px(cx+10,cy+10,2,1,'#5a2a12');px(cx+16,cy+10,2,1,'#5a2a12')}
+  else{px(cx+10,cy+9,2,2,'#ffffff');px(cx+11,cy+9,1,2,'#2a1408');px(cx+16,cy+9,2,2,'#ffffff');px(cx+17,cy+9,1,2,'#2a1408')}
+  px(cx+8,cy+12,1,1,'#ff9f8a');px(cx+19,cy+12,1,1,'#ff9f8a');
+  const cOpen=st.cl==='talk'&&(t%3!==0);px(cx+12,cy+13,4,cOpen?2:1,'#5a2a12');if(cOpen)px(cx+13,cy+14,2,1,'#ff7a6b');
+  spr(US,PU,ux,uy);
+  if(bl.eu>0){px(ux+10,uy+12,2,2,PU.S);px(ux+16,uy+12,2,2,PU.S);px(ux+10,uy+13,2,1,PU.k);px(ux+16,uy+13,2,1,PU.k)}
+  const uOpen=st.eu==='talk'&&(t%3!==0);
+  if(uOpen){px(ux+12,uy+18,4,1,'#5a2a22');px(ux+13,uy+19,2,1,'#5a2a22')}
+  // bancada
+  px(14,54,164,3,C.card2);px(16,57,160,17,C.card);px(16,57,160,1,C.rule);
+  px(16,66,160,1,C.alta);const sh=16+((t*3)%160);px(sh,66,8,1,'#ffffff');
+  px(33,53,4,2,PC.O);px(49,53,4,2,PC.O);px(140,53,4,2,PU.S);px(155,53,4,2,PU.S);px(138,53,2,2,PU.W);px(159,53,2,2,PU.W);
+  px(60,46,2,2,'#2a2f3a');px(60,48,1,6,'#2a2f3a');px(130,46,2,2,'#2a2f3a');px(131,48,1,6,'#2a2f3a');
+  [[43,'CLAUDE'],[149,'CRE']].forEach(([x,n])=>{const w=tw(n)+6;px(x-(w>>1),59,w,7,C.deep);txt(n,x-(w>>1)+3,60,C.ink)});
+  px(0,74,192,10,C.deep);
+  if(st.cl==='think')bubble(12,8,true,'r');else if(st.cl==='talk')bubble(12,8,false,'r');
+  if(st.eu==='talk')bubble(166,8,false,'l');
+ }
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let vis=true;
+ try{new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(cv)}catch(e){}
+ col();draw();
+ setInterval(()=>{if(t%20===0)col();if(!vis)return;if(!reduce)t++;
+  for(const k of['cl','eu']){if(bl[k]>0)bl[k]--;else if(Math.random()<.012)bl[k]=2}
+  if(st.eu==='talk'&&Date.now()>euT)st.eu='idle';draw()},100);
+ return{set(who,s,ms){st[who]=s;if(who==='eu'&&ms)euT=Date.now()+ms;const m={think:'O Claude está pensando…',talk:who==='cl'?'O Claude está respondendo':'Você está falando',idle:'Sua vez de falar'};$('stcap').textContent=m[s]||'';if(!reduce||true)draw()}};
+})();
+/* debate */
+let S=null,hist=[],busy=false,ctl=null,lastT=null;
+const SYS=`Você é o parceiro de debate do CreNN, o jornal pessoal do Cre (apelido de Cremosinho). Responda em português do Brasil, em tom de conversa, direto e claro, com no máximo ~180 palavras, a não ser que ele peça mais. Seu papel é ajudar o Cre a pensar melhor sobre política. Quando ele der uma opinião, apresente com honestidade os melhores argumentos do outro lado e os fatos que ele pode não ter considerado, e termine com uma pergunta que faça ele refletir. Quando ele pedir os lados, apresente cada lado de forma justa, como seus defensores fariam. Não diga em quem votar e não tome partido em questões políticas disputadas; fatos estabelecidos você afirma com clareza. Baseie-se nos fatos da edição abaixo. Se algo não estiver nela e puder ter mudado, diga que não tem certeza e sugira conferir nas fontes. Não invente números, citações nem acontecimentos. Use texto simples, sem títulos nem negrito; listas curtas com "-" são permitidas.`;
+const ctx=()=>{if(!D)return'';const id=$('dTema').value,C=cur();const hs=id?C.h.filter(h=>h.id===id):C.h;
+ return `EDIÇÃO: ${D.edicao} (atualizada em ${D.atualizado}). SEÇÃO: ${tab==='goias'?'Goiás e Goiânia':'Brasil e mundo'}.\nRESUMO: ${C.resumo}\n\n`+hs.map(h=>`[${(NIV[h.nivel]||'').toLowerCase()} | ${h.regiao}] ${h.titulo}\nO que aconteceu: ${h.aconteceu}\nPor que importa: ${h.importa}\nO que observar: ${h.observar}`).join('\n\n')+(id?'\n\nO Cre escolheu debater esta história.':'')};
+const bubble=(who,t,cls)=>{$('hint')?.remove();const d=document.createElement('div');d.className='msg '+cls;const w=document.createElement('span');w.className='who';w.textContent=who;const b=document.createElement('span');b.textContent=t;d.append(w,b);$('log').append(d);$('log').scrollTop=$('log').scrollHeight;return b};
+const saveH=()=>{try{sessionStorage.setItem('crenn-deb',JSON.stringify(hist.slice(-20)))}catch(e){}};
+async function ask(text){
+ text=text.trim();if(!text||busy)return;
+ if(!S){bubble('CreNN','O debate só funciona com a página aberta no Claude.','cre err');return}
+ busy=true;$('send').disabled=true;$('dstat').textContent='Pensando…';
+ bubble('Você',text,'eu');hist.push({role:'user',content:text});STU.set('eu','talk',1800);STU.set('cl','think');
+ const out=bubble('CreNN','…','cre');
+ if(hist.length===1)lastT=tab+':'+$('dTema').value;
+ const msgs=hist.map((m,i)=>i===0?{role:'user',content:SYS+'\n\n'+ctx()+'\n\nMENSAGEM DO CRE: '+m.content}:m);
+ const tema=tab+':'+$('dTema').value;if(msgs.length>1&&tema!==lastT)msgs[msgs.length-1]={role:'user',content:'(O Cre mudou de assunto. Contexto:)\n'+ctx()+'\n\nMENSAGEM DO CRE: '+text};lastT=tema;
+ ctl=new AbortController();
+ try{const r=await S(msgs,{cache:false,signal:ctl.signal,onText:({text:t})=>{STU.set('cl','talk');out.textContent=t;$('log').scrollTop=$('log').scrollHeight}});
+  out.textContent=r.text||out.textContent;hist.push({role:'assistant',content:out.textContent});saveH();$('dstat').textContent='Enter envia · Shift+Enter quebra linha'}
+ catch(e){hist.pop();out.parentNode.classList.add('err');
+  if(e&&e.code==='not_granted'){out.textContent='Sem permissão para conversar aqui. Se aparecer um pedido de autorização, aceite e tente de novo.'}
+  else if(e&&e.code==='rate_limited'){out.textContent='Muitas mensagens em pouco tempo. Espere um minuto e tente de novo.'}
+  else{out.textContent=(e&&e.text)||'Não consegui responder agora. Tente de novo em instantes.'}
+  $('dstat').textContent='Algo deu errado'}
+ busy=false;$('send').disabled=false;STU.set('cl','idle');
+}
+$('form').addEventListener('submit',e=>{e.preventDefault();const t=$('q').value;$('q').value='';ask(t)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('form').requestSubmit()}});
+$('quick').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b)ask(b.dataset.q)});
+$('clr').addEventListener('click',()=>{ctl?.abort();hist=[];saveH();$('log').innerHTML='<p class="hint" id="hint">Conversa limpa. Escolha um assunto e mande sua opinião.</p>'});
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-deb]');if(!b)return;$('dTema').value=b.dataset.deb;$('debate').scrollIntoView({behavior:'smooth'});setTimeout(()=>$('q').focus({preventScroll:true}),500)});
+try{const h=JSON.parse(sessionStorage.getItem('crenn-deb')||'[]');if(Array.isArray(h)&&h.length){hist=h;h.forEach(m=>bubble(m.role==='user'?'Você':'CreNN',String(m.content),m.role==='user'?'eu':'cre'))}}catch(e){}
+if(!window.claude?.use)document.documentElement.classList.add('nodeb');
+fetch('config.json?v='+Date.now()).then(r=>r.ok?r.json():{}).then(c=>{const u=(c.buttondown_user||'').trim();if(u){const f=$('subForm');f.action='https://buttondown.com/api/emails/embed-subscribe/'+encodeURIComponent(u);f.dataset.ok='1'}}).catch(()=>{});
+$('subForm').addEventListener('submit',e=>{if(!e.target.dataset.ok){e.preventDefault();$('subNote').textContent='As inscrições abrem em breve.'}else{setTimeout(()=>{$('subNote').textContent='Pronto! Confira sua caixa de entrada (e o spam) para confirmar.'},300)}});
+Promise.resolve(window.claude?.use?.('sample')).then(x=>{S=x||null;if(!S){$('dstat').textContent='O debate funciona com a página aberta no Claude.'}}).catch(()=>{});
+fetch('edition.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;render()}).catch(()=>{$('edicao').textContent='Não foi possível carregar a edição.';$('resumo').textContent='Recarregue a página em instantes.'});
+}
+</script>
+</body>
+</html>
