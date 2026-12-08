@@ -1,782 +1,782 @@
 {
-  "saudacao": "Boa noite",
-  "edicao": "Segunda-feira, 7 de dezembro de 2026",
-  "atualizado": "7 dez 2026, 02h (Brasília)",
-  "numero": 1,
-  "resumo": "A semana começa com três votações que podem mudar o rumo político: o Knesset decide se Gadi Eisenkot substitui Netanyahu em Israel, o STF caminha para validar a Lei da Dosimetria (que pode reduzir a pena de Bolsonaro) e o Congresso dos EUA tem até sexta para evitar outro shutdown. Ao fundo, a guerra EUA–Irã segue travando o Estreito de Ormuz, e Lula monta o ministério do quarto mandato.",
-  "historias": [
+ "saudacao": "Bom dia",
+ "edicao": "Terça-feira, 8 de dezembro de 2026",
+ "atualizado": "8 dez 2026, 14h51 (Brasília)",
+ "numero": 1,
+ "resumo": "A semana começa com três votações que podem mudar o rumo político: o Knesset decide se Gadi Eisenkot substitui Netanyahu em Israel, o STF caminha para validar a Lei da Dosimetria (que pode reduzir a pena de Bolsonaro) e o Congresso dos EUA tem até sexta para evitar outro shutdown. Ao fundo, a guerra EUA–Irã segue travando o Estreito de Ormuz, e Lula monta o ministério do quarto mandato.",
+ "historias": [
+  {
+   "id": "israel-eisenkot",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "il"
+   ],
+   "titulo": "Eisenkot anuncia governo e pode encerrar a era Netanyahu em Israel",
+   "aconteceu": "O ex-chefe do Exército Gadi Eisenkot, líder do partido Yashar, avisou ao presidente Isaac Herzog no domingo (6) que conseguiu formar o 38º governo de Israel, horas antes de seu mandato para negociar expirar. Ele dispensou a prorrogação de duas semanas para não dar mais tempo a Netanyahu como premiê interino. A coalizão de emergência agora precisa passar num voto de confiança no Knesset, que pela lei deve ocorrer em até sete dias. Os relatos ainda divergem sobre quantos deputados o bloco garante.",
+   "importa": "Seria o fim do ciclo mais longo de Netanyahu no poder. Um governo centrista pode mudar a postura de Israel na guerra com o Irã, na pacificação de Gaza e nas relações com os EUA e a Europa. Trump já disse que Israel não deveria retomar ataques ao Irã antes de ter um governo estável.",
+   "observar": "A data do voto no Knesset nesta semana. Se o governo for rejeitado, Netanyahu segue como interino e Herzog decide o próximo passo.",
+   "fontes": [
     {
-      "id": "israel-eisenkot",
-      "nivel": "alta",
-      "regiao": "Conflitos e geopolítica",
-      "paises": [
-        "il"
-      ],
-      "titulo": "Eisenkot anuncia governo e pode encerrar a era Netanyahu em Israel",
-      "aconteceu": "O ex-chefe do Exército Gadi Eisenkot, líder do partido Yashar, avisou ao presidente Isaac Herzog no domingo (6) que conseguiu formar o 38º governo de Israel, horas antes de seu mandato para negociar expirar. Ele dispensou a prorrogação de duas semanas para não dar mais tempo a Netanyahu como premiê interino. A coalizão de emergência agora precisa passar num voto de confiança no Knesset, que pela lei deve ocorrer em até sete dias. Os relatos ainda divergem sobre quantos deputados o bloco garante.",
-      "importa": "Seria o fim do ciclo mais longo de Netanyahu no poder. Um governo centrista pode mudar a postura de Israel na guerra com o Irã, na pacificação de Gaza e nas relações com os EUA e a Europa. Trump já disse que Israel não deveria retomar ataques ao Irã antes de ter um governo estável.",
-      "observar": "A data do voto no Knesset nesta semana. Se o governo for rejeitado, Netanyahu segue como interino e Herzog decide o próximo passo.",
-      "fontes": [
-        {
-          "nome": "Axios",
-          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
-        },
-        {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-        }
-      ]
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
     },
     {
-      "id": "ira-ormuz",
-      "nivel": "alta",
-      "regiao": "Conflitos e geopolítica",
-      "paises": [
-        "us",
-        "ir"
-      ],
-      "titulo": "Guerra com o Irã: F-16 americano caiu por fogo amigo perto de Ormuz",
-      "aconteceu": "O Comando Central dos EUA informou no domingo que, pela avaliação preliminar, o F-16 que caiu na sexta-feira perto do Estreito de Ormuz foi atingido por erro de outra aeronave americana. O piloto ejetou e foi resgatado. O Irã havia dito antes que a queda foi fogo amigo e também afirma que cinco petroleiros pegaram fogo ao tentar cruzar o estreito. O premiê do Catar defende que só a diplomacia encerra o novo normal de ataques diários a navios.",
-      "importa": "A guerra já passa de nove meses e mantém sob ameaça a principal rota de petróleo e gás do mundo. Isso pressiona o preço dos combustíveis também no Brasil. No Congresso dos EUA, a guerra virou ponto de disputa no acordo de financiamento do governo.",
-      "observar": "Novos ataques a navios em Ormuz e se o acordo orçamentário nos EUA vai incluir limites aos gastos com a guerra.",
-      "fontes": [
-        {
-          "nome": "Washington Post",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/06/us-says-f-16-that-went-down-near-iran-was-mistakenly-targeted-by-american-aircraft/"
-        },
-        {
-          "nome": "Al Jazeera (ao vivo)",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
-        }
-      ]
-    },
-    {
-      "id": "stf-dosimetria",
-      "nivel": "alta",
-      "regiao": "Brasil",
-      "paises": [
-        "br"
-      ],
-      "titulo": "STF caminha para validar a Lei da Dosimetria, que pode reduzir a pena de Bolsonaro",
-      "aconteceu": "No plenário virtual aberto na sexta (4), o relator Alexandre de Moraes votou pela constitucionalidade integral da lei e foi acompanhado por Toffoli, Gilmar Mendes, Zanin e Nunes Marques: placar de 5 a 0 até sábado. Alguns veículos relataram no domingo um sexto voto, o que formaria maioria, mas isso ainda precisa ser confirmado. O julgamento vai até 15 de dezembro. A lei muda o cálculo e a progressão das penas de condenados pelo 8 de Janeiro e pela trama golpista.",
-      "importa": "O Congresso aprovou a lei em dezembro de 2025. Lula a vetou, o veto foi derrubado em abril e Moraes suspendeu a aplicação em maio. Se for validada, a redução não é automática: Moraes vai recalcular caso a caso, incluindo a pena de Bolsonaro.",
-      "observar": "A confirmação da maioria, os votos que faltam até 15/12 e os primeiros pedidos de recálculo.",
-      "fontes": [
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf"
-        },
-        {
-          "nome": "STF",
-          "url": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/"
-        },
-        {
-          "nome": "Crusoé",
-          "url": "https://crusoe.com.br/diario/stf-tem-placar-de-4-a-0-para-manter-lei-da-dosimetria/"
-        }
-      ]
-    },
-    {
-      "id": "eua-shutdown",
-      "nivel": "alta",
-      "regiao": "EUA e Europa",
-      "paises": [
-        "us"
-      ],
-      "titulo": "EUA têm até sexta (11) para evitar um novo shutdown",
-      "aconteceu": "O financiamento provisório do governo americano acaba em 11 de dezembro. Sem novo acordo, a paralisação começa no sábado (12). Senadores dos dois partidos se disseram otimistas, mas ainda falta decidir se a extensão será ampla (com orçamento de Defesa e ajuda a desastres) ou mínima. Os democratas querem incluir limites à guerra com o Irã.",
-      "importa": "Quem negocia é um Congresso de saída: os democratas venceram Câmara e Senado nas eleições de 3 de novembro, e a nova legislatura assume em janeiro. Um shutdown perto do Natal mexe com mercados e serviços públicos e mostra como será a convivência de Trump com um Congresso de oposição.",
-      "observar": "A votação da resolução de continuidade durante a semana e se ela vai trazer alguma restrição à guerra.",
-      "fontes": [
-        {
-          "nome": "The Hill",
-          "url": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/"
-        },
-        {
-          "nome": "Jerusalem Post / Reuters",
-          "url": "https://jpost.com/american-politics/article-917226"
-        }
-      ]
-    },
-    {
-      "id": "lula4-ministerio",
-      "nivel": "media",
-      "regiao": "Brasil",
-      "paises": [
-        "br"
-      ],
-      "titulo": "Lula monta o quarto mandato: Trabuco na Fazenda e Alckmin na Segurança",
-      "aconteceu": "O banqueiro Luiz Carlos Trabuco, presidente do conselho do Bradesco, aceitou comandar a Fazenda a partir de 2027 e foi o primeiro nome confirmado do novo governo. Na quinta (3), durante a promulgação da PEC da Segurança Pública (Emenda 142), Lula assinou a MP que cria o Ministério da Segurança Pública, a ser chefiado pelo vice Geraldo Alckmin.",
-      "importa": "Trabuco é lido como um aceno ao mercado e herda o desafio do ajuste fiscal. O novo ministério passa a concentrar PF, PRF e sistema penitenciário, e a MP ainda precisa ser aprovada pelo Congresso.",
-      "observar": "Os próximos nomes do ministério e a tramitação da MP da Segurança no Congresso.",
-      "fontes": [
-        {
-          "nome": "JOTA",
-          "url": "https://www.jota.info/executivo/quem-e-luiz-carlos-trabuco-escolhido-para-comandar-o-ministerio-da-fazenda-no-lula-4"
-        },
-        {
-          "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica"
-        }
-      ]
-    },
-    {
-      "id": "racha-direita",
-      "nivel": "media",
-      "regiao": "Brasil",
-      "paises": [
-        "br"
-      ],
-      "titulo": "Racha na direita: Nikolas se afasta dos filhos de Bolsonaro e Flávio fala em \"traíras\"",
-      "aconteceu": "O deputado Nikolas Ferreira (PL-MG) deixou de seguir Eduardo, Carlos e Jair Renan Bolsonaro no Instagram, mas continua seguindo Jair, Michelle e Flávio. No fim de semana, os três filhos criticaram aliados que consideram desleais. Flávio, derrotado na eleição presidencial, publicou um texto chamando ex-aliados de \"traíras\", sem citar nomes. O texto foi lido como recado a Nikolas e ao governador Tarcísio de Freitas.",
-      "importa": "Depois da derrota de outubro, a oposição está disputando quem vai liderá-la. Uma das faíscas foi Nikolas ter desejado sorte ao país e falado bem de Trabuco.",
-      "observar": "Se a briga chega ao comando do PL e às articulações para 2028 e 2030.",
-      "fontes": [
-        {
-          "nome": "Revista Fórum",
-          "url": "https://revistaforum.com.br/politica/nikolas-deixa-seguir-bolsonaro/"
-        },
-        {
-          "nome": "Jornal de Brasília",
-          "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/trairas-flavio-bolsonaro-mira-nikolas-em-textao-e-amplia-racha-na-direita/"
-        }
-      ]
-    },
-    {
-      "id": "stf-vaga",
-      "nivel": "media",
-      "regiao": "Brasil",
-      "paises": [
-        "br"
-      ],
-      "titulo": "Indicação para a vaga de Barroso no STF fica para 2027",
-      "aconteceu": "Lula decidiu deixar para o ano que vem a indicação para a cadeira aberta desde outubro de 2025 e comunicou a decisão a Davi Alcolumbre e a ministros do Supremo. Perguntado se escolheria uma mulher, respondeu \"muitas mulheres\" e lembrou que terá quatro indicações no novo mandato.",
-      "importa": "O Senado rejeitou Jorge Messias em abril, uma derrota histórica para o governo. A indicação vai cair na nova composição do Senado, que toma posse em fevereiro.",
-      "observar": "A pressão por uma mulher negra na vaga e a relação do Planalto com Alcolumbre.",
-      "fontes": [
-        {
-          "nome": "DGABC",
-          "url": "https://www.dgabc.com.br/Noticia/4371995/lula-deixa-indicacao-para-vaga-no-stf-para-2027"
-        },
-        {
-          "nome": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/senadores-querem-que-lula-acelere-indicacao-ao-stf-para-votar-ainda-em-2026"
-        }
-      ]
-    },
-    {
-      "id": "caso-master",
-      "nivel": "media",
-      "regiao": "Brasil",
-      "paises": [
-        "br"
-      ],
-      "titulo": "Caso Master: PF tem dez dias para detalhar menções a quatro ministros do STF",
-      "aconteceu": "A pedido da PGR, que considerou insuficientes os relatórios iniciais, Fachin deu à Polícia Federal, na quinta (3), dez dias para complementar os documentos sobre menções a Moraes, André Mendonça, Toffoli e Nunes Marques nas investigações do Banco Master.",
-      "importa": "O caso abriu em setembro a maior crise interna do Supremo em anos. Ser mencionado não significa ser investigado, mas a PGR vai usar os relatórios para decidir se há indícios.",
-      "observar": "A entrega dos relatórios, prevista para por volta de 13/12, e a manifestação da PGR.",
-      "fontes": [
-        {
-          "nome": "Congresso em Foco",
-          "url": "https://www.congressoemfoco.com.br/noticia/132150/fachin-da-dez-dias-para-pf-complementar-relatorios-sobre-caso-master"
-        },
-        {
-          "nome": "CNN Brasil",
-          "url": "https://cnnbrasil.com.br/politica/fachin-envia-relatorios-do-caso-master-a-ministros-do-stf"
-        }
-      ]
-    },
-    {
-      "id": "ucrania",
-      "nivel": "media",
-      "regiao": "Conflitos e geopolítica",
-      "paises": [
-        "ua",
-        "ru",
-        "gb"
-      ],
-      "titulo": "Ucrânia: ataques continuam e a Europa desenha suas condições para negociar",
-      "aconteceu": "Segundo o Kyiv Independent, ataques russos mataram 13 pessoas num único dia; um deles atingiu, com um drone, pessoas reunidas em volta de uma árvore de Natal em Zaporizhzhia. Segundo o Politico, os aliados europeus fecharam um modelo de negociação que alivia as sanções aos poucos e as restabelece automaticamente se Moscou descumprir o acordo. A chefe do MI6, Blaise Metreweli, acusou a Rússia de sabotagem, assassinatos e ciberataques na Europa.",
-      "importa": "O diretor da CIA avalia que Putin pode partir para a diplomacia se a ofensiva de inverno falhar. Pelos números do MI6, a Rússia ganhou só 0,3% do território ucraniano em 2026. Nos EUA, 38 parlamentares pediram a Trump que tire Steve Witkoff das negociações.",
-      "observar": "Se haverá nova rodada de conversas mediadas pelos EUA e a reação de Moscou ao modelo europeu.",
-      "fontes": [
-        {
-          "nome": "Kyiv Independent",
-          "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
-        },
-        {
-          "nome": "Defence Industry Europe",
-          "url": "https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/"
-        }
-      ]
-    },
-    {
-      "id": "gaza",
-      "nivel": "media",
-      "regiao": "Conflitos e geopolítica",
-      "paises": [
-        "il",
-        "ps"
-      ],
-      "titulo": "Israel mata o chefe do braço armado do Hamas em Gaza",
-      "aconteceu": "Um ataque israelense a um prédio na Cidade de Gaza no domingo (6) matou Nafez Sabih, chefe militar do Hamas. Enquanto isso, o enviado do Board of Peace de Trump, Nickolay Mladenov, disse no Fórum de Doha que foi preciso uma pressão enorme sobre Israel para aliviar a crise humanitária. Os primeiros soldados da força internacional de estabilização virão de Uganda e Marrocos.",
-      "importa": "O cessar-fogo em Gaza é frágil e depende da força internacional. Um eventual governo Eisenkot pode mudar a postura israelense.",
-      "observar": "A resposta do Hamas e a chegada das tropas de estabilização.",
-      "fontes": [
-        {
-          "nome": "Times of Israel",
-          "url": "https://www.timesofisrael.com/"
-        },
-        {
-          "nome": "FDD Overnight Brief",
-          "url": "https://www.fdd.org/overnight-brief/december-1-2026/"
-        }
-      ]
-    },
-    {
-      "id": "copom",
-      "nivel": "media",
-      "regiao": "América Latina e economia",
-      "paises": [
-        "br"
-      ],
-      "titulo": "Copom decide os juros na quarta (9), com a Selic em 13,75%",
-      "aconteceu": "O Banco Central faz nesta terça e quarta a última reunião do ano. A Selic está em 13,75% desde setembro, e o boletim Focus aponta expectativa de corte para 13,50%. O IPCA de novembro sai na sexta (11).",
-      "importa": "É o último sinal de política monetária antes da troca na Fazenda e do início do quarto mandato de Lula. Juros mais baixos aliviam a dívida e o crédito.",
-      "observar": "A decisão na quarta, a partir das 18h30, e o tom do comunicado sobre 2027.",
-      "fontes": [
-        {
-          "nome": "Rankia",
-          "url": "https://rankia.com.br/proxima-reuniao-copom/"
-        },
-        {
-          "nome": "Economia Dicas",
-          "url": "https://economiadicas.com.br/copom-de-dezembro-de-2026-data-selic-e-o-que-esperar/"
-        }
-      ]
-    },
-    {
-      "id": "bets",
-      "nivel": "baixa",
-      "regiao": "Brasil",
-      "paises": [
-        "br"
-      ],
-      "titulo": "Lula promete \"zerar\" as bets; MP da proibição depende do Congresso",
-      "aconteceu": "Numa live com André Janones no domingo (6), Lula disse que a PF está bloqueando os sites de apostas que surgiram depois da proibição. Ele citou a alta de 5,7% nas vendas dos supermercados em outubro, que a Abras atribui em parte ao fim das bets.",
-      "importa": "A MP de setembro proibiu as apostas on-line, mas perde a validade em 5 de março de 2027 se o Congresso não a aprovar.",
-      "observar": "Se a MP entra na pauta antes do recesso de 22 de dezembro.",
-      "fontes": [
-        {
-          "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line"
-        },
-        {
-          "nome": "Meio News",
-          "url": "https://www.meionews.com/politica/lula-quer-zerar-bets-e-afirma-que-pf-tenta-barrar-novos-sites-583151"
-        }
-      ]
-    },
-    {
-      "id": "venezuela",
-      "nivel": "baixa",
-      "regiao": "América Latina e economia",
-      "paises": [
-        "ve"
-      ],
-      "titulo": "Venezuela: Delcy Rodríguez promete indultos a manifestantes em dezembro",
-      "aconteceu": "A presidente encarregada, no cargo desde janeiro, quando os EUA capturaram Nicolás Maduro, anunciou indultos para quem participou de protestos da oposição nas últimas décadas e apresentou um plano econômico até 2040. No domingo, condenou a violência política depois de incidentes numa missa em Guanare.",
-      "importa": "A transição venezuelana mexe com fronteira, migração e comércio com o Brasil.",
-      "observar": "A publicação dos indultos e as reações da oposição.",
-      "fontes": [
-        {
-          "nome": "AP via Local10",
-          "url": "https://www.local10.com/espanol/2026/12/01/presidenta-encargada-de-venezuela-dice-otorgara-indultos-en-diciembre-a-participantes-en-protestas/"
-        }
-      ]
-    },
-    {
-      "id": "mercosul",
-      "nivel": "baixa",
-      "regiao": "América Latina e economia",
-      "paises": [
-        "ar",
-        "uy",
-        "eu"
-      ],
-      "titulo": "Milei assume o Mercosul; acordo com a UE já mostra efeito no comércio",
-      "aconteceu": "Na cúpula de Montevidéu, Javier Milei recebeu de Yamandú Orsi a presidência rotativa do bloco. Segundo o comissário europeu Maroš Šefčovič, desde a entrada em vigor provisória do acordo UE–Mercosul, em maio, as exportações do Mercosul para a Europa subiram 27%.",
-      "importa": "O acordo comercial de Milei com os EUA levanta dúvidas sobre a integração regional e a relação com o Brasil. Milei já prometeu vencer no primeiro turno em 2027.",
-      "observar": "A votação do acordo EUA–Argentina no Senado argentino e a greve geral da CGT marcada para 21/12.",
-      "fontes": [
-        {
-          "nome": "MercoPress",
-          "url": "https://en.mercopress.com/argentina"
-        },
-        {
-          "nome": "Misto Brasil",
-          "url": "https://mistobrasil.com/2026/12/04/acordo-entre-a-ue-e-o-mercosul-esta-dando-resultado/"
-        }
-      ]
-    },
-    {
-      "id": "taiwan",
-      "nivel": "baixa",
-      "regiao": "Conflitos e geopolítica",
-      "paises": [
-        "tw",
-        "cn"
-      ],
-      "titulo": "Taiwan espera mais pressão da China no quarto mandato de Xi",
-      "aconteceu": "O chefe do Conselho de Assuntos Continentais de Taiwan disse que Pequim deve usar meios mais agressivos depois que Xi garantir o quarto mandato, no congresso do partido no fim de 2027. Analistas consideram baixo o risco de conflito armado no ano que vem. Taiwan também se juntou a uma investigação dos EUA sobre servidores de IA desviados para a China.",
-      "importa": "O Estreito de Taiwan e a disputa por chips de IA são o pano de fundo da rivalidade EUA–China.",
-      "observar": "Patrulhas da guarda costeira chinesa e novos controles de exportação.",
-      "fontes": [
-        {
-          "nome": "Reuters via Quews",
-          "url": "https://quews.news/taiwan-expects-even-greater/"
-        },
-        {
-          "nome": "Taipei Times",
-          "url": "https://taipeitimes.com/News/taiwan/archives/2026/12/07/2003869027"
-        }
-      ]
-    },
-    {
-      "id": "waltz",
-      "nivel": "baixa",
-      "regiao": "EUA e Europa",
-      "paises": [
-        "us"
-      ],
-      "titulo": "Mike Waltz será o novo porta-voz da Casa Branca",
-      "aconteceu": "Escolhido por Trump na sexta (4), Waltz disse no Fox News Sunday que vai defender o presidente com vigor nas entrevistas coletivas. Ele assume em 1º de janeiro, depois de meses sem porta-voz oficial.",
-      "importa": "A rotatividade na equipe de Trump continua alta depois das eleições de meio de mandato.",
-      "observar": "As primeiras coletivas em janeiro.",
-      "fontes": [
-        {
-          "nome": "Bloomberg",
-          "url": "https://bloomberg.com/news/articles/2026-12-06/mike-waltz-vows-vigorous-briefing-room-defense-of-trump"
-        }
-      ]
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
     }
+   ]
+  },
+  {
+   "id": "ira-ormuz",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "us",
+    "ir"
+   ],
+   "titulo": "Guerra com o Irã: F-16 americano caiu por fogo amigo perto de Ormuz",
+   "aconteceu": "O Comando Central dos EUA informou no domingo que, pela avaliação preliminar, o F-16 que caiu na sexta-feira perto do Estreito de Ormuz foi atingido por erro de outra aeronave americana. O piloto ejetou e foi resgatado. O Irã havia dito antes que a queda foi fogo amigo e também afirma que cinco petroleiros pegaram fogo ao tentar cruzar o estreito. O premiê do Catar defende que só a diplomacia encerra o novo normal de ataques diários a navios.",
+   "importa": "A guerra já passa de nove meses e mantém sob ameaça a principal rota de petróleo e gás do mundo. Isso pressiona o preço dos combustíveis também no Brasil. No Congresso dos EUA, a guerra virou ponto de disputa no acordo de financiamento do governo.",
+   "observar": "Novos ataques a navios em Ormuz e se o acordo orçamentário nos EUA vai incluir limites aos gastos com a guerra.",
+   "fontes": [
+    {
+     "nome": "Washington Post",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/06/us-says-f-16-that-went-down-near-iran-was-mistakenly-targeted-by-american-aircraft/"
+    },
+    {
+     "nome": "Al Jazeera (ao vivo)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft"
+    }
+   ]
+  },
+  {
+   "id": "stf-dosimetria",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "STF caminha para validar a Lei da Dosimetria, que pode reduzir a pena de Bolsonaro",
+   "aconteceu": "No plenário virtual aberto na sexta (4), o relator Alexandre de Moraes votou pela constitucionalidade integral da lei e foi acompanhado por Toffoli, Gilmar Mendes, Zanin e Nunes Marques: placar de 5 a 0 até sábado. Alguns veículos relataram no domingo um sexto voto, o que formaria maioria, mas isso ainda precisa ser confirmado. O julgamento vai até 15 de dezembro. A lei muda o cálculo e a progressão das penas de condenados pelo 8 de Janeiro e pela trama golpista.",
+   "importa": "O Congresso aprovou a lei em dezembro de 2025. Lula a vetou, o veto foi derrubado em abril e Moraes suspendeu a aplicação em maio. Se for validada, a redução não é automática: Moraes vai recalcular caso a caso, incluindo a pena de Bolsonaro.",
+   "observar": "A confirmação da maioria, os votos que faltam até 15/12 e os primeiros pedidos de recálculo.",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf"
+    },
+    {
+     "nome": "STF",
+     "url": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/"
+    },
+    {
+     "nome": "Crusoé",
+     "url": "https://crusoe.com.br/diario/stf-tem-placar-de-4-a-0-para-manter-lei-da-dosimetria/"
+    }
+   ]
+  },
+  {
+   "id": "eua-shutdown",
+   "nivel": "alta",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us"
+   ],
+   "titulo": "EUA têm até sexta (11) para evitar um novo shutdown",
+   "aconteceu": "O financiamento provisório do governo americano acaba em 11 de dezembro. Sem novo acordo, a paralisação começa no sábado (12). Senadores dos dois partidos se disseram otimistas, mas ainda falta decidir se a extensão será ampla (com orçamento de Defesa e ajuda a desastres) ou mínima. Os democratas querem incluir limites à guerra com o Irã.",
+   "importa": "Quem negocia é um Congresso de saída: os democratas venceram Câmara e Senado nas eleições de 3 de novembro, e a nova legislatura assume em janeiro. Um shutdown perto do Natal mexe com mercados e serviços públicos e mostra como será a convivência de Trump com um Congresso de oposição.",
+   "observar": "A votação da resolução de continuidade durante a semana e se ela vai trazer alguma restrição à guerra.",
+   "fontes": [
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/"
+    },
+    {
+     "nome": "Jerusalem Post / Reuters",
+     "url": "https://jpost.com/american-politics/article-917226"
+    }
+   ]
+  },
+  {
+   "id": "lula4-ministerio",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula monta o quarto mandato: Trabuco na Fazenda e Alckmin na Segurança",
+   "aconteceu": "O banqueiro Luiz Carlos Trabuco, presidente do conselho do Bradesco, aceitou comandar a Fazenda a partir de 2027 e foi o primeiro nome confirmado do novo governo. Na quinta (3), durante a promulgação da PEC da Segurança Pública (Emenda 142), Lula assinou a MP que cria o Ministério da Segurança Pública, a ser chefiado pelo vice Geraldo Alckmin.",
+   "importa": "Trabuco é lido como um aceno ao mercado e herda o desafio do ajuste fiscal. O novo ministério passa a concentrar PF, PRF e sistema penitenciário, e a MP ainda precisa ser aprovada pelo Congresso.",
+   "observar": "Os próximos nomes do ministério e a tramitação da MP da Segurança no Congresso.",
+   "fontes": [
+    {
+     "nome": "JOTA",
+     "url": "https://www.jota.info/executivo/quem-e-luiz-carlos-trabuco-escolhido-para-comandar-o-ministerio-da-fazenda-no-lula-4"
+    },
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica"
+    }
+   ]
+  },
+  {
+   "id": "racha-direita",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Racha na direita: Nikolas se afasta dos filhos de Bolsonaro e Flávio fala em \"traíras\"",
+   "aconteceu": "O deputado Nikolas Ferreira (PL-MG) deixou de seguir Eduardo, Carlos e Jair Renan Bolsonaro no Instagram, mas continua seguindo Jair, Michelle e Flávio. No fim de semana, os três filhos criticaram aliados que consideram desleais. Flávio, derrotado na eleição presidencial, publicou um texto chamando ex-aliados de \"traíras\", sem citar nomes. O texto foi lido como recado a Nikolas e ao governador Tarcísio de Freitas.",
+   "importa": "Depois da derrota de outubro, a oposição está disputando quem vai liderá-la. Uma das faíscas foi Nikolas ter desejado sorte ao país e falado bem de Trabuco.",
+   "observar": "Se a briga chega ao comando do PL e às articulações para 2028 e 2030.",
+   "fontes": [
+    {
+     "nome": "Revista Fórum",
+     "url": "https://revistaforum.com.br/politica/nikolas-deixa-seguir-bolsonaro/"
+    },
+    {
+     "nome": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/trairas-flavio-bolsonaro-mira-nikolas-em-textao-e-amplia-racha-na-direita/"
+    }
+   ]
+  },
+  {
+   "id": "stf-vaga",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Indicação para a vaga de Barroso no STF fica para 2027",
+   "aconteceu": "Lula decidiu deixar para o ano que vem a indicação para a cadeira aberta desde outubro de 2025 e comunicou a decisão a Davi Alcolumbre e a ministros do Supremo. Perguntado se escolheria uma mulher, respondeu \"muitas mulheres\" e lembrou que terá quatro indicações no novo mandato.",
+   "importa": "O Senado rejeitou Jorge Messias em abril, uma derrota histórica para o governo. A indicação vai cair na nova composição do Senado, que toma posse em fevereiro.",
+   "observar": "A pressão por uma mulher negra na vaga e a relação do Planalto com Alcolumbre.",
+   "fontes": [
+    {
+     "nome": "DGABC",
+     "url": "https://www.dgabc.com.br/Noticia/4371995/lula-deixa-indicacao-para-vaga-no-stf-para-2027"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senadores-querem-que-lula-acelere-indicacao-ao-stf-para-votar-ainda-em-2026"
+    }
+   ]
+  },
+  {
+   "id": "caso-master",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Caso Master: PF tem dez dias para detalhar menções a quatro ministros do STF",
+   "aconteceu": "A pedido da PGR, que considerou insuficientes os relatórios iniciais, Fachin deu à Polícia Federal, na quinta (3), dez dias para complementar os documentos sobre menções a Moraes, André Mendonça, Toffoli e Nunes Marques nas investigações do Banco Master.",
+   "importa": "O caso abriu em setembro a maior crise interna do Supremo em anos. Ser mencionado não significa ser investigado, mas a PGR vai usar os relatórios para decidir se há indícios.",
+   "observar": "A entrega dos relatórios, prevista para por volta de 13/12, e a manifestação da PGR.",
+   "fontes": [
+    {
+     "nome": "Congresso em Foco",
+     "url": "https://www.congressoemfoco.com.br/noticia/132150/fachin-da-dez-dias-para-pf-complementar-relatorios-sobre-caso-master"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://cnnbrasil.com.br/politica/fachin-envia-relatorios-do-caso-master-a-ministros-do-stf"
+    }
+   ]
+  },
+  {
+   "id": "ucrania",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ua",
+    "ru",
+    "gb"
+   ],
+   "titulo": "Ucrânia: ataques continuam e a Europa desenha suas condições para negociar",
+   "aconteceu": "Segundo o Kyiv Independent, ataques russos mataram 13 pessoas num único dia; um deles atingiu, com um drone, pessoas reunidas em volta de uma árvore de Natal em Zaporizhzhia. Segundo o Politico, os aliados europeus fecharam um modelo de negociação que alivia as sanções aos poucos e as restabelece automaticamente se Moscou descumprir o acordo. A chefe do MI6, Blaise Metreweli, acusou a Rússia de sabotagem, assassinatos e ciberataques na Europa.",
+   "importa": "O diretor da CIA avalia que Putin pode partir para a diplomacia se a ofensiva de inverno falhar. Pelos números do MI6, a Rússia ganhou só 0,3% do território ucraniano em 2026. Nos EUA, 38 parlamentares pediram a Trump que tire Steve Witkoff das negociações.",
+   "observar": "Se haverá nova rodada de conversas mediadas pelos EUA e a reação de Moscou ao modelo europeu.",
+   "fontes": [
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+    },
+    {
+     "nome": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/"
+    }
+   ]
+  },
+  {
+   "id": "gaza",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "il",
+    "ps"
+   ],
+   "titulo": "Israel mata o chefe do braço armado do Hamas em Gaza",
+   "aconteceu": "Um ataque israelense a um prédio na Cidade de Gaza no domingo (6) matou Nafez Sabih, chefe militar do Hamas. Enquanto isso, o enviado do Board of Peace de Trump, Nickolay Mladenov, disse no Fórum de Doha que foi preciso uma pressão enorme sobre Israel para aliviar a crise humanitária. Os primeiros soldados da força internacional de estabilização virão de Uganda e Marrocos.",
+   "importa": "O cessar-fogo em Gaza é frágil e depende da força internacional. Um eventual governo Eisenkot pode mudar a postura israelense.",
+   "observar": "A resposta do Hamas e a chegada das tropas de estabilização.",
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/"
+    },
+    {
+     "nome": "FDD Overnight Brief",
+     "url": "https://www.fdd.org/overnight-brief/december-1-2026/"
+    }
+   ]
+  },
+  {
+   "id": "copom",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Copom decide os juros na quarta (9), com a Selic em 13,75%",
+   "aconteceu": "O Banco Central faz nesta terça e quarta a última reunião do ano. A Selic está em 13,75% desde setembro, e o boletim Focus aponta expectativa de corte para 13,50%. O IPCA de novembro sai na sexta (11).",
+   "importa": "É o último sinal de política monetária antes da troca na Fazenda e do início do quarto mandato de Lula. Juros mais baixos aliviam a dívida e o crédito.",
+   "observar": "A decisão na quarta, a partir das 18h30, e o tom do comunicado sobre 2027.",
+   "fontes": [
+    {
+     "nome": "Rankia",
+     "url": "https://rankia.com.br/proxima-reuniao-copom/"
+    },
+    {
+     "nome": "Economia Dicas",
+     "url": "https://economiadicas.com.br/copom-de-dezembro-de-2026-data-selic-e-o-que-esperar/"
+    }
+   ]
+  },
+  {
+   "id": "bets",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula promete \"zerar\" as bets; MP da proibição depende do Congresso",
+   "aconteceu": "Numa live com André Janones no domingo (6), Lula disse que a PF está bloqueando os sites de apostas que surgiram depois da proibição. Ele citou a alta de 5,7% nas vendas dos supermercados em outubro, que a Abras atribui em parte ao fim das bets.",
+   "importa": "A MP de setembro proibiu as apostas on-line, mas perde a validade em 5 de março de 2027 se o Congresso não a aprovar.",
+   "observar": "Se a MP entra na pauta antes do recesso de 22 de dezembro.",
+   "fontes": [
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line"
+    },
+    {
+     "nome": "Meio News",
+     "url": "https://www.meionews.com/politica/lula-quer-zerar-bets-e-afirma-que-pf-tenta-barrar-novos-sites-583151"
+    }
+   ]
+  },
+  {
+   "id": "venezuela",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ve"
+   ],
+   "titulo": "Venezuela: Delcy Rodríguez promete indultos a manifestantes em dezembro",
+   "aconteceu": "A presidente encarregada, no cargo desde janeiro, quando os EUA capturaram Nicolás Maduro, anunciou indultos para quem participou de protestos da oposição nas últimas décadas e apresentou um plano econômico até 2040. No domingo, condenou a violência política depois de incidentes numa missa em Guanare.",
+   "importa": "A transição venezuelana mexe com fronteira, migração e comércio com o Brasil.",
+   "observar": "A publicação dos indultos e as reações da oposição.",
+   "fontes": [
+    {
+     "nome": "AP via Local10",
+     "url": "https://www.local10.com/espanol/2026/12/01/presidenta-encargada-de-venezuela-dice-otorgara-indultos-en-diciembre-a-participantes-en-protestas/"
+    }
+   ]
+  },
+  {
+   "id": "mercosul",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ar",
+    "uy",
+    "eu"
+   ],
+   "titulo": "Milei assume o Mercosul; acordo com a UE já mostra efeito no comércio",
+   "aconteceu": "Na cúpula de Montevidéu, Javier Milei recebeu de Yamandú Orsi a presidência rotativa do bloco. Segundo o comissário europeu Maroš Šefčovič, desde a entrada em vigor provisória do acordo UE–Mercosul, em maio, as exportações do Mercosul para a Europa subiram 27%.",
+   "importa": "O acordo comercial de Milei com os EUA levanta dúvidas sobre a integração regional e a relação com o Brasil. Milei já prometeu vencer no primeiro turno em 2027.",
+   "observar": "A votação do acordo EUA–Argentina no Senado argentino e a greve geral da CGT marcada para 21/12.",
+   "fontes": [
+    {
+     "nome": "MercoPress",
+     "url": "https://en.mercopress.com/argentina"
+    },
+    {
+     "nome": "Misto Brasil",
+     "url": "https://mistobrasil.com/2026/12/04/acordo-entre-a-ue-e-o-mercosul-esta-dando-resultado/"
+    }
+   ]
+  },
+  {
+   "id": "taiwan",
+   "nivel": "baixa",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "tw",
+    "cn"
+   ],
+   "titulo": "Taiwan espera mais pressão da China no quarto mandato de Xi",
+   "aconteceu": "O chefe do Conselho de Assuntos Continentais de Taiwan disse que Pequim deve usar meios mais agressivos depois que Xi garantir o quarto mandato, no congresso do partido no fim de 2027. Analistas consideram baixo o risco de conflito armado no ano que vem. Taiwan também se juntou a uma investigação dos EUA sobre servidores de IA desviados para a China.",
+   "importa": "O Estreito de Taiwan e a disputa por chips de IA são o pano de fundo da rivalidade EUA–China.",
+   "observar": "Patrulhas da guarda costeira chinesa e novos controles de exportação.",
+   "fontes": [
+    {
+     "nome": "Reuters via Quews",
+     "url": "https://quews.news/taiwan-expects-even-greater/"
+    },
+    {
+     "nome": "Taipei Times",
+     "url": "https://taipeitimes.com/News/taiwan/archives/2026/12/07/2003869027"
+    }
+   ]
+  },
+  {
+   "id": "waltz",
+   "nivel": "baixa",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us"
+   ],
+   "titulo": "Mike Waltz será o novo porta-voz da Casa Branca",
+   "aconteceu": "Escolhido por Trump na sexta (4), Waltz disse no Fox News Sunday que vai defender o presidente com vigor nas entrevistas coletivas. Ele assume em 1º de janeiro, depois de meses sem porta-voz oficial.",
+   "importa": "A rotatividade na equipe de Trump continua alta depois das eleições de meio de mandato.",
+   "observar": "As primeiras coletivas em janeiro.",
+   "fontes": [
+    {
+     "nome": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-12-06/mike-waltz-vows-vigorous-briefing-room-defense-of-trump"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "data": "8–9 dez",
+   "item": "Copom decide a Selic (quarta, a partir das 18h30)",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Esta semana",
+   "item": "Voto de confiança no Knesset sobre o governo Eisenkot",
+   "regiao": "Israel"
+  },
+  {
+   "data": "11 dez",
+   "item": "Prazo do financiamento do governo dos EUA; IPCA de novembro",
+   "regiao": "EUA / Brasil"
+  },
+  {
+   "data": "~13 dez",
+   "item": "Fim do prazo da PF para complementar os relatórios do caso Master",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "15 dez",
+   "item": "Fim do julgamento virtual da Lei da Dosimetria no STF; ata do Copom",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "19 dez",
+   "item": "Prazo para a diplomação dos eleitos em 2026",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "21 dez",
+   "item": "Greve geral da CGT contra Milei",
+   "regiao": "Argentina"
+  },
+  {
+   "data": "22 dez",
+   "item": "Último dia de trabalho do Congresso antes do recesso",
+   "regiao": "Brasil"
+  }
+ ],
+ "goias": {
+  "resumo": "Dezembro é mês de fechar as contas por aqui. A Câmara de Goiânia vota nesta semana o orçamento de R$ 11,7 bilhões para 2027, a Assembleia aprovou em um único dia a reforma que redesenha o governo Daniel Vilela a partir de 6 de janeiro, e Goiânia transformou a Guarda Civil em Polícia Municipal. No bolso: IPVA 2027 com 8% de desconto à vista e a taxa do lixo ainda em disputa na Justiça.",
+  "historias": [
+   {
+    "id": "go-loa-goiania",
+    "nivel": "alta",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Orçamento de Goiânia para 2027, de R$ 11,7 bi, vai ao plenário nesta semana",
+    "aconteceu": "Na quinta (3), a Comissão Mista da Câmara aprovou o relatório do vereador Ronilson Reis (Solidariedade) para a Lei Orçamentária de 2027. A previsão de receita é de R$ 11,7 bilhões, 8,2% acima da deste ano. Todas as 929 emendas impositivas dos vereadores foram acatadas: somam cerca de R$ 198,8 milhões, 2% da receita corrente líquida, ou mais de R$ 5,3 milhões por vereador. Das 51 mudanças propostas no texto, quase todas caíram, entre elas escola cívico-militar e um Samu psiquiátrico.",
+    "importa": "A LOA define quanto a prefeitura pode gastar em cada área no ano que vem, incluindo as obras que cada vereador indica no seu bairro. Há atrito: segundo o painel da própria prefeitura citado pelo jornal O Hoje, só 22% das emendas impositivas deste ano foram pagas.",
+    "observar": "As duas votações em plenário, previstas para 8 e 9 de dezembro, e se as emendas de 2027 serão de fato executadas.",
+    "fontes": [
+     {
+      "nome": "Câmara Municipal de Goiânia",
+      "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/loa-2027-e-aprovada-na-comissao-mista"
+     },
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/orcamento-de-goiania-para-2027-avanca-na-camara-e-segue-ao-plenario/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/03/mista-aprova-loa-de-2027-de-goiania-com-rejeicao-da-maioria-de-emendas/"
+     }
+    ],
+    "afeta": "É daqui que sai o dinheiro para asfalto, drenagem, postos de saúde e escolas da sua região. Entre as obras incluídas estão um viaduto na Perimetral Norte e drenagem na Boulevard Conde dos Arcos."
+   },
+   {
+    "id": "go-reforma-daniel",
+    "nivel": "alta",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Alego aprova em um dia a reforma que redesenha o governo Daniel Vilela",
+    "aconteceu": "Na quarta (2), a Assembleia aprovou em definitivo a reforma administrativa do governador, convocando duas sessões extraordinárias para votar tudo no mesmo dia. O texto cria seis secretarias e extingue a Secretaria-Geral de Governo, a da Retomada e a de Infraestrutura. Daniel já sancionou a lei (24.664/2026), que também fixa um teto anual de quase R$ 1 bilhão para cargos comissionados e gratificações. Tudo passa a valer em 6 de janeiro de 2027, quando começa o novo mandato.",
+    "importa": "É a primeira estrutura de governo feita do jeito de Daniel, que assumiu em março no lugar de Ronaldo Caiado e foi eleito em outubro. Entre as novas pastas estão uma de enfrentamento à violência contra a mulher e uma de Minas e Energia. O governador disse que só vai escolher os secretários depois da reforma aprovada.",
+    "observar": "O anúncio dos nomes do novo secretariado e se partidos como o PL ganham espaço na base, como especulam os jornais locais.",
+    "fontes": [
+     {
+      "nome": "Alego",
+      "url": "https://portal.al.go.leg.br/noticias/168895"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/02/com-tramitacao-relampago-alego-aprova-reforma-administrativa-de-daniel/"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/limite-de-quase-r-1-bilh-o-para-gastos-com-cargos-comissionados-e-gratificac-es-e-sancionado-por-daniel-vilela-1.3488654"
+     }
+    ],
+    "afeta": "Muda quem cuida de quê no estado (por exemplo, obras de rodovias, que eram da Seinfra), o que pode atrasar ou acelerar serviços no início de 2027."
+   },
+   {
+    "id": "go-policia-municipal",
+    "nivel": "alta",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Guarda Civil de Goiânia vira Polícia Municipal; Alego libera o modelo para todo o estado",
+    "aconteceu": "A Câmara de Goiânia aprovou em definitivo e por unanimidade, na quinta (3), a transformação da Guarda Civil Metropolitana em Polícia Municipal, proposta do presidente da Casa, Romário Policarpo, que tramitava desde 2017. No mesmo dia, a Assembleia aprovou em segundo turno, com 27 votos, a emenda à Constituição estadual que permite aos municípios criarem polícias municipais. Cada prefeito decide se adere.",
+    "importa": "A mudança ganhou força com a PEC da Segurança aprovada no Congresso. A nova polícia é de natureza civil: faz patrulhamento preventivo, mas não investiga crimes, papel que continua com as polícias Civil e Federal. Uma tentativa anterior da prefeitura de rebatizar a GCM tinha esbarrado num impasse jurídico.",
+    "observar": "A regulamentação pela prefeitura e se Aparecida e outras cidades da região seguem o mesmo caminho.",
+    "fontes": [
+     {
+      "nome": "Mais Goiás (Câmara)",
+      "url": "https://www.maisgoias.com.br/cidades/camara-de-goiania-aprova-em-definitivo-transformacao-da-guarda-civil-em-policia-municipal/"
+     },
+     {
+      "nome": "Mais Goiás (Alego)",
+      "url": "https://www.maisgoias.com.br/cidades/assembleia-legislativa-aprova-pec-que-abre-caminho-para-criacao-de-policias-municipais-em-goias/"
+     }
+    ],
+    "afeta": "Os agentes que você vê na rua continuam os mesmos, mas com nome, regras e atribuições novas no patrulhamento da cidade."
+   },
+   {
+    "id": "go-ipva-2027",
+    "nivel": "media",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "IPVA 2027 terá 8% de desconto para quem pagar à vista até 15 de janeiro",
+    "aconteceu": "A Secretaria Estadual da Economia publicou uma instrução normativa que dá 8% de desconto no IPVA de 2027 para quem pagar em parcela única, com vencimento em 15 de janeiro. É o mesmo desconto de 2025 e 2026.",
+    "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Manter o desconto ajuda a antecipar arrecadação num ano em que o governo prevê fechar as contas com déficit primário.",
+    "observar": "O calendário completo de vencimentos por final de placa para quem preferir parcelar.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/opiniao/coluna-giro/ipva-2027-goias-tera-desconto-de-8-para-pagamento-em-parcela-unica-1.3486565"
+     }
+    ],
+    "afeta": "Se você tem carro ou moto em Goiás e consegue pagar de uma vez, economiza 8% pagando até 15 de janeiro."
+   },
+   {
+    "id": "go-taxa-lixo",
+    "nivel": "media",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Taxa do lixo em Goiânia segue em disputa na Justiça para 2027",
+    "aconteceu": "Em outubro, o Tribunal de Justiça de Goiás declarou inconstitucional a fórmula usada para calcular a Taxa de Limpeza Pública. A prefeitura recorreu e, no fim do mês, conseguiu manter por enquanto os descontos de até 75% e as isenções para famílias de baixa renda. A cobrança segue até dezembro de 2026.",
+    "importa": "A taxa existe desde julho de 2025, é cobrada na conta de água e paga a coleta e a limpeza urbana. Vereadores se dividem: a ação contra o cálculo foi atribuída à vereadora Aava Santiago, e colegas dizem que ela pode acabar levando à cobrança integral para os mais pobres.",
+    "observar": "O valor e as regras da taxa para 2027 e o julgamento final do recurso da prefeitura.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/taxa-do-lixo-continuara-sendo-cobrada-ate-dezembro-em-goiania-diz-procuradora-880736/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/10/28/decisao-do-tj-go-mantem-descontos-na-taxa-do-lixo-em-goiania/"
+     },
+     {
+      "nome": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/politica/taxa-do-lixo-vereadores-alertam-para-risco-de-cobranca-integral-a-familias-de-baixa-renda/"
+     }
+    ],
+    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção."
+   },
+   {
+    "id": "go-loa-estado",
+    "nivel": "media",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Orçamento de Goiás para 2027, de R$ 54,3 bi, tramita na Alego com previsão de déficit",
+    "aconteceu": "A proposta do governo para 2027 prevê R$ 54,31 bilhões em receitas e despesas e está em análise na Assembleia, com relatoria de Wagner Neto (Solidariedade). Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG, e cobrou mudança na contribuição de 14,25% paga por aposentados. A LDO aprovada em julho já indicava que o estado deve fechar 2027 com déficit primário.",
+    "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados. A infraestrutura continua prioridade, com cerca de R$ 4,2 bilhões previstos.",
+    "observar": "A votação antes do recesso de fim de ano e a disputa sobre a contribuição dos aposentados.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
+     },
+     {
+      "nome": "Governo de Goiás",
+      "url": "https://goias.gov.br/economia/economia-apresenta-resultados-fiscais-do-2o-quadrimestre-e-proposta-orcamentaria-de-2027-na-alego/"
+     },
+     {
+      "nome": "O Popular (editorial)",
+      "url": "https://opopular.com.br/opiniao/editorial/contas-no-vermelho-1.3431004"
+     }
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
+   },
+   {
+    "id": "go-ibs-municipios",
+    "nivel": "media",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Governo muda as regras de divisão do novo imposto (IBS) entre as 246 cidades",
+    "aconteceu": "Na sexta (4), Daniel Vilela enviou à Alego, com pedido de urgência, um projeto que adapta Goiás às regras da reforma tributária para repartir com os municípios a parte estadual do IBS, o imposto que vai substituir o ICMS. O critério de atividade econômica perde peso e entra, por exemplo, o tamanho da população.",
+    "importa": "Hoje 25% do ICMS vai para as prefeituras. A troca de critérios muda quem ganha e quem perde receita nos próximos anos, o que interessa diretamente a Goiânia e às cidades industriais do interior.",
+    "observar": "A votação na Alego e a reação de prefeitos e das associações de municípios.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/governo-de-goias-altera-regras-para-cota-de-municipios-do-ibs-1.3488452"
+     }
+    ],
+    "afeta": "No longo prazo, pesa no caixa da prefeitura de Goiânia e, portanto, nos serviços da cidade."
+   },
+   {
+    "id": "go-alego-pecs",
+    "nivel": "baixa",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Alego também aprova PEC da Polícia Legislativa, com polêmica sobre emendas",
+    "aconteceu": "Na primeira semana de dezembro, a Assembleia aprovou a PEC do presidente da Casa, Bruno Peixoto (União Brasil), que reconhece a Polícia Legislativa como órgão permanente. Segundo o Jornal Opção, o texto ganhou na votação um trecho sem relação com o tema, um jabuti, sobre o repasse de emendas parlamentares a entidades de municípios (AGM e FGM).",
+    "importa": "Peixoto foi o deputado federal mais votado de Goiás em outubro e deixa a Alego em fevereiro. A briga sobre emendas mostra a disputa por recursos no fim da legislatura.",
+    "observar": "A promulgação e se o trecho sobre emendas será questionado.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-em-primeiro-turno-pec-da-policia-legislativa-com-jabuti-sobre-repasse-de-emendas-a-agm-e-a-fgm-901984/"
+     },
+     {
+      "nome": "Alego",
+      "url": "https://portal.al.go.leg.br/noticias/168971"
+     }
+    ]
+   },
+   {
+    "id": "go-mabel-2028",
+    "nivel": "baixa",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Mabel chega à metade do mandato e já fala em reeleição em 2028",
+    "aconteceu": "Ao completar dois anos no cargo, o prefeito Sandro Mabel (União Brasil) disse que superou o caos fiscal herdado e que a avaliação popular melhorou desde meados de 2026. Ele quer fazer uma reforma no secretariado no início de 2027, com indicações partidárias, e afirmou que quer seguir prefeito. Sobre uma possível candidatura do senador eleito Gustavo Gayer (PL) em 2028, disse que qualquer um em condições legais pode concorrer.",
+    "importa": "A partir de 2027 a cobrança passa a ser por entregas: Mabel promete concluir a Avenida Leste-Oeste, o prolongamento da Goiás Norte e um novo anel viário.",
+    "observar": "A reforma do secretariado municipal e o desenho das alianças para 2028.",
+    "fontes": [
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/02/mabel-reage-a-possibilidade-de-gayer-disputar-prefeitura-de-goiania-em-2028/"
+     },
+     {
+      "nome": "Rádio Bandeirantes Goiânia",
+      "url": "https://radiobandeirantesgoiania.com.br/sandro-mabel-goiania"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/mabel-diz-que-caiado-n-o-esta-preocupado-com-2028-1.3486987"
+     }
+    ]
+   },
+   {
+    "id": "go-camara-novos",
+    "nivel": "baixa",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Câmara de Goiânia terá sete vereadores novos em fevereiro",
+    "aconteceu": "Sete vereadores da capital foram eleitos em outubro, seis para a Alego e um para a Câmara dos Deputados, e deixam a Câmara Municipal em 1º de fevereiro de 2027. As vagas vão para os suplentes da eleição de 2024. Em novembro, os vereadores também aprovaram por unanimidade o projeto do vai e vem, que deixa suplentes assumirem temporariamente outros mandatos sem perder a cadeira na Câmara.",
+    "importa": "A troca mexe no equilíbrio entre a base de Mabel e a oposição justamente quando começam as votações de 2027.",
+    "observar": "Quem assume e a nova correlação de forças na Câmara.",
+    "fontes": [
+     {
+      "nome": "Conexão Record",
+      "url": "https://www.conexaorecord.com.br/eleicoes-de-2026-levam-sete-vereadores-a-deixar-a-camara-de-goiania-veja-quem-assume-as-vagas/"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-de-goiania-aprova-projeto-do-vai-e-vem-que-permite-a-vereadores-assumir-outros-mandatos-sem-perder-cadeira-889481/"
+     }
+    ]
+   }
   ],
   "agenda": [
-    {
-      "data": "8–9 dez",
-      "item": "Copom decide a Selic (quarta, a partir das 18h30)",
-      "regiao": "Brasil"
-    },
-    {
-      "data": "Esta semana",
-      "item": "Voto de confiança no Knesset sobre o governo Eisenkot",
-      "regiao": "Israel"
-    },
-    {
-      "data": "11 dez",
-      "item": "Prazo do financiamento do governo dos EUA; IPCA de novembro",
-      "regiao": "EUA / Brasil"
-    },
-    {
-      "data": "~13 dez",
-      "item": "Fim do prazo da PF para complementar os relatórios do caso Master",
-      "regiao": "Brasil"
-    },
-    {
-      "data": "15 dez",
-      "item": "Fim do julgamento virtual da Lei da Dosimetria no STF; ata do Copom",
-      "regiao": "Brasil"
-    },
-    {
-      "data": "19 dez",
-      "item": "Prazo para a diplomação dos eleitos em 2026",
-      "regiao": "Brasil"
-    },
-    {
-      "data": "21 dez",
-      "item": "Greve geral da CGT contra Milei",
-      "regiao": "Argentina"
-    },
-    {
-      "data": "22 dez",
-      "item": "Último dia de trabalho do Congresso antes do recesso",
-      "regiao": "Brasil"
-    }
+   {
+    "data": "8–9 dez",
+    "item": "Plenário da Câmara de Goiânia vota o orçamento de 2027",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "Dezembro",
+    "item": "Alego vota o orçamento estadual de 2027 antes do recesso (data a confirmar)",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "Até 19 dez",
+    "item": "Diplomação dos eleitos de 2026 pelo TRE-GO",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "6 jan",
+    "item": "Começa o novo mandato de Daniel Vilela e passa a valer a reforma administrativa",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "15 jan",
+    "item": "Vence o IPVA 2027 em cota única, com 8% de desconto",
+    "regiao": "No seu bolso"
+   },
+   {
+    "data": "1º fev",
+    "item": "Posse da nova bancada federal e dos novos deputados estaduais; sete novos vereadores em Goiânia",
+    "regiao": "Goiás"
+   }
   ],
-  "goias": {
-    "resumo": "Dezembro é mês de fechar as contas por aqui. A Câmara de Goiânia vota nesta semana o orçamento de R$ 11,7 bilhões para 2027, a Assembleia aprovou em um único dia a reforma que redesenha o governo Daniel Vilela a partir de 6 de janeiro, e Goiânia transformou a Guarda Civil em Polícia Municipal. No bolso: IPVA 2027 com 8% de desconto à vista e a taxa do lixo ainda em disputa na Justiça.",
-    "historias": [
-      {
-        "id": "go-loa-goiania",
-        "nivel": "alta",
-        "regiao": "Goiânia",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Orçamento de Goiânia para 2027, de R$ 11,7 bi, vai ao plenário nesta semana",
-        "aconteceu": "Na quinta (3), a Comissão Mista da Câmara aprovou o relatório do vereador Ronilson Reis (Solidariedade) para a Lei Orçamentária de 2027. A previsão de receita é de R$ 11,7 bilhões, 8,2% acima da deste ano. Todas as 929 emendas impositivas dos vereadores foram acatadas: somam cerca de R$ 198,8 milhões, 2% da receita corrente líquida, ou mais de R$ 5,3 milhões por vereador. Das 51 mudanças propostas no texto, quase todas caíram, entre elas escola cívico-militar e um Samu psiquiátrico.",
-        "importa": "A LOA define quanto a prefeitura pode gastar em cada área no ano que vem, incluindo as obras que cada vereador indica no seu bairro. Há atrito: segundo o painel da própria prefeitura citado pelo jornal O Hoje, só 22% das emendas impositivas deste ano foram pagas.",
-        "observar": "As duas votações em plenário, previstas para 8 e 9 de dezembro, e se as emendas de 2027 serão de fato executadas.",
-        "afeta": "É daqui que sai o dinheiro para asfalto, drenagem, postos de saúde e escolas da sua região. Entre as obras incluídas estão um viaduto na Perimetral Norte e drenagem na Boulevard Conde dos Arcos.",
-        "fontes": [
-          {
-            "nome": "Câmara Municipal de Goiânia",
-            "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/loa-2027-e-aprovada-na-comissao-mista"
-          },
-          {
-            "nome": "Tribuna do Planalto",
-            "url": "https://tribunadoplanalto.com.br/orcamento-de-goiania-para-2027-avanca-na-camara-e-segue-ao-plenario/"
-          },
-          {
-            "nome": "O Hoje",
-            "url": "https://ohoje.com/2026/12/03/mista-aprova-loa-de-2027-de-goiania-com-rejeicao-da-maioria-de-emendas/"
-          }
-        ]
-      },
-      {
-        "id": "go-reforma-daniel",
-        "nivel": "alta",
-        "regiao": "Governo de Goiás",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Alego aprova em um dia a reforma que redesenha o governo Daniel Vilela",
-        "aconteceu": "Na quarta (2), a Assembleia aprovou em definitivo a reforma administrativa do governador, convocando duas sessões extraordinárias para votar tudo no mesmo dia. O texto cria seis secretarias e extingue a Secretaria-Geral de Governo, a da Retomada e a de Infraestrutura. Daniel já sancionou a lei (24.664/2026), que também fixa um teto anual de quase R$ 1 bilhão para cargos comissionados e gratificações. Tudo passa a valer em 6 de janeiro de 2027, quando começa o novo mandato.",
-        "importa": "É a primeira estrutura de governo feita do jeito de Daniel, que assumiu em março no lugar de Ronaldo Caiado e foi eleito em outubro. Entre as novas pastas estão uma de enfrentamento à violência contra a mulher e uma de Minas e Energia. O governador disse que só vai escolher os secretários depois da reforma aprovada.",
-        "observar": "O anúncio dos nomes do novo secretariado e se partidos como o PL ganham espaço na base, como especulam os jornais locais.",
-        "afeta": "Muda quem cuida de quê no estado (por exemplo, obras de rodovias, que eram da Seinfra), o que pode atrasar ou acelerar serviços no início de 2027.",
-        "fontes": [
-          {
-            "nome": "Alego",
-            "url": "https://portal.al.go.leg.br/noticias/168895"
-          },
-          {
-            "nome": "O Hoje",
-            "url": "https://ohoje.com/2026/12/02/com-tramitacao-relampago-alego-aprova-reforma-administrativa-de-daniel/"
-          },
-          {
-            "nome": "O Popular",
-            "url": "https://opopular.com.br/politica/limite-de-quase-r-1-bilh-o-para-gastos-com-cargos-comissionados-e-gratificac-es-e-sancionado-por-daniel-vilela-1.3488654"
-          }
-        ]
-      },
-      {
-        "id": "go-policia-municipal",
-        "nivel": "alta",
-        "regiao": "Deputados e vereadores",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Guarda Civil de Goiânia vira Polícia Municipal; Alego libera o modelo para todo o estado",
-        "aconteceu": "A Câmara de Goiânia aprovou em definitivo e por unanimidade, na quinta (3), a transformação da Guarda Civil Metropolitana em Polícia Municipal, proposta do presidente da Casa, Romário Policarpo, que tramitava desde 2017. No mesmo dia, a Assembleia aprovou em segundo turno, com 27 votos, a emenda à Constituição estadual que permite aos municípios criarem polícias municipais. Cada prefeito decide se adere.",
-        "importa": "A mudança ganhou força com a PEC da Segurança aprovada no Congresso. A nova polícia é de natureza civil: faz patrulhamento preventivo, mas não investiga crimes, papel que continua com as polícias Civil e Federal. Uma tentativa anterior da prefeitura de rebatizar a GCM tinha esbarrado num impasse jurídico.",
-        "observar": "A regulamentação pela prefeitura e se Aparecida e outras cidades da região seguem o mesmo caminho.",
-        "afeta": "Os agentes que você vê na rua continuam os mesmos, mas com nome, regras e atribuições novas no patrulhamento da cidade.",
-        "fontes": [
-          {
-            "nome": "Mais Goiás (Câmara)",
-            "url": "https://www.maisgoias.com.br/cidades/camara-de-goiania-aprova-em-definitivo-transformacao-da-guarda-civil-em-policia-municipal/"
-          },
-          {
-            "nome": "Mais Goiás (Alego)",
-            "url": "https://www.maisgoias.com.br/cidades/assembleia-legislativa-aprova-pec-que-abre-caminho-para-criacao-de-policias-municipais-em-goias/"
-          }
-        ]
-      },
-      {
-        "id": "go-ipva-2027",
-        "nivel": "media",
-        "regiao": "No seu bolso",
-        "paises": [
-          "go"
-        ],
-        "titulo": "IPVA 2027 terá 8% de desconto para quem pagar à vista até 15 de janeiro",
-        "aconteceu": "A Secretaria Estadual da Economia publicou uma instrução normativa que dá 8% de desconto no IPVA de 2027 para quem pagar em parcela única, com vencimento em 15 de janeiro. É o mesmo desconto de 2025 e 2026.",
-        "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Manter o desconto ajuda a antecipar arrecadação num ano em que o governo prevê fechar as contas com déficit primário.",
-        "observar": "O calendário completo de vencimentos por final de placa para quem preferir parcelar.",
-        "afeta": "Se você tem carro ou moto em Goiás e consegue pagar de uma vez, economiza 8% pagando até 15 de janeiro.",
-        "fontes": [
-          {
-            "nome": "O Popular",
-            "url": "https://opopular.com.br/opiniao/coluna-giro/ipva-2027-goias-tera-desconto-de-8-para-pagamento-em-parcela-unica-1.3486565"
-          }
-        ]
-      },
-      {
-        "id": "go-taxa-lixo",
-        "nivel": "media",
-        "regiao": "No seu bolso",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Taxa do lixo em Goiânia segue em disputa na Justiça para 2027",
-        "aconteceu": "Em outubro, o Tribunal de Justiça de Goiás declarou inconstitucional a fórmula usada para calcular a Taxa de Limpeza Pública. A prefeitura recorreu e, no fim do mês, conseguiu manter por enquanto os descontos de até 75% e as isenções para famílias de baixa renda. A cobrança segue até dezembro de 2026.",
-        "importa": "A taxa existe desde julho de 2025, é cobrada na conta de água e paga a coleta e a limpeza urbana. Vereadores se dividem: a ação contra o cálculo foi atribuída à vereadora Aava Santiago, e colegas dizem que ela pode acabar levando à cobrança integral para os mais pobres.",
-        "observar": "O valor e as regras da taxa para 2027 e o julgamento final do recurso da prefeitura.",
-        "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção.",
-        "fontes": [
-          {
-            "nome": "Jornal Opção",
-            "url": "https://www.jornalopcao.com.br/ultimas-noticias/taxa-do-lixo-continuara-sendo-cobrada-ate-dezembro-em-goiania-diz-procuradora-880736/"
-          },
-          {
-            "nome": "O Hoje",
-            "url": "https://ohoje.com/2026/10/28/decisao-do-tj-go-mantem-descontos-na-taxa-do-lixo-em-goiania/"
-          },
-          {
-            "nome": "Mais Goiás",
-            "url": "https://www.maisgoias.com.br/politica/taxa-do-lixo-vereadores-alertam-para-risco-de-cobranca-integral-a-familias-de-baixa-renda/"
-          }
-        ]
-      },
-      {
-        "id": "go-loa-estado",
-        "nivel": "media",
-        "regiao": "Governo de Goiás",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Orçamento de Goiás para 2027, de R$ 54,3 bi, tramita na Alego com previsão de déficit",
-        "aconteceu": "A proposta do governo para 2027 prevê R$ 54,31 bilhões em receitas e despesas e está em análise na Assembleia, com relatoria de Wagner Neto (Solidariedade). Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG, e cobrou mudança na contribuição de 14,25% paga por aposentados. A LDO aprovada em julho já indicava que o estado deve fechar 2027 com déficit primário.",
-        "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados. A infraestrutura continua prioridade, com cerca de R$ 4,2 bilhões previstos.",
-        "observar": "A votação antes do recesso de fim de ano e a disputa sobre a contribuição dos aposentados.",
-        "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
-        "fontes": [
-          {
-            "nome": "Jornal Opção",
-            "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
-          },
-          {
-            "nome": "Governo de Goiás",
-            "url": "https://goias.gov.br/economia/economia-apresenta-resultados-fiscais-do-2o-quadrimestre-e-proposta-orcamentaria-de-2027-na-alego/"
-          },
-          {
-            "nome": "O Popular (editorial)",
-            "url": "https://opopular.com.br/opiniao/editorial/contas-no-vermelho-1.3431004"
-          }
-        ]
-      },
-      {
-        "id": "go-ibs-municipios",
-        "nivel": "media",
-        "regiao": "Governo de Goiás",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Governo muda as regras de divisão do novo imposto (IBS) entre as 246 cidades",
-        "aconteceu": "Na sexta (4), Daniel Vilela enviou à Alego, com pedido de urgência, um projeto que adapta Goiás às regras da reforma tributária para repartir com os municípios a parte estadual do IBS, o imposto que vai substituir o ICMS. O critério de atividade econômica perde peso e entra, por exemplo, o tamanho da população.",
-        "importa": "Hoje 25% do ICMS vai para as prefeituras. A troca de critérios muda quem ganha e quem perde receita nos próximos anos, o que interessa diretamente a Goiânia e às cidades industriais do interior.",
-        "observar": "A votação na Alego e a reação de prefeitos e das associações de municípios.",
-        "afeta": "No longo prazo, pesa no caixa da prefeitura de Goiânia e, portanto, nos serviços da cidade.",
-        "fontes": [
-          {
-            "nome": "O Popular",
-            "url": "https://opopular.com.br/politica/governo-de-goias-altera-regras-para-cota-de-municipios-do-ibs-1.3488452"
-          }
-        ]
-      },
-      {
-        "id": "go-alego-pecs",
-        "nivel": "baixa",
-        "regiao": "Deputados e vereadores",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Alego também aprova PEC da Polícia Legislativa, com polêmica sobre emendas",
-        "aconteceu": "Na primeira semana de dezembro, a Assembleia aprovou a PEC do presidente da Casa, Bruno Peixoto (União Brasil), que reconhece a Polícia Legislativa como órgão permanente. Segundo o Jornal Opção, o texto ganhou na votação um trecho sem relação com o tema, um jabuti, sobre o repasse de emendas parlamentares a entidades de municípios (AGM e FGM).",
-        "importa": "Peixoto foi o deputado federal mais votado de Goiás em outubro e deixa a Alego em fevereiro. A briga sobre emendas mostra a disputa por recursos no fim da legislatura.",
-        "observar": "A promulgação e se o trecho sobre emendas será questionado.",
-        "fontes": [
-          {
-            "nome": "Jornal Opção",
-            "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-em-primeiro-turno-pec-da-policia-legislativa-com-jabuti-sobre-repasse-de-emendas-a-agm-e-a-fgm-901984/"
-          },
-          {
-            "nome": "Alego",
-            "url": "https://portal.al.go.leg.br/noticias/168971"
-          }
-        ]
-      },
-      {
-        "id": "go-mabel-2028",
-        "nivel": "baixa",
-        "regiao": "Goiânia",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Mabel chega à metade do mandato e já fala em reeleição em 2028",
-        "aconteceu": "Ao completar dois anos no cargo, o prefeito Sandro Mabel (União Brasil) disse que superou o caos fiscal herdado e que a avaliação popular melhorou desde meados de 2026. Ele quer fazer uma reforma no secretariado no início de 2027, com indicações partidárias, e afirmou que quer seguir prefeito. Sobre uma possível candidatura do senador eleito Gustavo Gayer (PL) em 2028, disse que qualquer um em condições legais pode concorrer.",
-        "importa": "A partir de 2027 a cobrança passa a ser por entregas: Mabel promete concluir a Avenida Leste-Oeste, o prolongamento da Goiás Norte e um novo anel viário.",
-        "observar": "A reforma do secretariado municipal e o desenho das alianças para 2028.",
-        "fontes": [
-          {
-            "nome": "O Hoje",
-            "url": "https://ohoje.com/2026/12/02/mabel-reage-a-possibilidade-de-gayer-disputar-prefeitura-de-goiania-em-2028/"
-          },
-          {
-            "nome": "Rádio Bandeirantes Goiânia",
-            "url": "https://radiobandeirantesgoiania.com.br/sandro-mabel-goiania"
-          },
-          {
-            "nome": "O Popular",
-            "url": "https://opopular.com.br/politica/mabel-diz-que-caiado-n-o-esta-preocupado-com-2028-1.3486987"
-          }
-        ]
-      },
-      {
-        "id": "go-camara-novos",
-        "nivel": "baixa",
-        "regiao": "Deputados e vereadores",
-        "paises": [
-          "go"
-        ],
-        "titulo": "Câmara de Goiânia terá sete vereadores novos em fevereiro",
-        "aconteceu": "Sete vereadores da capital foram eleitos em outubro, seis para a Alego e um para a Câmara dos Deputados, e deixam a Câmara Municipal em 1º de fevereiro de 2027. As vagas vão para os suplentes da eleição de 2024. Em novembro, os vereadores também aprovaram por unanimidade o projeto do vai e vem, que deixa suplentes assumirem temporariamente outros mandatos sem perder a cadeira na Câmara.",
-        "importa": "A troca mexe no equilíbrio entre a base de Mabel e a oposição justamente quando começam as votações de 2027.",
-        "observar": "Quem assume e a nova correlação de forças na Câmara.",
-        "fontes": [
-          {
-            "nome": "Conexão Record",
-            "url": "https://www.conexaorecord.com.br/eleicoes-de-2026-levam-sete-vereadores-a-deixar-a-camara-de-goiania-veja-quem-assume-as-vagas/"
-          },
-          {
-            "nome": "Jornal Opção",
-            "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-de-goiania-aprova-projeto-do-vai-e-vem-que-permite-a-vereadores-assumir-outros-mandatos-sem-perder-cadeira-889481/"
-          }
-        ]
-      }
-    ],
-    "agenda": [
-      {
-        "data": "8–9 dez",
-        "item": "Plenário da Câmara de Goiânia vota o orçamento de 2027",
-        "regiao": "Goiânia"
-      },
-      {
-        "data": "Dezembro",
-        "item": "Alego vota o orçamento estadual de 2027 antes do recesso (data a confirmar)",
-        "regiao": "Goiás"
-      },
-      {
-        "data": "Até 19 dez",
-        "item": "Diplomação dos eleitos de 2026 pelo TRE-GO",
-        "regiao": "Goiás"
-      },
-      {
-        "data": "6 jan",
-        "item": "Começa o novo mandato de Daniel Vilela e passa a valer a reforma administrativa",
-        "regiao": "Goiás"
-      },
-      {
-        "data": "15 jan",
-        "item": "Vence o IPVA 2027 em cota única, com 8% de desconto",
-        "regiao": "No seu bolso"
-      },
-      {
-        "data": "1º fev",
-        "item": "Posse da nova bancada federal e dos novos deputados estaduais; sete novos vereadores em Goiânia",
-        "regiao": "Goiás"
-      }
-    ],
-    "quem": [
-      {
-        "cargo": "Prefeito de Goiânia",
-        "nome": "Sandro Mabel (União Brasil)",
-        "nota": "Mandato até dezembro de 2028. Eleito em 2024 no segundo turno contra Fred Rodrigues (PL)."
-      },
-      {
-        "cargo": "Governador de Goiás",
-        "nome": "Daniel Vilela (MDB)",
-        "nota": "Assumiu em março de 2026 com a saída de Ronaldo Caiado e foi eleito em outubro no 1º turno, com 59,17% dos votos válidos. Novo mandato a partir de 6/1/2027; vice: Luiz do Carmo (PSD)."
-      },
-      {
-        "cargo": "Senadores eleitos em 2026 (posse em fevereiro)",
-        "nome": "Gustavo Gayer (PL) e Gracinha Caiado (União Brasil)"
-      },
-      {
-        "cargo": "Assembleia Legislativa (Alego)",
-        "nome": "Presidente: Bruno Peixoto (União Brasil)",
-        "nota": "Ele vai para a Câmara dos Deputados em 2027, então a Alego terá novo presidente."
-      },
-      {
-        "cargo": "Câmara Municipal de Goiânia",
-        "nome": "37 vereadores · Presidente: Romário Policarpo",
-        "nota": "Líder do prefeito: Welington Bessa."
-      },
-      {
-        "cargo": "Bancada federal de Goiás a partir de 2027 (17 deputados)",
-        "nome": "PL é a maior bancada, com 4 cadeiras",
-        "lista": [
-          {
-            "nome": "Bruno Peixoto",
-            "partido": "UNIÃO"
-          },
-          {
-            "nome": "José Nelto",
-            "partido": "UNIÃO"
-          },
-          {
-            "nome": "Silvye Alves",
-            "partido": "UNIÃO"
-          },
-          {
-            "nome": "Fred Rodrigues",
-            "partido": "PL"
-          },
-          {
-            "nome": "Magda Mofatto",
-            "partido": "PL"
-          },
-          {
-            "nome": "Major Vitor Hugo",
-            "partido": "PL"
-          },
-          {
-            "nome": "Fábio Sousa",
-            "partido": "PL"
-          },
-          {
-            "nome": "Adriana Accorsi",
-            "partido": "PT"
-          },
-          {
-            "nome": "Rubens Otoni",
-            "partido": "PT"
-          },
-          {
-            "nome": "Flávia Morais",
-            "partido": "MDB"
-          },
-          {
-            "nome": "Célio Silveira",
-            "partido": "MDB"
-          },
-          {
-            "nome": "Lucas do Vale",
-            "partido": "PSD"
-          },
-          {
-            "nome": "Daniel Agrobom",
-            "partido": "PSD"
-          },
-          {
-            "nome": "Adriano do Baldy",
-            "partido": "PP"
-          },
-          {
-            "nome": "Lucas Calil",
-            "partido": "PRD"
-          },
-          {
-            "nome": "Glaustin da Fokus",
-            "partido": "PODE"
-          },
-          {
-            "nome": "Marussa Boldrin",
-            "partido": "REP"
-          }
-        ]
-      }
+  "quem": [
+   {
+    "cargo": "Prefeito de Goiânia",
+    "nome": "Sandro Mabel (União Brasil)",
+    "nota": "Mandato até dezembro de 2028. Eleito em 2024 no segundo turno contra Fred Rodrigues (PL)."
+   },
+   {
+    "cargo": "Governador de Goiás",
+    "nome": "Daniel Vilela (MDB)",
+    "nota": "Assumiu em março de 2026 com a saída de Ronaldo Caiado e foi eleito em outubro no 1º turno, com 59,17% dos votos válidos. Novo mandato a partir de 6/1/2027; vice: Luiz do Carmo (PSD)."
+   },
+   {
+    "cargo": "Senadores eleitos em 2026 (posse em fevereiro)",
+    "nome": "Gustavo Gayer (PL) e Gracinha Caiado (União Brasil)"
+   },
+   {
+    "cargo": "Assembleia Legislativa (Alego)",
+    "nome": "Presidente: Bruno Peixoto (União Brasil)",
+    "nota": "Ele vai para a Câmara dos Deputados em 2027, então a Alego terá novo presidente."
+   },
+   {
+    "cargo": "Câmara Municipal de Goiânia",
+    "nome": "37 vereadores · Presidente: Romário Policarpo",
+    "nota": "Líder do prefeito: Welington Bessa."
+   },
+   {
+    "cargo": "Bancada federal de Goiás a partir de 2027 (17 deputados)",
+    "nome": "PL é a maior bancada, com 4 cadeiras",
+    "lista": [
+     {
+      "nome": "Bruno Peixoto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "José Nelto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Silvye Alves",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Fred Rodrigues",
+      "partido": "PL"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL"
+     },
+     {
+      "nome": "Major Vitor Hugo",
+      "partido": "PL"
+     },
+     {
+      "nome": "Fábio Sousa",
+      "partido": "PL"
+     },
+     {
+      "nome": "Adriana Accorsi",
+      "partido": "PT"
+     },
+     {
+      "nome": "Rubens Otoni",
+      "partido": "PT"
+     },
+     {
+      "nome": "Flávia Morais",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Célio Silveira",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Lucas do Vale",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Daniel Agrobom",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Adriano do Baldy",
+      "partido": "PP"
+     },
+     {
+      "nome": "Lucas Calil",
+      "partido": "PRD"
+     },
+     {
+      "nome": "Glaustin da Fokus",
+      "partido": "PODE"
+     },
+     {
+      "nome": "Marussa Boldrin",
+      "partido": "REP"
+     }
     ]
-  }
+   }
+  ]
+ }
 }
