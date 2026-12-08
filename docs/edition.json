@@ -1,7 +1,7 @@
 {
  "saudacao": "Bom dia",
  "edicao": "Terça-feira, 8 de dezembro de 2026",
- "atualizado": "8 dez 2026, 07h (Brasília)",
+ "atualizado": "8 dez 2026, 15h53 (Brasília)",
  "numero": 4,
  "resumo": "A noite trouxe uma ameaça de Trump: se o governo americano parar na sexta, ele diz que tira tropas da Europa e corta a ajuda à Ucrânia, enquanto o Senado adiou o primeiro teste contra o shutdown. Aqui, o Congresso resiste ao corte de emendas do novo ajuste fiscal, a comissão da maioridade penal vota às 10h e o Copom começa a reunião. Na Alemanha, a AfD ficou a um voto de eleger seu primeiro governador de estado, e o segundo turno sai ainda nesta manhã.",
  "historias": [
@@ -476,36 +476,6 @@
    "data": "17 dez",
    "item": "Votação prevista do Orçamento de 2027 no Congresso",
    "regiao": "Brasil"
-  },
-  {
-   "data": "18 dez",
-   "item": "Congresso tenta encerrar os trabalhos (recesso oficial a partir de 23)",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "19 dez",
-   "item": "Prazo para a diplomação dos eleitos em 2026",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "21 dez",
-   "item": "Greve geral da CGT contra Milei",
-   "regiao": "Argentina"
-  },
-  {
-   "data": "22 e 30 dez",
-   "item": "Sessões extraordinárias previstas no Congresso argentino (orçamento e acordo com os EUA)",
-   "regiao": "Argentina"
-  },
-  {
-   "data": "1º jan",
-   "item": "Começa a transição da reforma tributária: CBS substitui PIS e Cofins",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato",
-   "regiao": "Brasil"
   }
  ],
  "goias": {
@@ -522,7 +492,6 @@
     "aconteceu": "Aprovado na quinta (3) pela Comissão Mista, com relatório do vereador Ronilson Reis (Solidariedade), o projeto da Lei Orçamentária de 2027 ainda precisa de duas votações em plenário, sem data oficial divulgada até esta manhã. As 929 emendas impositivas dos vereadores foram todas acatadas e somam cerca de R$ 198,7 milhões, perto de R$ 5,37 milhões por vereador, com pelo menos metade para a saúde. Das 51 emendas de texto, 5 foram aceitas e 46 rejeitadas.",
     "importa": "Saúde (R$ 2,41 bi) e educação (R$ 2,41 bi) são as maiores fatias, seguidas de investimentos (R$ 1,61 bi) e previdência (R$ 1,48 bi). Há atrito sobre a execução: segundo o painel da prefeitura citado pelo jornal O Hoje, só 22% das emendas impositivas deste ano foram pagas.",
     "observar": "A marcação das duas votações em plenário e se as emendas de 2027 serão de fato executadas.",
-    "afeta": "É daqui que sai o dinheiro de asfalto, drenagem, postos de saúde e escolas do seu bairro. Entre as obras incluídas estão um viaduto na Perimetral Norte e a revitalização da Rua 8.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -536,7 +505,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/03/mista-aprova-loa-de-2027-de-goiania-com-rejeicao-da-maioria-de-emendas/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de asfalto, drenagem, postos de saúde e escolas do seu bairro. Entre as obras incluídas estão um viaduto na Perimetral Norte e a revitalização da Rua 8."
    },
    {
     "id": "go-deficit",
@@ -549,7 +519,6 @@
     "aconteceu": "O governo enviou à Alego, com pedido de urgência, uma mudança na Lei de Diretrizes Orçamentárias de 2026. A meta de resultado primário passa de um superávit de R$ 658,8 milhões para um déficit de R$ 2,944 bilhões, ou R$ 3,021 bilhões contando a previdência dos servidores; o déficit nominal cresce R$ 3,185 bilhões. O governo atribui a mudança ao uso de dinheiro guardado de anos anteriores, como os cerca de R$ 2,3 bilhões do Fundeinfra, a taxa do agro, para pagar restos a pagar (R$ 1,339 bilhão a mais) e investimentos (R$ 1,334 bilhão a mais).",
     "importa": "Daniel Vilela diz que a alteração só ajusta as metas à realidade e não cria despesas nem renúncia de receita; segundo O Popular, a secretária da Economia nega desajuste nas contas. A oposição já vinha questionando o orçamento de 2027, que também prevê déficit primário.",
     "observar": "A votação na Alego, que corre junto com a do orçamento de 2027, e eventuais questionamentos de deputados e do Tribunal de Contas.",
-    "afeta": "Um déficit maior aperta o caixa do estado no ano que vem, o que pode limitar novas obras e investimentos em saúde, educação e segurança.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -563,7 +532,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/opiniao/secretaria-de-economia-nega-desajuste-das-contas-do-estado-com-deficit-de-r-3-bilh-es-em-2026-1.3489125"
      }
-    ]
+    ],
+    "afeta": "Um déficit maior aperta o caixa do estado no ano que vem, o que pode limitar novas obras e investimentos em saúde, educação e segurança."
    },
    {
     "id": "go-loa-estado",
@@ -576,7 +546,6 @@
     "aconteceu": "Segundo o presidente da Comissão de Tributação, Finanças e Orçamento, Thiago Albernaz (MDB), a proposta para 2027 deve ser votada na comissão na quinta (10) e seguir ao plenário por volta de 14 e 15 de dezembro. O texto prevê R$ 54,31 bilhões em receitas e despesas e tem relatoria de Wagner Neto (Solidariedade). Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e cobrou mudança na contribuição de 14,25% paga por aposentados.",
     "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega junto com a revisão que leva 2026 a um déficit de cerca de R$ 3 bilhões. A infraestrutura segue prioridade, com cerca de R$ 4,2 bilhões.",
     "observar": "A votação na comissão na quinta (10) e a disputa sobre a contribuição dos aposentados.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
     "fontes": [
      {
       "nome": "Jornal Opção (calendário)",
@@ -590,7 +559,8 @@
       "nome": "Governo de Goiás",
       "url": "https://goias.gov.br/economia/economia-apresenta-resultados-fiscais-do-2o-quadrimestre-e-proposta-orcamentaria-de-2027-na-alego/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
    },
    {
     "id": "go-ibs-municipios",
@@ -603,7 +573,6 @@
     "aconteceu": "O projeto que o governo enviou à Alego com urgência muda os critérios para repartir entre as 246 cidades a parte municipal do IBS, o imposto que substituirá aos poucos o ICMS e o ISS a partir de 2029. A população passa a valer 80% do índice; educação, 10% (matrículas, qualidade da aprendizagem e nível socioeconômico dos alunos); meio ambiente, 5%; e 5% são divididos igualmente. Sai o Valor Adicionado Fiscal, ligado à atividade econômica, que hoje responde por 70%.",
     "importa": "A mudança segue a lei complementar federal da reforma tributária e redistribui receita: cidades populosas tendem a ganhar fatia, e municípios industriais e do agronegócio com pouca população tendem a perder. Segundo O Popular, entidades municipalistas reforçam que a nova regra trará prejuízos a prefeitos goianos.",
     "observar": "A votação na Alego e a reação da AGM, da FGM e dos prefeitos do interior.",
-    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -613,7 +582,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/entidades-reforcam-prejuizos-a-prefeitos-goianos-com-novo-ibs-1.3489215"
      }
-    ]
+    ],
+    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade."
    },
    {
     "id": "go-reforma-daniel",
@@ -626,7 +596,6 @@
     "aconteceu": "Daniel Vilela está nos Estados Unidos de 4 a 12 de dezembro, e o presidente da Alego, Bruno Peixoto (União Brasil), assumiu o governo interinamente pela segunda vez em pouco mais de um mês; na segunda ele cumpriu agenda em Catalão. A reforma administrativa sancionada (Lei 24.664/2026) cria seis secretarias, extingue três e fixa teto anual de quase R$ 1 bilhão para cargos comissionados e gratificações a partir de 6 de janeiro. Já foram sinalizados Frederico Netto na Educação e Valentina Jungmann na nova pasta de enfrentamento à violência contra a mulher, com a permanência de Renato Brum na Segurança, Rasível dos Santos na Saúde e Renata Noleto na Economia.",
     "importa": "É a primeira estrutura de governo feita do jeito de Daniel, que assumiu em março no lugar de Ronaldo Caiado e foi eleito em outubro. A divisão das pastas mostra o peso de cada partido aliado no novo mandato.",
     "observar": "O anúncio formal dos nomes que faltam depois da volta do governador.",
-    "afeta": "Muda quem cuida de quê no estado, como as obras de rodovias que eram da Seinfra, o que pode atrasar ou acelerar serviços no início de 2027.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -640,7 +609,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/limite-de-quase-r-1-bilh-o-para-gastos-com-cargos-comissionados-e-gratificac-es-e-sancionado-por-daniel-vilela-1.3488654"
      }
-    ]
+    ],
+    "afeta": "Muda quem cuida de quê no estado, como as obras de rodovias que eram da Seinfra, o que pode atrasar ou acelerar serviços no início de 2027."
    },
    {
     "id": "go-ipva-2027",
@@ -653,7 +623,6 @@
     "aconteceu": "A Secretaria da Economia confirmou desconto de 8% no IPVA de 2027 para pagamento em cota única até 15 de janeiro, o mesmo de 2025 e 2026. Além disso, o Decreto 11.006, publicado em 1º de dezembro, permite parcelar o IPVA atrasado em até seis vezes logo no dia seguinte ao vencimento; antes era preciso esperar 90 dias. A regra vale também para débitos de 2026, mas multas e encargos continuam.",
     "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Facilitar o parcelamento e manter o desconto ajuda a antecipar arrecadação num momento de déficit.",
     "observar": "O calendário de vencimentos por final de placa para quem preferir parcelar o imposto de 2027.",
-    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso, com login do ID Goiás ou Gov.br.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -663,7 +632,8 @@
       "nome": "Portal Notícias Goiás",
       "url": "https://portalnoticiasgoias.com.br/goias-libera-parcelamento-de-ipva-atrasado-sem-prazo-de-espera"
      }
-    ]
+    ],
+    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso, com login do ID Goiás ou Gov.br."
    },
    {
     "id": "go-taxa-lixo",
@@ -676,7 +646,6 @@
     "aconteceu": "Em outubro, o Tribunal de Justiça de Goiás declarou inconstitucional a fórmula de cálculo da Taxa de Limpeza Pública. A prefeitura recorreu e conseguiu manter por enquanto os descontos de até 75% e as isenções para famílias de baixa renda, com cobrança até dezembro de 2026. Segundo a CBN Goiânia, para seguir cobrando em 2027 a prefeitura precisará aprovar uma nova lei, que ainda não chegou à Câmara.",
     "importa": "A taxa vem na conta de água desde julho de 2025 e paga a coleta e a limpeza urbana. Os vereadores se dividem: a ação contra o cálculo foi atribuída à vereadora Aava Santiago, e colegas dizem que ela pode acabar levando à cobrança integral para os mais pobres.",
     "observar": "Se a prefeitura manda um novo projeto antes do recesso e o julgamento final do recurso.",
-    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção.",
     "fontes": [
      {
       "nome": "CBN Goiânia",
@@ -690,7 +659,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/politica/taxa-do-lixo-vereadores-alertam-para-risco-de-cobranca-integral-a-familias-de-baixa-renda/"
      }
-    ]
+    ],
+    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção."
    },
    {
     "id": "go-iptu-social",
@@ -703,7 +673,6 @@
     "aconteceu": "Enviado à Câmara em 12 de novembro, o projeto que muda o Código Tributário de Goiânia eleva de R$ 181,6 mil para R$ 185 mil o valor máximo do imóvel no IPTU Social, com correção anual pela inflação. O dono de um único imóvel inscrito no CadÚnico que cumpra os critérios fica isento; os demais inscritos têm 50% de desconto. A multa de ofício cai de 100% para 75% do imposto, e o texto põe no código a isenção da taxa do lixo para as famílias do programa.",
     "importa": "Cerca de 200 mil famílias têm hoje isenção da taxa do lixo, ameaçada pela decisão da Justiça sobre o cálculo da cobrança. Os juros sobre tributos atrasados passariam a seguir o IPCA mais 1% ao mês, limitados à Selic, a partir de janeiro.",
     "observar": "Até esta edição não encontramos registro de votação; para valer em 2027, o projeto precisa passar pela Câmara e ser sancionado.",
-    "afeta": "Se você tem renda baixa e um só imóvel, pode ficar isento do IPTU e da taxa do lixo; se tem imposto municipal atrasado, multas e juros tendem a ficar menores.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -713,7 +682,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/prefeitura-de-goiania-envia-projeto-a-camara-para-reduzir-multas-e-ampliar-isencao-do-iptu-social-888147/"
      }
-    ]
+    ],
+    "afeta": "Se você tem renda baixa e um só imóvel, pode ficar isento do IPTU e da taxa do lixo; se tem imposto municipal atrasado, multas e juros tendem a ficar menores."
    },
    {
     "id": "go-policia-municipal",
@@ -726,7 +696,6 @@
     "aconteceu": "Na sanção da emenda à Lei Orgânica que transforma a Guarda Civil Metropolitana em Polícia Municipal, aprovada por unanimidade na Câmara na quinta (3), o prefeito Sandro Mabel anunciou um concurso com 500 vagas: 200 para contratação imediata e 300 para cadastro de reserva. O edital está previsto para janeiro de 2027; salário e requisitos ainda não foram divulgados. No mesmo dia, a Alego aprovou a emenda à Constituição estadual que permite a todas as cidades criar polícias municipais.",
     "importa": "A nova polícia é civil e faz patrulhamento preventivo, mas não investiga crimes, papel que segue com as polícias Civil e Federal. O reforço do efetivo é a principal promessa da prefeitura para a segurança.",
     "observar": "A publicação do edital e a regulamentação das novas atribuições.",
-    "afeta": "Mais agentes nas ruas a partir de 2027 e, para quem quer entrar no serviço público, um concurso no começo do ano.",
     "fontes": [
      {
       "nome": "Portal 6",
@@ -736,7 +705,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/camara-de-goiania-aprova-em-definitivo-transformacao-da-guarda-civil-em-policia-municipal/"
      }
-    ]
+    ],
+    "afeta": "Mais agentes nas ruas a partir de 2027 e, para quem quer entrar no serviço público, um concurso no começo do ano."
    },
    {
     "id": "go-mabel-senado",
@@ -749,13 +719,13 @@
     "aconteceu": "O prefeito Sandro Mabel foi convidado para uma sessão no Senado nesta terça (8), às 13h, proposta por Davi Alcolumbre depois de um encontro com a Frente Nacional de Prefeitas e Prefeitos. Estão em pauta o financiamento do transporte público e do SUS, a divisão de recursos da segurança, os efeitos da reforma tributária e o impacto da escala 5x2 nas contas municipais. Prefeitos de outras 12 cidades, como São Paulo, Belo Horizonte e Curitiba, também foram sugeridos.",
     "importa": "Alcolumbre argumenta que os municípios assumem cada vez mais serviços sem aumento proporcional de receita. O debate acontece um dia depois de o governo federal propor um ajuste que corta emendas, uma das fontes de dinheiro das prefeituras.",
     "observar": "O que Mabel vai pedir para Goiânia, especialmente sobre o transporte coletivo.",
-    "afeta": "Mais dinheiro federal para ônibus e saúde pode aliviar tarifas e filas na capital; o debate ainda não tem efeito prático imediato.",
     "fontes": [
      {
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/07/sandro-mabel-e-convocado-para-discutir-crise-financeira-das-prefeituras-em-sessao-no-senado/"
      }
-    ]
+    ],
+    "afeta": "Mais dinheiro federal para ônibus e saúde pode aliviar tarifas e filas na capital; o debate ainda não tem efeito prático imediato."
    },
    {
     "id": "go-camara-novos",
@@ -768,7 +738,6 @@
     "aconteceu": "A comissão de transição da Câmara, com 12 integrantes, prepara a passagem do comando de Romário Policarpo, que presidiu a Casa por oito anos, para Thialu Guiotti (Avante), eleito por unanimidade em outubro para o biênio 2027–2028. Na reunião marcada para segunda (7), a gestão atual deveria começar a apresentar dados de restos a pagar, pessoal e repasses para 2027. Em 1º de fevereiro, sete vereadores eleitos deputados deixam a Câmara, entre eles Policarpo e o líder do prefeito, Wellington Bessa (DC), e entram os suplentes Valdery Junior (PRD), Izídio Alves (DC), Sargento Thiago Henrique (PL), Wesley Martins (PL), Professora Ana Rita (PT), Professora Ludmylla (PT) e Gabriella Baía (União Brasil).",
     "importa": "As trocas mexem no equilíbrio entre a base de Mabel e a oposição. Ao ser eleito, Thialu disse não ser defensor da prefeitura, sinal de que a relação com o Paço pode mudar.",
     "observar": "O relatório final da transição, em até 30 dias, e quem herda a liderança do prefeito.",
-    "afeta": "Quem comanda a Câmara decide o que entra em pauta, como taxas, obras e projetos que mexem com o seu bairro.",
     "fontes": [
      {
       "nome": "Jornal Opção",
@@ -782,7 +751,8 @@
       "nome": "Conexão Record",
       "url": "https://www.conexaorecord.com.br/eleicoes-de-2026-levam-sete-vereadores-a-deixar-a-camara-de-goiania-veja-quem-assume-as-vagas/"
      }
-    ]
+    ],
+    "afeta": "Quem comanda a Câmara decide o que entra em pauta, como taxas, obras e projetos que mexem com o seu bairro."
    },
    {
     "id": "go-bancada-ajuste",
@@ -795,7 +765,6 @@
     "aconteceu": "Na votação do pacote de ajuste fiscal (PLP 299/2026), em 24 de novembro, 13 dos 17 deputados federais de Goiás votaram a favor, entre eles Adriana Accorsi e Rubens Otoni (PT), José Nelto e Silvye Alves (União), Flávia Morais e Célio Silveira (MDB). Votaram contra Gustavo Gayer e Magda Mofatto (PL), Daniel Agrobom (PSD) e Zacharias Calil (MDB). A nova PEC apresentada nesta segunda corta 30% das emendas parlamentares se a dívida subir, cerca de R$ 17,2 bilhões a menos em 2027.",
     "importa": "Emendas são a principal forma de os deputados levarem dinheiro federal às suas bases, e o Congresso já sinaliza resistência ao corte. Nesta terça, a bancada também acompanha a votação da PEC da maioridade penal na comissão especial; as duas propostas exigem 308 votos no plenário.",
     "observar": "Como os goianos se posicionam sobre o corte de emendas e, se chegar ao plenário, como votam a maioridade penal.",
-    "afeta": "As regras fiscais definem quanto dinheiro federal chega a Goiás e a Goiânia, inclusive pelas emendas que bancam obras e equipamentos de saúde.",
     "fontes": [
      {
       "nome": "Enquanto Isso em Goiás",
@@ -805,7 +774,8 @@
       "nome": "JB News",
       "url": "https://jbnews.com.br/governo-propoe-cortar-30-das-emendas-se-divida-subir-e-estima-impacto-de-r-100-bilhoes/"
      }
-    ]
+    ],
+    "afeta": "As regras fiscais definem quanto dinheiro federal chega a Goiás e a Goiânia, inclusive pelas emendas que bancam obras e equipamentos de saúde."
    }
   ],
   "agenda": [
