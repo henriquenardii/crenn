@@ -1,0 +1,68 @@
+name: Publicar a edição da manhã
+
+# A tarefa agendada do Claude escreve a edição e salva em docs/edition.json.
+# Quando esse arquivo muda, este robô atualiza o site e manda o e-mail.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/edition.json"]
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar-teste = só a prévia para você | publicar = envia aos amigos (uma vez por dia)"
+        type: choice
+        options: [publicar-teste, publicar]
+        default: publicar-teste
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: crenn-edicao
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120   # pode esperar até as 7h para mandar aos amigos
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Atualizar o site e mandar o e-mail
+        env:
+          MODO: ${{ github.event_name == 'push' && 'publicar' || inputs.modo }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
+          EMAIL_PREVIA: ${{ vars.EMAIL_PREVIA }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          GMAIL_USUARIO: ${{ vars.GMAIL_USUARIO }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          DESTINATARIOS_TESTE: ${{ secrets.DESTINATARIOS_TESTE }}
+        run: python scripts/gerar_edicao.py
+      - name: Guardar no repositório
+        run: |
+          git config user.name "CreNN bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Publica edição $(TZ=America/Sao_Paulo date +%Y-%m-%d)"
+          git pull --rebase --autostash || true
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  publicar:
+    needs: gerar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

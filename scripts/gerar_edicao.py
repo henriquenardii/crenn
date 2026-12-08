@@ -12,6 +12,8 @@ Modos (variável MODO ou argumento):
   teste     gera a edição, atualiza o site e manda só a prévia (não agenda)
   sem-ia    não chama o Claude: reaproveita docs/edition.json (para testar e-mail e site)
   cancelar  volta para rascunho o e-mail agendado mais recente (cancela o envio)
+  publicar  não chama o Claude: usa a edição que a tarefa agendada do Claude salvou em docs/edition.json,
+            atualiza o site e manda o e-mail (uma vez por dia; o envio aos amigos só sai uma vez)
 
 Variáveis de ambiente:
   ANTHROPIC_API_KEY    chave da API do Claude            (segredo)
@@ -261,6 +263,18 @@ def montar_edicao(bruto: dict, anterior: dict | None, quando: dt.datetime) -> di
     }
 
 
+def normalizar_edicao(ed: dict, quando: dt.datetime) -> dict:
+    """Valida uma edição pronta (escrita pela tarefa agendada do Claude) sem mudar número nem data."""
+    base = montar_edicao(ed, {"numero": int(ed.get("numero", 1)) - 1, "goias": ed.get("goias") or {}}, quando)
+    for campo in ("edicao", "atualizado", "saudacao"):
+        if ed.get(campo):
+            base[campo] = _limpa_txt(ed[campo])
+    return base
+
+
+ULTIMO_ENVIO = DOCS / "ultimo_envio.txt"
+
+
 # --------------------------------------------------------------------------- saídas
 
 ORD = {"alta": 0, "media": 1, "baixa": 2}
@@ -484,7 +498,86 @@ def _bd(metodo, caminho, enviar=False, **kw):
     return r.json() if r.text.strip() else {}
 
 
+def _texto_simples(ed: dict, site: str) -> str:
+    """Versão só texto do e-mail (ajuda a não cair no spam)."""
+    linhas = [f"{ed['saudacao']}, leitor!", "", ed["resumo"], ""]
+    go = ed.get("goias") or {}
+    for titulo, hs in (("BRASIL E MUNDO", ed["historias"]), ("GOIÁS E GOIÂNIA", go.get("historias", []))):
+        if not hs:
+            continue
+        linhas += [titulo, ""]
+        for h in sorted(hs, key=lambda h: ORD[h["nivel"]]):
+            linhas += [f"[{h['nivel'].upper()}] {h['titulo']}", h["aconteceu"], ""]
+    if site:
+        linhas += [f"Edição completa: {site}", ""]
+    linhas += ["O CreNN é escrito com inteligência artificial (Claude) a partir das fontes citadas e pode conter erros.",
+               "Não quer mais receber? Responda este e-mail com a palavra SAIR."]
+    return "\n".join(linhas)
+
+
+def _lista_emails(texto: str) -> list[str]:
+    vistos, saida = set(), []
+    for e in re.split(r"[\s,;]+", texto or ""):
+        e = e.strip().lower()
+        if re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", e) and e not in vistos:
+            vistos.add(e)
+            saida.append(e)
+    return saida
+
+
+def enviar_gmail(ed: dict, modo: str) -> None:
+    """Envio pelo Gmail do dono do jornal, para um grupo pequeno de teste (enquanto o Buttondown não libera)."""
+    import smtplib
+    from email.message import EmailMessage
+    from email.utils import formataddr, make_msgid
+
+    usuario = os.environ.get("GMAIL_USUARIO", "").strip()
+    senha = re.sub(r"\s", "", os.environ.get("GMAIL_SENHA_APP", ""))
+    if not usuario:
+        log("falta a variável GMAIL_USUARIO: pulei o e-mail")
+        return
+    site = os.environ.get("SITE_URL", "").strip()
+    previa = os.environ.get("EMAIL_PREVIA", "").strip() or usuario
+    amigos = [e for e in _lista_emails(os.environ.get("DESTINATARIOS_TESTE", "")) if e not in (previa.lower(), usuario.lower())]
+    assunto, corpo = email_html(ed, site)
+    corpo = corpo.replace(
+        'Não quer mais receber? <a href="{{ unsubscribe_url }}" style="color:%s">Cancelar inscrição</a>.' % COR["media"],
+        'Não quer mais receber? Responda este e-mail com a palavra <b>SAIR</b>.')
+    texto = _texto_simples(ed, site)
+
+    def mandar(titulo, ocultos):
+        msg = EmailMessage()
+        msg["Subject"] = titulo
+        msg["From"] = formataddr(("CreNN", usuario))
+        msg["To"] = previa if not ocultos else usuario
+        msg["Message-ID"] = make_msgid(domain="crenn.local")
+        msg.set_content(texto)
+        msg.add_alternative(corpo, subtype="html")
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
+            smtp.login(usuario, senha)
+            for i in range(0, max(len(ocultos), 1), 40):
+                lote = ocultos[i:i + 40]
+                smtp.send_message(msg, to_addrs=(lote + [usuario]) if ocultos else [previa])
+
+    mandar("Prévia · " + assunto, [])
+    log("prévia enviada pelo Gmail")
+    if modo != "normal" or not amigos:
+        log("só a prévia foi enviada" + ("" if amigos else " (nenhum amigo na lista DESTINATARIOS_TESTE)"))
+        return
+    hora = int(os.environ.get("HORA_ENVIO", "7"))
+    alvo = agora().replace(hour=hora, minute=0, second=0, microsecond=0)
+    espera = (alvo - agora()).total_seconds()
+    if espera > 0:
+        log(f"aguardando até {alvo:%H:%M} para enviar aos amigos. Para cancelar, cancele esta execução no GitHub (Actions).")
+        time.sleep(espera)
+    mandar(assunto, amigos)
+    log(f"edição enviada para {len(amigos)} amigo(s), em cópia oculta")
+
+
 def enviar_email(ed: dict, modo: str) -> None:
+    if os.environ.get("GMAIL_SENHA_APP", "").strip():
+        enviar_gmail(ed, modo)
+        return
     if not os.environ.get("BUTTONDOWN_API_KEY"):
         log("sem BUTTONDOWN_API_KEY: pulei o e-mail")
         return
@@ -507,7 +600,7 @@ def enviar_email(ed: dict, modo: str) -> None:
     previa = os.environ.get("EMAIL_PREVIA", "").strip()
     if previa:
         _bd("POST", f"/emails/{eid}/send-draft", json={"recipients": [previa]})
-        log(f"prévia enviada para {previa}")
+        log("prévia enviada")
     if modo != "normal":
         log("modo teste: o e-mail ficou como rascunho e NÃO será enviado aos inscritos")
         return
@@ -536,7 +629,7 @@ def cancelar() -> None:
 
 def main() -> int:
     modo = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get("MODO", "normal")).strip() or "normal"
-    if modo not in {"normal", "teste", "sem-ia", "cancelar"}:
+    if modo not in {"normal", "teste", "sem-ia", "cancelar", "publicar", "publicar-teste"}:
         log(f"modo desconhecido: {modo}")
         return 2
     if modo == "cancelar":
@@ -545,6 +638,26 @@ def main() -> int:
     quando = agora()
     caminho_ant = DOCS / "edition.json"
     anterior = json.loads(caminho_ant.read_text("utf-8")) if caminho_ant.exists() else None
+
+    if modo.startswith("publicar"):
+        if not anterior:
+            log("não há docs/edition.json para publicar")
+            return 1
+        ed = normalizar_edicao(anterior, quando)
+        hoje = f"{quando.day} de {MESES[quando.month - 1]}"
+        if hoje not in ed["edicao"]:
+            log(f"a edição em docs/edition.json não é de hoje ({ed['edicao']}): só atualizo o site")
+            gravar_site(ed, quando)
+            return 0
+        gravar_site(ed, quando)
+        ja_foi = ULTIMO_ENVIO.exists() and ULTIMO_ENVIO.read_text().strip() == f"{quando:%Y-%m-%d}"
+        if modo == "publicar" and not ja_foi:
+            enviar_email(ed, "normal")
+            ULTIMO_ENVIO.write_text(f"{quando:%Y-%m-%d}\n")
+        else:
+            log("edição de hoje já enviada aos amigos: mando só a prévia" if ja_foi else "modo de teste: só a prévia")
+            enviar_email(ed, "teste")
+        return 0
 
     if modo == "sem-ia":
         if not anterior:

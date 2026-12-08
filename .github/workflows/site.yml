@@ -3,7 +3,7 @@ name: Publicar o site
 on:
   push:
     branches: [main]
-    paths: ["docs/**"]
+    paths: ["docs/**", "!docs/edition.json"]   # a edição nova é publicada pelo publicar.yml
   workflow_dispatch:
 
 permissions:
