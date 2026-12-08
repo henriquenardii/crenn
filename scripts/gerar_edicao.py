@@ -389,6 +389,10 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
                  f'<div style="font-size:15px;color:{COR["amb"]};padding-top:6px">TÁ NA PAUTA, TÁ NO CRENN.</div></td></tr>')
     L.append(f'<tr><td style="padding:18px 20px 6px"><div style="{LED}font-size:28px;color:{COR["ink"]}">{_e(ed["saudacao"])}, leitor!</div>'
              f'<p style="margin:10px 0 0;{TXT}font-size:16px;line-height:1.65;color:{COR["ink2"]}">{_e(ed["resumo"])}</p></td></tr>')
+    if site:  # botão para o site logo no começo, depois do resumo
+        L.append(f'<tr><td style="padding:14px 20px 4px"><a href="{_e(site)}" style="display:inline-block;'
+                 f'background:{COR["amb"]};color:#1a0a00;{TXT}font-size:15px;font-weight:800;text-decoration:none;padding:12px 20px">'
+                 f'Abrir a edição no site &rarr;</a></td></tr>')
     if urg:
         L.append(_plantao(urg, img_base))
     L.append(_secao("BRASIL E MUNDO"))
