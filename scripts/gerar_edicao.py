@@ -118,6 +118,10 @@ Responda no final com UM único bloco ```json``` contendo exatamente este format
 }}
 Regras: Brasil e mundo com 12 a 18 histórias (3 a 5 "alta", ao menos 4 de "Brasil"); a primeira "alta" vira a manchete.
 Goiás com 6 a 12 histórias (1 a 3 "alta"), ao menos uma por categoria quando houver notícia.
+PLANTÃO URGENTE: no máximo UMA história da edição inteira pode ter "urgente": true, e só quando for um fato
+extraordinário, de enorme impacto e das últimas horas (ex.: queda de governo, morte de chefe de Estado, ataque de grande porte,
+decisão histórica). Na maioria dos dias NENHUMA história é urgente: na dúvida, não marque. Se marcar, ela deve ser "alta".
+Na história urgente, se o fato envolver mortes, tragédia, desastre ou violência, inclua também "reacao": "susto".
 "paises": 1 a 3 códigos SOMENTE desta lista: go, br, us, eu, gb, fr, de, it, il, ps, lb, sy, ir, qa, ua, ru, cn, tw, jp, ar, uy, cl, co, ve, mx.
 "quem": copie o quem-é-quem da edição anterior (abaixo) e só mude o que mudou de fato, conferindo em fonte.
 1 a 3 fontes por história, com URLs reais vindas da sua pesquisa. Agendas em ordem cronológica, só com datas futuras.
@@ -214,6 +218,11 @@ def validar_historias(lista, regioes, local=False):
                 "observar": _limpa_txt(h.get("observar")), "fontes": fontes}
         if local and h.get("afeta"):
             item["afeta"] = _limpa_txt(h.get("afeta"))
+        if h.get("urgente") is True:
+            item["urgente"] = True
+            item["nivel"] = "alta"
+            if h.get("reacao") == "susto":
+                item["reacao"] = "susto"
         saida.append(item)
     return saida
 
@@ -231,6 +240,9 @@ def montar_edicao(bruto: dict, anterior: dict | None, quando: dt.datetime) -> di
     go_b = bruto.get("goias") or {}
     go_ant = (anterior or {}).get("goias") or {}
     go_hist = validar_historias(go_b.get("historias"), REG_GO, local=True)
+    urg = [h for h in hist + go_hist if h.get("urgente")]
+    for h in urg[1:]:  # só um plantão por edição
+        h.pop("urgente", None); h.pop("reacao", None)
     numero = int((anterior or {}).get("numero", 0)) + 1
     return {
         "saudacao": "Bom dia",  # só existe a edição da manhã
@@ -252,53 +264,170 @@ def montar_edicao(bruto: dict, anterior: dict | None, quando: dt.datetime) -> di
 # --------------------------------------------------------------------------- saídas
 
 ORD = {"alta": 0, "media": 1, "baixa": 2}
-SELO = {"alta": "▲ ALTA", "media": "▶ MÉDIA", "baixa": "▼ BAIXA"}
+
+# ---- e-mail em HTML com a identidade do CreNN (cores do painel azul, letreiro de LED, Cre em pixel art)
+COR = {"fundo": "#030b1f", "bg": "#061331", "card": "#0c2152", "card2": "#13306e", "ink": "#e2ecff", "ink2": "#d3def3",
+       "mute": "#93a8cc", "rule": "#1d3670", "alta": "#ff8a1f", "amb": "#ffc24a", "media": "#7fb4ff", "baixa": "#8193b3"}
+NIVEL = {"alta": ("▲ ALTA", COR["alta"]), "media": ("▶ MÉDIA", COR["media"]), "baixa": ("▼ BAIXA", COR["baixa"])}
+LED = "font-family:Doto,'Courier New',Courier,monospace;font-weight:700;"
+TXT = "font-family:'Libre Franklin',Helvetica,Arial,sans-serif;"
+LIMITE_HTML = 88_000  # o Gmail corta e-mails acima de ~102 KB
 
 
-def _md(texto: str) -> str:
-    """Texto que vem da IA entra no e-mail como texto, nunca como markup."""
-    t = html.escape(texto or "", quote=False)
-    return re.sub(r"([\\`*_\[\]#>|])", r"\\\1", t)
+def _e(t) -> str:
+    """Texto que vem da IA entra no e-mail como texto, nunca como código (nem como variável do Buttondown)."""
+    return html.escape(str(t or ""), quote=True).replace("{", "&#123;").replace("}", "&#125;").replace("%", "&#37;")
 
 
-def _hist_md(h: dict, local=False) -> str:
-    fontes = " · ".join(f"[{_md(f['nome'])}]({f['url']})" for f in h.get("fontes", []))
-    partes = [f"**{SELO[h['nivel']]} · {_md(h['regiao'])}**  ", f"### {_md(h['titulo'])}", "",
-              f"**O que aconteceu.** {_md(h['aconteceu'])}", "",
-              f"**Por que importa.** {_md(h['importa'])}", "",
-              f"**O que observar.** {_md(h['observar'])}"]
-    if local and h.get("afeta"):
-        partes += ["", f"**Como isso te afeta.** {_md(h['afeta'])}"]
-    if fontes:
-        partes += ["", f"Fontes: {fontes}"]
-    return "\n".join(partes)
+def _fontes(h, cor=None):
+    cor = cor or COR["media"]
+    links = " · ".join(f'<a href="{_e(f["url"])}" style="color:{cor};text-decoration:underline">{_e(f["nome"])}</a>'
+                       for f in h.get("fontes", []))
+    return (f'<p style="margin:10px 0 0;{TXT}font-size:13px;line-height:1.5;color:{COR["mute"]}">Fontes: {links}</p>'
+            if links else "")
 
 
-def email_markdown(ed: dict, site_url: str) -> tuple[str, str]:
-    hs = sorted(ed["historias"], key=lambda h: ORD[h["nivel"]])
-    manchete = hs[0]["titulo"] if hs else "Edição do dia"
-    assunto = f"CreNN nº {ed['numero']}: {manchete}"[:150]
-    linhas = [f"## {ed['saudacao']}, leitor!", "", _md(ed["resumo"]), ""]
-    if site_url:
-        linhas += [f"[Abrir a edição no site, com filtros e agenda]({site_url})", ""]
-    linhas += ["---", "", "## Brasil e mundo", ""]
-    for h in hs:
-        linhas += [_hist_md(h), "", "---", ""]
+def _par(rotulo, texto, cor_r=None, cor_t=None):
+    if not texto:
+        return ""
+    return (f'<p style="margin:0 0 9px;{TXT}font-size:15px;line-height:1.6;color:{cor_t or COR["ink2"]}">'
+            f'<b style="color:{cor_r or COR["amb"]}">{rotulo}</b> {_e(texto)}</p>')
+
+
+def _cartao(h, modo="completo", manchete=False):
+    rot, cor = NIVEL[h["nivel"]]
+    kicker = ("MANCHETE · " if manchete else "") + f"{rot} · {h['regiao'].upper()}"
+    corpo = _par("O que aconteceu.", h["aconteceu"])
+    if modo != "curto":
+        corpo += _par("Por que importa.", h["importa"])
+    if modo == "completo":
+        corpo += _par("O que observar.", h["observar"])
+    if h.get("afeta"):
+        corpo += (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:4px 0 2px">'
+                  f'<tr><td style="border-left:3px solid {COR["amb"]};background:{COR["card2"]};padding:10px 12px;{TXT}'
+                  f'font-size:15px;line-height:1.55;color:{COR["ink"]}"><b style="color:{COR["amb"]}">Como isso te afeta.</b> '
+                  f'{_e(h["afeta"])}</td></tr></table>')
+    tam = 25 if manchete else 20
+    return (f'<tr><td style="padding:0 20px 14px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'bgcolor="{COR["card"]}" style="background:{COR["card"]};border-left:4px solid {cor}"><tr><td style="padding:16px 18px">'
+            f'<div style="{LED}font-size:13px;letter-spacing:1px;color:{cor}">{_e(kicker)}</div>'
+            f'<h3 style="margin:8px 0 10px;{TXT}font-size:{tam}px;line-height:1.25;font-weight:800;color:#ffffff">{_e(h["titulo"])}</h3>'
+            f'{corpo}{_fontes(h)}</td></tr></table></td></tr>')
+
+
+def _secao(titulo, sub=""):
+    sub_html = (f'<p style="margin:8px 0 0;{TXT}font-size:15px;line-height:1.6;color:{COR["ink2"]}">{_e(sub)}</p>' if sub else "")
+    return (f'<tr><td style="padding:26px 20px 14px"><div style="{LED}font-size:22px;letter-spacing:2px;color:{COR["amb"]};'
+            f'border-bottom:1px solid {COR["rule"]};padding-bottom:8px">{_e(titulo)}</div>{sub_html}</td></tr>')
+
+
+def _plantao(u, img_base):
+    gif = "plantao-susto.gif" if u.get("reacao") == "susto" else "plantao.gif"
+    alt = "O Cre em pixel art leva um susto com a notícia" if u.get("reacao") == "susto" else \
+        "O Cre em pixel art leva um susto e a cabeça explode com a notícia"
+    img = (f'<tr><td align="center" style="padding:14px 0 4px"><img src="{img_base}{gif}" width="240" height="210" alt="{alt}" '
+           f'style="display:block;width:240px;max-width:100%;height:auto;border:2px solid #6e1418"></td></tr>'
+           f'<tr><td align="center" style="{LED}font-size:11px;letter-spacing:1px;color:#ffb3ad;padding-bottom:8px">CRE AO VIVO · REAÇÃO À NOTÍCIA</td></tr>'
+           if img_base else "")
+    cor_t = "#ffe1de"
+    return (f'<tr><td style="padding:8px 20px 18px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'bgcolor="#200406" style="background:#200406;border:2px solid #ff3b30"><tr><td style="padding:16px 18px">'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">'
+            f'<tr><td style="{LED}font-size:21px;letter-spacing:1px;color:#ff3b30;border-bottom:1px solid #6e1418;padding-bottom:10px">'
+            f'● PLANTÃO CRENN · URGENTE</td></tr>{img}</table>'
+            f'<h2 style="margin:10px 0 12px;{TXT}font-size:26px;line-height:1.2;font-weight:800;color:#ffffff">{_e(u["titulo"])}</h2>'
+            + _par("O que aconteceu.", u["aconteceu"], "#ff8a80", cor_t) + _par("Por que importa.", u["importa"], "#ff8a80", cor_t)
+            + _par("O que observar.", u["observar"], "#ff8a80", cor_t) + _par("Como isso te afeta.", u.get("afeta"), "#ff8a80", cor_t)
+            + _fontes(u, "#ffffff") + '</td></tr></table></td></tr>')
+
+
+def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
+    """compacto: 0 = tudo completo; 1 = histórias 'baixa' resumidas; 2 = também as 'media'."""
+    site = site_url.rstrip("/") + "/" if site_url else ""
+    img_base = site + "email/" if site else ""
     go = ed.get("goias") or {}
-    if go.get("historias"):
-        linhas += ["## Goiás e Goiânia", "", _md(go.get("resumo", "")), ""]
-        for h in sorted(go["historias"], key=lambda h: ORD[h["nivel"]]):
-            linhas += [_hist_md(h, local=True), "", "---", ""]
-    agenda = (ed.get("agenda") or []) + (go.get("agenda") or [])
-    if agenda:
-        linhas += ["## O que vem por aí", ""]
-        linhas += [f"- **{_md(a['data'])}**: {_md(a['item'])} ({_md(a['regiao'])})" for a in agenda]
-        linhas += [""]
-    linhas += ["---", "",
-               "*O CreNN é produzido com inteligência artificial (Claude) a partir das fontes citadas em cada história. "
-               "Pode conter erros: confira os detalhes nas fontes. Tá na pauta, tá no CreNN.*", "",
-               "Gostou? Encaminhe para um amigo."]
-    return assunto, "\n".join(linhas)
+    todas = ed["historias"] + go.get("historias", [])
+    urg = next((h for h in todas if h.get("urgente")), None)
+    mundo = sorted([h for h in ed["historias"] if h is not urg], key=lambda h: ORD[h["nivel"]])
+    local = sorted([h for h in go.get("historias", []) if h is not urg], key=lambda h: ORD[h["nivel"]])
+    manchete = urg or (mundo[0] if mundo else None)
+    assunto = (f"URGENTE · CreNN nº {ed['numero']}: {urg['titulo']}" if urg
+               else f"CreNN nº {ed['numero']}: {manchete['titulo'] if manchete else 'edição do dia'}")[:150]
+
+    def modo(h):
+        if compacto >= 2 and h["nivel"] != "alta":
+            return "curto"
+        if compacto >= 1 and h["nivel"] == "baixa":
+            return "curto"
+        return "completo"
+
+    L = []
+    L.append(f'<tr><td style="background:{COR["fundo"]};border-bottom:1px solid {COR["rule"]};padding:10px 20px">'
+             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+             f'<td style="{LED}font-size:13px;letter-spacing:1px;color:{COR["amb"]}">EDIÇÃO Nº {int(ed["numero"]):03d}</td>'
+             f'<td align="right" style="{TXT}font-size:12px;color:{COR["mute"]}">{_e(ed["edicao"])}</td></tr></table></td></tr>')
+    if img_base:
+        L.append(f'<tr><td style="padding:6px 0 0"><a href="{_e(site)}" style="text-decoration:none">'
+                 f'<img src="{img_base}topo.gif" width="600" alt="CreNN · Tá na pauta, tá no CreNN. O jornal do Cremosinho." '
+                 f'style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>')
+    else:
+        L.append(f'<tr><td style="padding:22px 20px 0;{LED}font-size:52px;color:{COR["alta"]}">CRE<span style="color:{COR["media"]}">NN</span>'
+                 f'<div style="font-size:15px;color:{COR["amb"]};padding-top:6px">TÁ NA PAUTA, TÁ NO CRENN.</div></td></tr>')
+    L.append(f'<tr><td style="padding:18px 20px 6px"><div style="{LED}font-size:28px;color:{COR["ink"]}">{_e(ed["saudacao"])}, leitor!</div>'
+             f'<p style="margin:10px 0 0;{TXT}font-size:16px;line-height:1.65;color:{COR["ink2"]}">{_e(ed["resumo"])}</p></td></tr>')
+    if urg:
+        L.append(_plantao(urg, img_base))
+    L.append(_secao("BRASIL E MUNDO"))
+    for i, h in enumerate(mundo):
+        L.append(_cartao(h, modo(h), manchete=(i == 0 and not urg)))
+    if local:
+        L.append(_secao("GOIÁS E GOIÂNIA", go.get("resumo", "")))
+        for h in local:
+            L.append(_cartao(h, modo(h)))
+    def _agenda(itens):
+        return "".join(
+            f'<tr><td valign="top" style="padding:0 12px 10px 0;width:74px"><div style="{LED}font-size:13px;color:{COR["amb"]};'
+            f'background:{COR["card2"]};padding:5px 6px;text-align:center;white-space:nowrap">{_e(a["data"]).upper()}</div></td>'
+            f'<td valign="top" style="padding:3px 0 10px;{TXT}font-size:15px;line-height:1.5;color:{COR["ink2"]}">{_e(a["item"])}'
+            f' <span style="color:{COR["mute"]};font-size:13px">· {_e(a["regiao"])}</span></td></tr>' for a in itens)
+    blocos = [(t, i) for t, i in (("BRASIL E MUNDO", ed.get("agenda") or []), ("GOIÁS E GOIÂNIA", go.get("agenda") or [])) if i]
+    if blocos:
+        L.append(_secao("O QUE VEM POR AÍ"))
+        for t, itens in blocos:
+            L.append(f'<tr><td style="padding:0 20px 6px"><div style="{TXT}font-size:12px;font-weight:700;letter-spacing:1px;'
+                     f'color:{COR["mute"]};padding:0 0 8px">{t}</div><table role="presentation" width="100%" cellpadding="0" '
+                     f'cellspacing="0">{_agenda(itens)}</table></td></tr>')
+    if site:
+        L.append(f'<tr><td align="center" style="padding:22px 20px 8px"><a href="{_e(site)}" style="display:inline-block;'
+                 f'background:{COR["amb"]};color:#1a0a00;{TXT}font-size:15px;font-weight:800;text-decoration:none;padding:14px 24px">'
+                 f'Abrir a edição no site, com filtros e agenda</a></td></tr>')
+    rodape_insc = (f'Recebeu de alguém? <a href="{_e(site)}#assinar" style="color:{COR["media"]}">Inscreva-se aqui</a>. ' if site else "")
+    L.append(f'<tr><td style="padding:22px 20px 26px;border-top:1px solid {COR["rule"]}">'
+             f'<div style="{LED}font-size:15px;color:{COR["amb"]};padding-bottom:10px">TÁ NA PAUTA, TÁ NO CRENN.</div>'
+             f'<p style="margin:0 0 8px;{TXT}font-size:12px;line-height:1.6;color:{COR["mute"]}">O CreNN é escrito com inteligência '
+             f'artificial (Claude, da Anthropic) a partir das fontes citadas em cada história e pode conter erros: confira os '
+             f'detalhes nas fontes. O nível de importância é uma avaliação editorial, não um julgamento de valor.</p>'
+             f'<p style="margin:0;{TXT}font-size:12px;line-height:1.6;color:{COR["mute"]}">{rodape_insc}'
+             f'Não quer mais receber? <a href="{{{{ unsubscribe_url }}}}" style="color:{COR["media"]}">Cancelar inscrição</a>.</p>'
+             f'</td></tr>')
+
+    preheader = _e(ed["resumo"])[:180]
+    doc = ('<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">'
+           '<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">'
+           '<meta name="supported-color-schemes" content="dark">'
+           '<link href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Libre+Franklin:wght@400;700;800&display=swap" rel="stylesheet">'
+           f'<title>{_e(assunto)}</title>'
+           '<style>a{color:#7fb4ff}@media (max-width:620px){.wrap{width:100%!important}}</style></head>'
+           f'<body style="margin:0;padding:0;background:{COR["fundo"]}">'
+           f'<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:{COR["fundo"]}">{preheader}</div>'
+           f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="{COR["fundo"]}" style="background:{COR["fundo"]}">'
+           f'<tr><td align="center" style="padding:16px 6px">'
+           f'<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" bgcolor="{COR["bg"]}" '
+           f'style="width:600px;max-width:600px;background:{COR["bg"]};border:1px solid {COR["rule"]}">'
+           + "".join(L) + '</table></td></tr></table></body></html>')
+    if len(doc.encode()) > LIMITE_HTML and compacto < 2:
+        return email_html(ed, site_url, compacto + 1)
+    return assunto, doc
 
 
 def gerar_feed(site_url: str) -> None:
@@ -359,9 +488,20 @@ def enviar_email(ed: dict, modo: str) -> None:
     if not os.environ.get("BUTTONDOWN_API_KEY"):
         log("sem BUTTONDOWN_API_KEY: pulei o e-mail")
         return
-    assunto, corpo = email_markdown(ed, os.environ.get("SITE_URL", "").strip())
-    email = _bd("POST", "/emails", json={"subject": assunto, "body": corpo, "status": "draft",
-                                          "description": ed.get("resumo", "")[:300]})
+    site = os.environ.get("SITE_URL", "").strip()
+    assunto, corpo = email_html(ed, site)
+    dados = {"subject": assunto, "body": corpo, "status": "draft", "template": "naked",
+             "description": ed.get("resumo", "")[:300]}
+    if site:
+        dados["image"] = site.rstrip("/") + "/email/topo.png"
+    try:
+        email = _bd("POST", "/emails", json=dados)
+    except RuntimeError as erro:
+        # se o plano não aceitar o modo "naked", manda o mesmo HTML dentro do modelo padrão do Buttondown
+        log(f"modo naked recusado ({erro}); usando o modelo padrão")
+        dados.pop("template")
+        dados["body"] = "<!-- buttondown-editor-mode: fancy -->\n" + corpo
+        email = _bd("POST", "/emails", json=dados)
     eid = email.get("id")
     log(f"rascunho criado: {eid}")
     previa = os.environ.get("EMAIL_PREVIA", "").strip()

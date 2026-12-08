@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -7,6 +7,8 @@
 <meta name="description" content="Política do Brasil, do mundo e de Goiás explicada todo dia às 7h, no site e no e-mail.">
 <meta property="og:title" content="CreNN · Tá na pauta, tá no CreNN">
 <meta property="og:description" content="Política do Brasil, do mundo e de Goiás explicada todo dia às 7h.">
+<meta property="og:image" content="email/topo.png">
+<link rel="icon" href="email/icone.png">
 <link rel="alternate" type="application/rss+xml" title="CreNN" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@500;700;900&family=Libre+Franklin:wght@400;500;600;700;800&display=swap">
@@ -59,6 +61,13 @@ a{color:inherit}
 .radar .in{position:absolute;inset:26%;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(var(--gm),.28)}
 .radar .rd{position:absolute;width:3.8%;aspect-ratio:1;border-radius:50%;background:var(--media);box-shadow:0 0 6px var(--media);opacity:.2;animation:tk 3s linear infinite}
 .radar .pg{position:absolute;left:66%;top:26%;width:6%;aspect-ratio:1;border-radius:50%;background:var(--alta);box-shadow:0 0 10px var(--alta);animation:pg 3s ease-out infinite}
+.radar.led{background:radial-gradient(circle at 50% 38%,var(--card2) 0%,var(--deep) 72%)}
+.radar.led .mx{position:absolute;inset:9%;border-radius:50%;background:radial-gradient(circle,rgba(var(--gm),.22) 1px,transparent 1.5px) 0 0/7px 7px}
+.radar.led .rd{background:var(--alta);box-shadow:0 0 6px var(--alta)}
+.radar.led .live{position:absolute;right:9%;top:9%;width:9%;aspect-ratio:1;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 2px var(--deep),0 0 10px #ff3b30;animation:lv 1.6s steps(1) infinite}
+@keyframes lv{0%,60%{opacity:1}61%,100%{opacity:.25}}
+.radar .av{position:absolute;inset:9%;border-radius:50%;overflow:hidden;display:flex;justify-content:center;align-items:flex-end}
+.radar .av canvas{height:88%;width:auto;aspect-ratio:28/34;image-rendering:pixelated;image-rendering:crisp-edges;filter:drop-shadow(0 0 6px rgba(var(--gm),.35))}
 .radar .c{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(26px,3.6vw,42px);color:var(--ink);text-shadow:0 0 10px rgba(var(--gm),.7)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes tk{0%,100%{opacity:.2}10%{opacity:1}}
@@ -93,7 +102,7 @@ a{color:inherit}
 <header class="band" style="padding-bottom:0">
  <div class="wrap">
   <div class="mast">
-   <div class="brand"><div class="radar" aria-hidden="true"><div class="sw"></div><div class="in"></div><div id="ring"></div><span class="pg"></span><div class="c dot">Cre</div></div><div><h1 class="name dot" aria-label="CreNN"><span class="a" aria-hidden="true">CR<span class="f">E</span></span><span class="b" aria-hidden="true">NN</span></h1><div class="slogan dot" id="slogan" aria-live="off">TÁ NA PAUTA, TÁ NO CRENN.</div><div class="sub">O jornal do Cremosinho · política do Brasil e do mundo</div></div></div>
+   <div class="brand"><div class="radar led" role="img" aria-label="O Cre em pixel art"><div class="mx"></div><div id="ring"></div><div class="av"><canvas class="crelogo" width="28" height="34"></canvas></div><span class="live"></span></div><div><h1 class="name dot" aria-label="CreNN"><span class="a" aria-hidden="true">CR<span class="f">E</span></span><span class="b" aria-hidden="true">NN</span></h1><div class="slogan dot" id="slogan" aria-live="off">TÁ NA PAUTA, TÁ NO CRENN.</div><div class="sub">O jornal do Cremosinho · política do Brasil e do mundo</div></div></div>
    <div class="meta"><div class="pals" id="pals" role="group" aria-label="Cores do painel"></div><span class="dot" id="num">EDIÇÃO —</span><div id="edicao">Carregando a edição…</div><div id="atual"></div><a class="cta" href="#assinar">Receba às 7h por e-mail</a></div>
   </div>
   <div class="hello"><div class="hi dot" id="hi"></div><p class="lede" id="resumo"></p></div>
@@ -141,17 +150,43 @@ a{color:inherit}
 .qc li{font-size:13px;background:var(--deep);border:1px solid var(--rule);padding:3px 7px}
 .qc li b{color:var(--amb);font-weight:700}
 </style>
+<style>
+.tabs button.urg{color:#fff;background:#b3121a;border-bottom-color:#ff3b30;animation:ub 1s steps(1) infinite}
+.tabs button.urg[aria-selected=true]{background:#ff3b30;color:#fff;text-shadow:none;animation:none}
+.tabs button.urg i{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff}
+@keyframes ub{50%{background:#6e0a0f}}
+.tick.urg{background:#2a0406;border-bottom-color:#ff3b30}
+.tick.urg::after{background:linear-gradient(90deg,#2a0406,transparent 6%,transparent 94%,#2a0406)}
+.ti.urg .dot{color:#fff;background:#ff3b30;padding:0 8px;text-shadow:none}
+.ti.urg{font-weight:800;color:#fff}
+.plantao{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(18px,3vw,40px);padding:clamp(16px,2.4vw,28px);background:repeating-linear-gradient(-45deg,#2a0608 0 16px,#200406 16px 32px);border:2px solid #ff3b30;box-shadow:0 0 34px rgba(255,59,48,.35);color:#ffeceb}
+.pl-head{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;border-bottom:1px solid #6e1418;padding-bottom:12px}
+.pl-kick{font-size:clamp(24px,3.4vw,40px);color:#ff3b30;text-shadow:0 0 12px rgba(255,59,48,.85)}
+.pl-kick b{animation:lv2 1s steps(1) infinite;font-weight:900}
+@keyframes lv2{0%,55%{opacity:1}56%,100%{opacity:.2}}
+.pl-tag{font-size:14px;color:#ffb3ad;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pl-stage{align-self:start;border:2px solid #6e1418;background:#0b0203}
+.pl-stage canvas{display:block;width:100%;aspect-ratio:64/56;image-rendering:pixelated;image-rendering:crisp-edges}
+.pl-stage .cap{font-size:13px;color:#ffb3ad;padding:6px 10px;border-top:1px solid #6e1418;display:flex;justify-content:space-between;gap:8px}
+.plantao h2{font-size:clamp(26px,3.4vw,44px);color:#fff;margin-bottom:12px}
+.plantao dl{margin:0}.plantao dt{font-weight:800;font-size:14px;margin-top:12px;color:#ff8a80}.plantao dd{margin:2px 0 0;color:#ffe1de}
+.plantao .src{color:#ffb3ad}.plantao .src a{color:#fff}
+.plantao .debbtn{border-color:#ff3b30;color:#fff}
+@media(max-width:760px){.plantao{grid-template-columns:minmax(0,1fr)}.pl-stage{max-width:380px}}
+</style>
 <nav class="band" style="padding-bottom:0" aria-label="Seções do jornal"><div class="wrap"><div class="tabs" role="tablist" id="tabs">
+<button type="button" role="tab" data-tab="plantao" aria-selected="false" id="tabUrg" class="urg dot" hidden><i></i>URGENTE</button>
 <button type="button" role="tab" data-tab="mundo" aria-selected="true">Brasil e mundo</button>
 <button type="button" role="tab" data-tab="goias" aria-selected="false" id="tabGo">Goiás e Goiânia</button>
 </div></div></nav>
-<section class="band" aria-label="Painel da edição">
+<section class="band" id="plantaoSec" hidden aria-label="Plantão"><div class="wrap plantao" id="plantao"></div></section>
+<section class="band" id="boardSec" aria-label="Painel da edição">
  <div class="wrap">
   <div class="bhead"><h3 class="dot">PAINEL DA EDIÇÃO</h3><div class="key"><span><span class="tri alta">▲</span> Alta</span><span><span class="tri media">▶</span> Média</span><span><span class="tri baixa">▼</span> Baixa</span><span>Toque para ler</span></div></div>
   <div class="cols" id="board"></div>
  </div>
 </section>
-<section class="band" style="padding-top:0">
+<section class="band" id="leadSec" style="padding-top:0">
  <div class="wrap front" id="lead"></div>
 </section>
 
@@ -180,7 +215,7 @@ a{color:inherit}
 @media(max-width:760px){.list{grid-template-columns:minmax(0,1fr)}.count{margin-left:0;width:100%}}
 </style>
 <section class="band" id="quemSec" hidden style="padding-top:0"><div class="wrap"><h3 class="dot" style="font-size:22px;color:var(--amb);margin:0">QUEM É QUEM EM GOIÁS</h3><div class="quem" id="quem"></div></div></section>
-<section class="band" style="padding-top:0">
+<section class="band" id="listSec" style="padding-top:0">
  <div class="wrap">
   <div class="tools" role="toolbar" aria-label="Filtros">
    <div class="seg" id="fNivel" aria-label="Importância"></div>
@@ -243,7 +278,7 @@ a{color:inherit}
 .sub-form input{flex:1 1 240px;min-width:0;padding:12px 14px;font:inherit;font-size:16px;background:var(--deep);color:var(--ink);border:2px solid var(--rule)}
 .sub-form input:focus-visible{outline:2px solid var(--amb);outline-offset:1px}
 .sub-form button{padding:12px 20px;font:inherit;font-weight:700;background:var(--amb);color:var(--deep);border:0;cursor:pointer}
-.sub-note{font-size:13px;color:var(--mute);margin-top:10px}
+.sub-note{font-size:13px;color:var(--mute);margin:10px 0 0}
 .deb-soon{max-width:860px;margin:0 auto;text-align:center;color:var(--mute);line-height:1.6}
 html.nodeb .deb .wrap.in,html.nodeb .debbtn{display:none}
 html:not(.nodeb) .deb-soon{display:none}
@@ -347,8 +382,9 @@ const ICO={
  graf:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 20h18"/><path d="M4 16l5-5 4 3 7-8"/><path d="M15 6h5v5"/></svg>`
 };
 const RF={'Goiânia':ICO.pin,'Governo de Goiás':flag('go'),'Deputados e vereadores':ICO.pess,'No seu bolso':ICO.moeda,'Brasil':flag('br'),'EUA e Europa':flag('us')+flag('eu'),'Conflitos e geopolítica':ICO.globo,'América Latina e economia':ICO.graf};
-let D=null,fN='todas',fR='todas',tab=location.hash==='#goias'?'goias':'mundo';
-const cur=()=>tab==='goias'&&D&&D.goias?{h:D.goias.historias||[],reg:REGGO,resumo:D.goias.resumo||'',agenda:D.goias.agenda||[]}:{h:D?D.historias:[],reg:REG,resumo:D?D.resumo:'',agenda:D?D.agenda||[]:[]};
+let D=null,fN='todas',fR='todas',tab=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':'mundo';
+const URG=()=>D?[...(D.historias||[]),...(D.goias?.historias||[])].find(h=>h&&h.urgente===true):null;
+const cur=()=>(tab==='goias'||(tab==='plantao'&&URG()&&(D.goias?.historias||[]).includes(URG())))&&D&&D.goias?{h:D.goias.historias||[],reg:REGGO,resumo:D.goias.resumo||'',agenda:D.goias.agenda||[]}:{h:D?D.historias:[],reg:REG,resumo:D?D.resumo:'',agenda:D?D.agenda||[]:[]};
 try{const s=JSON.parse(localStorage.getItem('bp-f')||'{}');fN=s.n||'todas';fR=s.r||'todas'}catch(e){}
 const save=()=>{try{localStorage.setItem('bp-f',JSON.stringify({n:fN,r:fR}))}catch(e){}};
 
@@ -374,13 +410,22 @@ function render(){
   $('atual').textContent='Atualizado em '+D.atualizado;
   const hr=new Date().getHours();
   $('hi').textContent=(D.saudacao||((hr>=4&&hr<12)?'Bom dia':'Boa noite'))+(window.claude?.use?', Cre!':', leitor!');
+  const U=URG();if(!U&&tab==='plantao')tab='mundo';
+  $('tabUrg').hidden=!U;
+  const pl=tab==='plantao';$('plantaoSec').hidden=!pl;$('boardSec').hidden=pl;$('leadSec').hidden=pl;$('listSec').hidden=pl;
+  $('tick').parentNode.classList.toggle('urg',!!U);
+  if(U)$('plantao').innerHTML=`<div class="pl-head"><span class="pl-kick dot"><b>●</b> PLANTÃO CRENN · URGENTE</span><span class="pl-tag">${flags(U.paises)}<span>${esc(U.regiao)}</span></span></div>
+  <figure class="pl-stage" style="margin:0"><canvas id="plCanvas" width="64" height="56" role="img" aria-label="O Cre em pixel art reage à notícia urgente: arregala os olhos e abre a boca de susto"></canvas><figcaption class="cap"><span class="dot">CRE AO VIVO</span><span>reação à notícia</span></figcaption></figure>
+  <div><h2>${esc(U.titulo)}</h2><dl><dt>O que aconteceu</dt><dd>${esc(U.aconteceu)}</dd><dt>Por que importa</dt><dd>${esc(U.importa)}</dd><dt>O que observar</dt><dd>${esc(U.observar)}</dd>${U.afeta?`<dt>Como isso te afeta</dt><dd>${esc(U.afeta)}</dd>`:''}</dl>
+  ${(U.fontes||[]).length?`<div class="src">Fontes: ${U.fontes.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nome)}</a>`).join(' · ')}</div>`:''}<button type="button" class="debbtn" data-deb="${esc(U.id)}">Debater esta história</button></div>`;
   const C=cur();$('resumo').textContent=C.resumo;
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));
   $('tabGo').hidden=!D.goias;
   const hs=[...C.h].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
   const tk=[...D.historias,...(D.goias?.historias||[])].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
   const one=tk.map((h,i)=>`<span class="ti ${esc(h.nivel)}"><span class="dot">${TRI[h.nivel]}</span>${flags(h.paises)}<span>${esc(h.titulo)}</span></span>`+(i%4===3?`<span class="ti vin"><span class="dot">★ ${esc(SLG[((i+1)/4-1)%SLG.length].toUpperCase())} ★</span></span>`:'')).join('');
-  $('tick').innerHTML=one+one;
+  const uh=U?`<span class="ti urg"><span class="dot">URGENTE</span>${flags(U.paises)}<span>${esc(U.titulo)}</span></span>`:'';
+  $('tick').innerHTML=uh+one+uh+one;
   $('tick').style.setProperty('--dur',Math.max(60,tk.length*9)+'s');
   const L=hs[0];
   if(L)$('lead').innerHTML=`<div><div class="kick dot">▲ MANCHETE ${flags(L.paises)}</div><h2>${esc(L.titulo)}</h2></div><div><p>${esc(L.aconteceu)}</p><p class="why"><b>Por que importa.</b> ${esc(L.importa)}</p><p><b>O que observar.</b> ${esc(L.observar)}</p></div>`;
@@ -392,8 +437,8 @@ function render(){
   if(Q)$('quem').innerHTML=Q.map(q=>`<div class="qc"><h4>${esc(q.cargo)}</h4><div class="nm">${esc(q.nome)}</div>${q.nota?`<p>${esc(q.nota)}</p>`:''}${q.lista?`<ul>${q.lista.map(x=>`<li>${esc(x.nome)} <b>${esc(x.partido)}</b></li>`).join('')}</ul>`:''}</div>`).join('');
   segs();list();
 }
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b||b.dataset.tab===tab)return;tab=b.dataset.tab;fR='todas';save();try{history.replaceState(null,'',tab==='goias'?'#goias':location.pathname+location.search)}catch(_){}if(D)render()});
-window.addEventListener('hashchange',()=>{const t=location.hash==='#goias'?'goias':'mundo';if(t!==tab){tab=t;fR='todas';if(D)render()}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b||b.dataset.tab===tab)return;tab=b.dataset.tab;fR='todas';save();try{history.replaceState(null,'',tab==='goias'?'#goias':tab==='plantao'?'#urgente':location.pathname+location.search)}catch(_){}if(D)render()});
+window.addEventListener('hashchange',()=>{const t=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':'mundo';if(t!==tab){tab=t;fR='todas';if(D)render()}});
 document.addEventListener('click',e=>{
   const b=e.target.closest('button[data-n],button[data-r]');
   if(b){if(b.dataset.n)fN=b.dataset.n;if(b.dataset.r)fR=b.dataset.r;save();segs();list();return}
@@ -414,6 +459,48 @@ const STU=(()=>{const cv=$('stage');if(!cv||!cv.getContext)return{set(){}};const
  const CL=["............pOOp............", "......p.....pOOp.....p......", ".....pOp....pOOp....pOp.....", "....pOOOp...pOOp...pOOOp....", "....pOOOOppppOOppppOOOOp....", ".....pOOOOOOOOOOOOOOOOp.....", "......pOOOOOOOOOOOOOOp......", ".......pOLLOOOOOOOOOp.......", ".......pOLOOOOOOOOOOp.......", "..pppppOLOOOOOOOOOOOOppppp..", ".pOOOOOOOOOOOOOOOOOOOOODDDp.", ".pOOOOOOOOOOOOOOOOOOOODDDDp.", ".pOOOOOOOOOOOOOOOOOOODDDDDp.", "..pppppOOOOOOOOOOOOODppppp..", ".......pOOOOOOOOOOODp.......", ".......pOOOOOOOOOODDp.......", "......pOOOOOOOOOODDDDp......", ".....pOOOOOOOOOODDDDDDp.....", "....pOOOOppppOOppppDDDDp....", "....pOOOp...pODp...pDDDp....", ".....pOp....pDDp....pDp.....", "......p.....pDDp.....p......", ".........ppppDDpppp.........", ".......ppOOOOOOOODDpp.......", ".....ppOOOOOOOOOODDDDpp.....", "...ppOOOOOOOOOOOODDDDDDpp...", "..pOOOOOOOOOOOOOODDDDDDDDp..", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp.", ".pOOOOOOOOOOOOOOODDDDDDDDDp."];
  const US=["............................", "........oooooooooooo........", ".......oHHHHhhHHHHHHo.......", "......oHHhhHHHHHhhHHHo......", "......oHhhHHHHHHHhhHHo......", ".....oHhHHHHHHHHHHHhHHo.....", ".....oHHHHssssssHHHhHHo.....", ".....oHHHsSSSSSSssHHHHo.....", "....oHHHsSSSSSSSSSsHHHHo....", "....oHHdSSSSSSSSSSssdHHo....", "....ohHdSbbbSSSSbbbsdHho....", "....ohHdSSSSSSSSSSssdHho....", "....oHsSSSqkSSSSqkssseHo....", "....oHSeSSkkSSSSkkssesHo....", "....oHSSSSSSSSSSSSssssHo....", "....oHHdSSSSSSsSSSssdHHo....", ".....oHdSrSSSseSSSsrdHo.....", ".....oHHdSSlmmmmlSsdHHo.....", "......oHdSSSllllSSsdHo......", "......oHHdSSSddSSSdHHo......", ".......ooooSSddSSoooo.......", "..........osssssso..........", ".........oossssssoo.........", "........oKKKKKKKKKKo........", "......ooWKKcTTTTcKKWoo......", "....ooWWWKKKccccKKKWWWoo....", ".oooWWWWWWWWTZZTWWWWWWWWooo.", "oWWWWWWWWWWWWZZWWWWWWWWWWWWo", "oWWWWWWWWWwWWZZWWwWWWWWWWWWo", "oWWWWwWWWWWWWZZWWWWWWWwWWWWo", "oWWWWWWWWWWWWZZWWWWwWWWWWWWo", "oWWWWWWWwWWWWZZWWWWWWWWWWWWo", "oWWWWWwWWWWWWZZWWWWWwWWWWWWo", "oWWWWWWWWWWWWZZWWWWWWWWWWWWo"];
  const PC={p:'#7a3412',O:'#f0883e',D:'#c9652a',L:'#ffc08a'},PU={o:'#1e140e',H:'#3b2a1f',h:'#5e4535',d:'#2a1c14',S:'#f1c9a8',s:'#dcaa86',e:'#b98463',r:'#f0b19c',b:'#3b2a1f',k:'#22170f',q:'#ffffff',m:'#4e3727',l:'#9a5444',W:'#6b4a30',w:'#80593b',K:'#4f3523',T:'#f3f3f0',Z:'#a89c90',c:'#d3d8de'};
+ document.querySelectorAll('canvas.crelogo').forEach(c=>{const x=c.getContext('2d');
+  const paint=st=>{x.clearRect(0,0,28,34);US.forEach((row,j)=>[...row].forEach((ch,i)=>{if(PU[ch]){x.fillStyle=PU[ch];x.fillRect(i,j,1,1)}}));
+   const shut=(ex)=>{x.fillStyle=PU.S;x.fillRect(ex,12,2,2);x.fillStyle=PU.k;x.fillRect(ex,13,2,1);x.fillRect(ex-1,12,1,1)};
+   if(st==='blink'){shut(10);shut(16)}
+   if(st==='wink'){shut(16);x.fillStyle=PU.b;x.fillRect(16,10,2,1);x.fillStyle=PU.S;x.fillRect(16,11,2,1);x.fillStyle=PU.l;x.fillRect(16,16,1,1)}};
+  paint('');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const loop=()=>{const w=Math.random()<.6;paint(w?'wink':'blink');setTimeout(()=>paint(''),w?650:160);setTimeout(loop,w?5000+Math.random()*4000:2500+Math.random()*2500)};
+  setTimeout(loop,2500)});
+
+ /* plantão: o Cre leva um susto e a cabeça explode */
+ (()=>{let f=0,P=[],S=[];const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const HAIR=new Set(['o','H','h','d']);const OX=18,OY=20;
+  const dpx=(g,x,y,c)=>{g.fillStyle=c;g.fillRect(x,y,1,1)};
+  const face=(g,x,y,mode)=>{
+   if(mode==='shock'||mode==='boom'){
+    [[9,11],[15,11]].forEach(([ex,ey])=>{for(let j=0;j<4;j++)for(let i=0;i<4;i++)dpx(g,x+ex+i,y+ey+j,'#ffffff');dpx(g,x+ex+1,y+ey+1,'#22170f');dpx(g,x+ex+2,y+ey+2,'#22170f');dpx(g,x+ex+1,y+ey+2,'#22170f');dpx(g,x+ex+2,y+ey+1,'#22170f')});
+    for(let i=0;i<4;i++){dpx(g,x+9+i,y+9,PU.b);dpx(g,x+15+i,y+9,PU.b)}for(let i=0;i<4;i++){dpx(g,x+9+i,y+10,PU.S);dpx(g,x+15+i,y+10,PU.S)}
+    for(let j=0;j<4;j++)for(let i=0;i<4;i++)dpx(g,x+12+i,y+16+j,j===3&&i>0&&i<3?'#e0656a':'#3a1410');
+   }else if(mode==='blink'){dpx(g,x+10,y+13,PU.k);dpx(g,x+11,y+13,PU.k);dpx(g,x+16,y+13,PU.k);dpx(g,x+17,y+13,PU.k);[[10,12],[11,12],[16,12],[17,12]].forEach(([a,b])=>dpx(g,x+a,y+b,PU.S))}};
+  const draw=()=>{const cv=document.getElementById('plCanvas');if(!cv||cv.closest('[hidden]'))return;const g=cv.getContext('2d');
+   const so=(URG()||{}).reacao==='susto';
+   const t=red?20:so?f%48:f%64;
+   g.fillStyle='#0b0203';g.fillRect(0,0,64,56);for(let y=1;y<56;y+=4)for(let x=1;x<64;x+=4)dpx(g,x,y,'#2a0608');
+   let mode='calm';if(t===5)mode='blink';if(t>=10&&t<28)mode='shock';if(t>=28&&t<56)mode='boom';
+   if(so){mode=t>=12?'shock':t===5?'blink':'calm'}
+   if(so){const x=OX+((t>=12&&t<30&&t%2)?1:(t>=12&&t<30?-1:0)),y=OY;US.forEach((row,j)=>[...row].forEach((c,i)=>{if(PU[c])dpx(g,x+i,y+j,PU[c])}));face(g,x,y,mode);
+    if(mode==='shock'&&t%4<2){g.fillStyle='#ff3b30';g.fillRect(x+25,y-6,2,6);g.fillRect(x+25,y+1,2,2)}f++;return}
+   const sx=(mode==='shock'&&t%2)?1:(mode==='shock'?-1:0);const x=OX+sx,y=OY;
+   const regrow=t>=50?Math.min(8,Math.floor((t-50)*0.7)):0;
+   US.forEach((row,j)=>[...row].forEach((c,i)=>{if(!PU[c])return;if(t>=28&&j<=7&&j<8-regrow)return;dpx(g,x+i,y+j,PU[c])}));
+   face(g,x,y,mode);
+   if(mode==='shock'){const d=(t-10)%9;dpx(g,x+22,y+6+d,'#7fd0ff');dpx(g,x+22,y+7+d,'#7fd0ff');dpx(g,x+5,y+8+((d+4)%9),'#7fd0ff');
+    if(t%4<2){g.fillStyle='#ff3b30';g.fillRect(x+25,y-6,2,6);g.fillRect(x+25,y+1,2,2)}}
+   if(t===28&&!red){P=[];US.forEach((row,j)=>[...row].forEach((c,i)=>{if(j<=7&&Math.random()<.75)P.push({x:x+i,y:y+j,vx:(i-14)/7+(Math.random()-.5)*1.4,vy:-1.2-Math.random()*2.2,c:PU[c],l:26})}));
+    for(let k=0;k<26;k++){const a=Math.random()*Math.PI-Math.PI,v=1+Math.random()*2.4;P.push({x:x+14,y:y+4,vx:Math.cos(a)*v,vy:Math.sin(a)*v,c:['#ffd04a','#ff8a1f','#ffffff','#ff3b30'][k%4],l:14+Math.random()*10})}
+    S=[[x+14,y-2,0],[x+8,y-4,2],[x+20,y-4,3],[x+11,y-9,5],[x+17,y-10,6]]}
+   if(t>=28&&t<29){g.fillStyle='rgba(255,255,255,.75)';g.fillRect(0,0,64,56)}
+   if(t>=28&&t<50){const k=t-28;S.forEach(([sx2,sy2,dl])=>{const r=Math.max(0,Math.min(7,(k-dl)*0.6));if(r<=0)return;const al=Math.max(0,1-(k-dl)/22);g.fillStyle=`rgba(214,206,200,${al.toFixed(2)})`;for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++)if(i*i+j*j<=r*r)g.fillRect(Math.round(sx2+i),Math.round(sy2-k*0.25+j),1,1)})}
+   P=P.filter(p=>p.l>0);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.14;p.l--;if(p.y<56)dpx(g,Math.round(p.x),Math.round(p.y),p.c)});
+   f++};
+  setInterval(draw,80)})();
  const FONT={A:['010','101','111','101','101'],B:['110','101','110','101','110'],C:['011','100','100','100','011'],D:['110','101','101','101','110'],E:['111','100','110','100','111'],I:['111','010','010','010','111'],L:['100','100','100','100','111'],N:['1001','1101','1011','1001','1001'],O:['010','101','101','101','010'],R:['110','101','110','101','101'],T:['111','010','010','010','010'],U:['101','101','101','101','111'],V:['101','101','101','101','010']};
  const px=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
  const gw=ch=>(FONT[ch]?FONT[ch][0].length:3)+1;
@@ -501,7 +588,7 @@ if(!window.claude?.use)document.documentElement.classList.add('nodeb');
 fetch('config.json?v='+Date.now()).then(r=>r.ok?r.json():{}).then(c=>{const u=(c.buttondown_user||'').trim();if(u){const f=$('subForm');f.action='https://buttondown.com/api/emails/embed-subscribe/'+encodeURIComponent(u);f.dataset.ok='1'}}).catch(()=>{});
 $('subForm').addEventListener('submit',e=>{if(!e.target.dataset.ok){e.preventDefault();$('subNote').textContent='As inscrições abrem em breve.'}else{setTimeout(()=>{$('subNote').textContent='Pronto! Confira sua caixa de entrada (e o spam) para confirmar.'},300)}});
 Promise.resolve(window.claude?.use?.('sample')).then(x=>{S=x||null;if(!S){$('dstat').textContent='O debate funciona com a página aberta no Claude.'}}).catch(()=>{});
-fetch('edition.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;render()}).catch(()=>{$('edicao').textContent='Não foi possível carregar a edição.';$('resumo').textContent='Recarregue a página em instantes.'});
+fetch('edition.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;if(!location.hash&&URG())tab='plantao';render()}).catch(()=>{$('edicao').textContent='Não foi possível carregar a edição.';$('resumo').textContent='Recarregue a página em instantes.'});
 }
 </script>
 </body>

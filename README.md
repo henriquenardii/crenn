@@ -93,6 +93,8 @@ Depois de corrigir, você pode enviar o rascunho manualmente pelo próprio Butto
 ## Ajustes rápidos
 
 - **Horário do e-mail**: crie a variável `HORA_ENVIO` (padrão `7`). Se mudar muito, ajuste também o horário em `.github/workflows/edicao.yml` (o GitHub usa o horário de Londres, UTC: Brasília + 3h).
+- **Plantão urgente**: quando o Claude marca uma história como `urgente` (só em fatos extraordinários), ela abre o site na aba URGENTE e o e-mail com o bloco vermelho do plantão e o Cre reagindo. Em tragédias ele usa a reação de susto, sem explosão.
+- **Visual do e-mail**: montado em `email_html`, em `scripts/gerar_edicao.py`. As animações ficam em `docs/email/`.
 - **O que o jornal cobre e como escreve**: está no texto `INSTRUCOES`, no começo de `scripts/gerar_edicao.py`.
 - **Atrasos**: o GitHub às vezes atrasa o robô em até meia hora. Se a edição ficar pronta depois das 7h, o envio sai 10 minutos depois de pronta.
 
