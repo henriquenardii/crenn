@@ -426,11 +426,11 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
              f'<td align="right" style="{TXT}font-size:12px;color:{COR["mute"]}">{_e(ed["edicao"])}</td></tr></table></td></tr>')
     if img_base:
         L.append(f'<tr><td style="padding:6px 0 0"><a href="{_e(site)}" style="text-decoration:none">'
-                 f'<img src="{img_base}{'topo-luto.gif' if urg and urg.get('luto') else 'topo.gif'}" width="600" alt="CreNN · Tá na pauta, tá no CreNN. O jornal do Cremosinho." '
+                 f'<img src="{img_base}{'topo-luto.gif' if urg and urg.get('luto') else 'topo.gif'}" width="600" alt="CreNN · Acordou? O Cre já apurou. O jornal do Cremosinho." '
                  f'style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>')
     else:
         L.append(f'<tr><td style="padding:22px 20px 0;{LED}font-size:52px;color:{COR["alta"]}">CRE<span style="color:{COR["media"]}">NN</span>'
-                 f'<div style="font-size:15px;color:{COR["amb"]};padding-top:6px">TÁ NA PAUTA, TÁ NO CRENN.</div></td></tr>')
+                 f'<div style="font-size:15px;color:{COR["amb"]};padding-top:6px">ACORDOU? O CRE JÁ APUROU.</div></td></tr>')
     L.append(f'<tr><td style="padding:18px 20px 6px"><div style="{LED}font-size:28px;color:{COR["ink"]}">{_e(ed["saudacao"])}, leitor!</div>'
              f'<p style="margin:10px 0 0;{TXT}font-size:16px;line-height:1.65;color:{COR["ink2"]}">{_e(ed["resumo"])}</p></td></tr>')
     if site:  # botão para o site logo no começo, depois do resumo
@@ -469,7 +469,7 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
                  f'Abrir a edição no site, com filtros e agenda</a></td></tr>')
     rodape_insc = (f'Recebeu de alguém? <a href="{_e(site)}#assinar" style="color:{COR["media"]}">Inscreva-se aqui</a>. ' if site else "")
     L.append(f'<tr><td style="padding:22px 20px 26px;border-top:1px solid {COR["rule"]}">'
-             f'<div style="{LED}font-size:15px;color:{COR["amb"]};padding-bottom:10px">TÁ NA PAUTA, TÁ NO CRENN.</div>'
+             f'<div style="{LED}font-size:15px;color:{COR["amb"]};padding-bottom:10px">ACORDOU? O CRE JÁ APUROU.</div>'
              f'<p style="margin:0 0 8px;{TXT}font-size:12px;line-height:1.6;color:{COR["mute"]}">O CreNN é escrito com inteligência '
              f'artificial (Claude, da Anthropic) a partir das fontes citadas em cada história e pode conter erros: confira os '
              f'detalhes nas fontes. O nível de importância é uma avaliação editorial, não um julgamento de valor.</p>'

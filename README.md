@@ -1,4 +1,4 @@
-# CreNN · Tá na pauta, tá no CreNN
+# CreNN · Acordou? O Cre já apurou.
 
 Jornal diário de política (Brasil, mundo e Goiás) escrito com o Claude, publicado num site e enviado por e-mail às 7h.
 
