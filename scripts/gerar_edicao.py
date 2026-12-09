@@ -635,8 +635,8 @@ def enviar_email(ed: dict, modo: str) -> None:
         return
     site = os.environ.get("SITE_URL", "").strip()
     assunto, corpo = email_html(ed, site)
-    dados = {"subject": assunto, "body": corpo, "status": "draft", "template": "naked",
-             "description": ed.get("resumo", "")[:300]}
+    # sem "description": no modelo padrão do Buttondown ela repetia o resumo em cinza acima do jornal
+    dados = {"subject": assunto, "body": corpo, "status": "draft", "template": "naked"}
     if site:
         dados["image"] = site.rstrip("/") + "/email/topo.png"
     try:
