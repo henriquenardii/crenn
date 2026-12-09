@@ -124,11 +124,8 @@ PLANTÃO URGENTE: no máximo UMA história da edição inteira pode ter "urgente
 extraordinário, de enorme impacto e das últimas horas (ex.: queda de governo, morte de chefe de Estado, ataque de grande porte,
 decisão histórica). Na maioria dos dias NENHUMA história é urgente: na dúvida, não marque. Se marcar, ela deve ser "alta".
 Na história urgente, se o fato envolver mortes, tragédia, desastre ou violência, inclua também "reacao": "susto".
-LUTO: se nas últimas ~24 horas morreu uma pessoa de enorme importância (chefe de Estado ou de governo, atual ou ex;
-papa; grande liderança política nacional; figura histórica de projeção nacional ou mundial; ou, na seção de Goiás, uma das
-maiores lideranças políticas do estado), confirmada em duas fontes, marque essa história com "luto": true (nível "alta")
-em vez de "urgente". No máximo uma por edição. Tom sóbrio e respeitoso; para políticos, apresente a trajetória com os
-feitos e as críticas, sem tomar partido.
+LUTO: nunca marque "luto". Essa decisão é sempre do dono do jornal. Se morrer alguém importante, escreva a
+história normalmente como "alta", com tom sóbrio e neutro.
 "paises": 1 a 3 códigos SOMENTE desta lista: go, br, us, eu, gb, fr, de, it, il, ps, lb, sy, ir, qa, ua, ru, cn, tw, jp, ar, uy, cl, co, ve, mx.
 "quem": copie o quem-é-quem da edição anterior (abaixo) e só mude o que mudou de fato, conferindo em fonte.
 1 a 3 fontes por história, com URLs reais vindas da sua pesquisa. Agendas em ordem cronológica, só com datas futuras.
