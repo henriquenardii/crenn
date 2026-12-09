@@ -173,6 +173,21 @@ a{color:inherit}
 .plantao .src{color:#ffb3ad}.plantao .src a{color:#fff}
 .plantao .debbtn{border-color:#ff3b30;color:#fff}
 @media(max-width:760px){.plantao{grid-template-columns:minmax(0,1fr)}.pl-stage{max-width:380px}}
+/* modo luto: quando morre alguém muito importante */
+.plantao.luto{background:#0b0b0b;border:2px solid #7d7d7d;box-shadow:none;color:#ececec}
+.plantao.luto .pl-head{border-bottom-color:#2e2e2e}
+.plantao.luto .pl-kick{color:#f2f2f2;text-shadow:none;letter-spacing:.04em}
+.plantao.luto .pl-kick b{animation:none;color:#f2f2f2}
+.plantao.luto .pl-tag{color:#b5b5b5}
+.plantao.luto .pl-stage{border-color:#2e2e2e;background:#080808}
+.plantao.luto .pl-stage .cap{color:#a9a9a9;border-top-color:#2e2e2e}
+.plantao.luto dt{color:#bdbdbd}.plantao.luto dd{color:#e6e6e6}
+.plantao.luto .src{color:#a9a9a9}.plantao.luto .src a{color:#fff}
+.plantao.luto .debbtn{border-color:#9a9a9a;color:#fff}
+#tabUrg.luto{background:#0b0b0b!important;color:#f2f2f2!important;border-color:#8a8a8a!important;box-shadow:none!important;text-shadow:none!important}
+#tabUrg.luto i{background:#f2f2f2!important;animation:none!important}
+.ti.luto .dot{color:#111;background:#e6e6e6;padding:0 8px;text-shadow:none}.ti.luto{font-weight:800;color:#fff}
+html.luto .brand .radar{filter:grayscale(1) brightness(.9)}
 </style>
 <nav class="band" style="padding-bottom:0" aria-label="Seções do jornal"><div class="wrap"><div class="tabs" role="tablist" id="tabs">
 <button type="button" role="tab" data-tab="plantao" aria-selected="false" id="tabUrg" class="urg dot" hidden><i></i>URGENTE</button>
@@ -383,7 +398,8 @@ const ICO={
 };
 const RF={'Goiânia':ICO.pin,'Governo de Goiás':flag('go'),'Deputados e vereadores':ICO.pess,'No seu bolso':ICO.moeda,'Brasil':flag('br'),'EUA e Europa':flag('us')+flag('eu'),'Conflitos e geopolítica':ICO.globo,'América Latina e economia':ICO.graf};
 let D=null,fN='todas',fR='todas',tab=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':'mundo';
-const URG=()=>D?[...(D.historias||[]),...(D.goias?.historias||[])].find(h=>h&&h.urgente===true):null;
+const URG=()=>{if(!D)return null;const a=[...(D.historias||[]),...(D.goias?.historias||[])];return a.find(h=>h&&h.luto===true)||a.find(h=>h&&h.urgente===true)||null};
+const LUTO=()=>{const u=URG();return !!(u&&u.luto===true)};
 const cur=()=>(tab==='goias'||(tab==='plantao'&&URG()&&(D.goias?.historias||[]).includes(URG())))&&D&&D.goias?{h:D.goias.historias||[],reg:REGGO,resumo:D.goias.resumo||'',agenda:D.goias.agenda||[]}:{h:D?D.historias:[],reg:REG,resumo:D?D.resumo:'',agenda:D?D.agenda||[]:[]};
 try{const s=JSON.parse(localStorage.getItem('bp-f')||'{}');fN=s.n||'todas';fR=s.r||'todas'}catch(e){}
 const save=()=>{try{localStorage.setItem('bp-f',JSON.stringify({n:fN,r:fR}))}catch(e){}};
@@ -411,11 +427,12 @@ function render(){
   const hr=new Date().getHours();
   $('hi').textContent=(D.saudacao||((hr>=4&&hr<12)?'Bom dia':'Boa noite'))+(window.claude?.use?', Cre!':', leitor!');
   const U=URG();if(!U&&tab==='plantao')tab='mundo';
-  $('tabUrg').hidden=!U;
+  $('tabUrg').hidden=!U;const LT=LUTO();$('tabUrg').classList.toggle('luto',LT);$('tabUrg').lastChild.textContent=LT?'LUTO':'URGENTE';
+  document.documentElement.classList.toggle('luto',LT);$('plantao').classList.toggle('luto',LT);$('plantaoSec').setAttribute('aria-label',LT?'Luto':'Plantão');
   const pl=tab==='plantao';$('plantaoSec').hidden=!pl;$('boardSec').hidden=pl;$('leadSec').hidden=pl;$('listSec').hidden=pl;
-  $('tick').parentNode.classList.toggle('urg',!!U);
-  if(U)$('plantao').innerHTML=`<div class="pl-head"><span class="pl-kick dot"><b>●</b> PLANTÃO CRENN · URGENTE</span><span class="pl-tag">${flags(U.paises)}<span>${esc(U.regiao)}</span></span></div>
-  <figure class="pl-stage" style="margin:0"><canvas id="plCanvas" width="64" height="56" role="img" aria-label="O Cre em pixel art reage à notícia urgente: arregala os olhos e abre a boca de susto"></canvas><figcaption class="cap"><span class="dot">CRE AO VIVO</span><span>reação à notícia</span></figcaption></figure>
+  $('tick').parentNode.classList.toggle('urg',!!U&&!LT);
+  if(U)$('plantao').innerHTML=`<div class="pl-head"><span class="pl-kick dot">${LT?'CRENN DE LUTO':'<b>●</b> PLANTÃO CRENN · URGENTE'}</span><span class="pl-tag">${flags(U.paises)}<span>${esc(U.regiao)}</span></span></div>
+  <figure class="pl-stage" style="margin:0"><canvas id="plCanvas" width="64" height="56" role="img" aria-label="${LT?'O Cre em pixel art, de olhos fechados e com uma fita preta de luto no paletó, ao lado de uma vela acesa':'O Cre em pixel art reage à notícia urgente: arregala os olhos e abre a boca de susto'}"></canvas><figcaption class="cap"><span class="dot">${LT?'CRE DE LUTO':'CRE AO VIVO'}</span><span>${LT?'homenagem':'reação à notícia'}</span></figcaption></figure>
   <div><h2>${esc(U.titulo)}</h2><dl><dt>O que aconteceu</dt><dd>${esc(U.aconteceu)}</dd><dt>Por que importa</dt><dd>${esc(U.importa)}</dd><dt>O que observar</dt><dd>${esc(U.observar)}</dd>${U.afeta?`<dt>Como isso te afeta</dt><dd>${esc(U.afeta)}</dd>`:''}</dl>
   ${(U.fontes||[]).length?`<div class="src">Fontes: ${U.fontes.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nome)}</a>`).join(' · ')}</div>`:''}<button type="button" class="debbtn" data-deb="${esc(U.id)}">Debater esta história</button></div>`;
   const C=cur();$('resumo').textContent=C.resumo;
@@ -424,7 +441,7 @@ function render(){
   const hs=[...C.h].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
   const tk=[...D.historias,...(D.goias?.historias||[])].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]);
   const one=tk.map((h,i)=>`<span class="ti ${esc(h.nivel)}"><span class="dot">${TRI[h.nivel]}</span>${flags(h.paises)}<span>${esc(h.titulo)}</span></span>`+(i%4===3?`<span class="ti vin"><span class="dot">★ ${esc(SLG[((i+1)/4-1)%SLG.length].toUpperCase())} ★</span></span>`:'')).join('');
-  const uh=U?`<span class="ti urg"><span class="dot">URGENTE</span>${flags(U.paises)}<span>${esc(U.titulo)}</span></span>`:'';
+  const uh=U?`<span class="ti ${LT?'luto':'urg'}"><span class="dot">${LT?'LUTO':'URGENTE'}</span>${flags(U.paises)}<span>${esc(U.titulo)}</span></span>`:'';
   $('tick').innerHTML=uh+one+uh+one;
   $('tick').style.setProperty('--dur',Math.max(60,tk.length*9)+'s');
   const L=hs[0];
@@ -479,7 +496,24 @@ const STU=(()=>{const cv=$('stage');if(!cv||!cv.getContext)return{set(){}};const
     for(let i=0;i<4;i++){dpx(g,x+9+i,y+9,PU.b);dpx(g,x+15+i,y+9,PU.b)}for(let i=0;i<4;i++){dpx(g,x+9+i,y+10,PU.S);dpx(g,x+15+i,y+10,PU.S)}
     for(let j=0;j<4;j++)for(let i=0;i<4;i++)dpx(g,x+12+i,y+16+j,j===3&&i>0&&i<3?'#e0656a':'#3a1410');
    }else if(mode==='blink'){dpx(g,x+10,y+13,PU.k);dpx(g,x+11,y+13,PU.k);dpx(g,x+16,y+13,PU.k);dpx(g,x+17,y+13,PU.k);[[10,12],[11,12],[16,12],[17,12]].forEach(([a,b])=>dpx(g,x+a,y+b,PU.S))}};
+  /* luto: olhos fechados, sobrancelhas tristes, fita preta no paletó e uma vela acesa */
+  const luto=g=>{const t=red?0:f%75,x=OX,y=OY+1;
+   g.fillStyle='#080808';g.fillRect(0,0,64,56);for(let yy=1;yy<56;yy+=4)for(let xx=1;xx<64;xx+=4)dpx(g,xx,yy,'#161616');
+   const fx=52,fy=36,fl=red?0:(Math.random()<.35?(Math.random()<.5?-1:1):0),fh=red?4:(Math.random()<.3?3:4);
+   for(const [r,a] of [[8,.03],[5,.04],[3,.05]]){g.fillStyle=`rgba(255,190,90,${a})`;for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++)if(i*i+j*j<=r*r)g.fillRect(fx+i,fy-2+j,1,1)}
+   US.forEach((row,j)=>[...row].forEach((c,i)=>{if(PU[c])dpx(g,x+i,y+j,PU[c])}));
+   for(const ex of [9,15])for(let i=0;i<4;i++){dpx(g,x+ex+i,y+12,PU.S);dpx(g,x+ex+i,y+13,PU.S)}
+   for(const i of [9,10,11,16,17,18])dpx(g,x+i,y+13,'#5a3e2c');dpx(g,x+9,y+12,'#6b4a36');dpx(g,x+18,y+12,'#6b4a36');
+   dpx(g,x+11,y+10,PU.S);dpx(g,x+11,y+9,PU.b);dpx(g,x+16,y+10,PU.S);dpx(g,x+16,y+9,PU.b);
+   dpx(g,x+11,y+19,PU.l);dpx(g,x+16,y+19,PU.l);
+   ['.XXX.','X...X','X...X','.X.X.','..X..','.X.X.','X...X'].forEach((r,j)=>[...r].forEach((c,i)=>{if(c==='X')dpx(g,x+6+i,y+26+j,'#050505')}));
+   if(!red&&t>=30&&t<44){const d=t-30;dpx(g,x+10,y+14+Math.floor(d/2),'#9fd4ff');if(d>1)dpx(g,x+10,y+13+Math.floor(d/2),'#cfe9ff')}
+   g.fillStyle='#3a3a3a';g.fillRect(fx-4,53,9,2);g.fillStyle='#5a5a5a';g.fillRect(fx-3,52,7,1);
+   g.fillStyle='#e9e3d6';g.fillRect(fx-1,41,3,11);g.fillStyle='#c9c1b2';g.fillRect(fx+1,41,1,11);dpx(g,fx,41,'#f6f1e6');
+   dpx(g,fx,40,'#2a2a2a');
+   const top=40-fh;g.fillStyle='#ff8a1f';g.fillRect(fx-1,top+1,3,fh-1);g.fillStyle='#ffd04a';g.fillRect(fx,top+1,1,fh-1);dpx(g,fx+fl,top,'#ffb000');dpx(g,fx,39,'#fff3b0')};
   const draw=()=>{const cv=document.getElementById('plCanvas');if(!cv||cv.closest('[hidden]'))return;const g=cv.getContext('2d');
+   if(LUTO()){luto(g);f++;return}
    const so=(URG()||{}).reacao==='susto';
    const t=red?20:so?f%48:f%64;
    g.fillStyle='#0b0203';g.fillRect(0,0,64,56);for(let y=1;y<56;y+=4)for(let x=1;x<64;x+=4)dpx(g,x,y,'#2a0608');

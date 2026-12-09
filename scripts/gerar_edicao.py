@@ -124,6 +124,11 @@ PLANTÃO URGENTE: no máximo UMA história da edição inteira pode ter "urgente
 extraordinário, de enorme impacto e das últimas horas (ex.: queda de governo, morte de chefe de Estado, ataque de grande porte,
 decisão histórica). Na maioria dos dias NENHUMA história é urgente: na dúvida, não marque. Se marcar, ela deve ser "alta".
 Na história urgente, se o fato envolver mortes, tragédia, desastre ou violência, inclua também "reacao": "susto".
+LUTO: se nas últimas ~24 horas morreu uma pessoa de enorme importância (chefe de Estado ou de governo, atual ou ex;
+papa; grande liderança política nacional; figura histórica de projeção nacional ou mundial; ou, na seção de Goiás, uma das
+maiores lideranças políticas do estado), confirmada em duas fontes, marque essa história com "luto": true (nível "alta")
+em vez de "urgente". No máximo uma por edição. Tom sóbrio e respeitoso; para políticos, apresente a trajetória com os
+feitos e as críticas, sem tomar partido.
 "paises": 1 a 3 códigos SOMENTE desta lista: go, br, us, eu, gb, fr, de, it, il, ps, lb, sy, ir, qa, ua, ru, cn, tw, jp, ar, uy, cl, co, ve, mx.
 "quem": copie o quem-é-quem da edição anterior (abaixo) e só mude o que mudou de fato, conferindo em fonte.
 1 a 3 fontes por história, com URLs reais vindas da sua pesquisa. Agendas em ordem cronológica, só com datas futuras.
@@ -220,7 +225,10 @@ def validar_historias(lista, regioes, local=False):
                 "observar": _limpa_txt(h.get("observar")), "fontes": fontes}
         if local and h.get("afeta"):
             item["afeta"] = _limpa_txt(h.get("afeta"))
-        if h.get("urgente") is True:
+        if h.get("luto") is True:
+            item["luto"] = True
+            item["nivel"] = "alta"
+        elif h.get("urgente") is True:
             item["urgente"] = True
             item["nivel"] = "alta"
             if h.get("reacao") == "susto":
@@ -242,8 +250,11 @@ def montar_edicao(bruto: dict, anterior: dict | None, quando: dt.datetime) -> di
     go_b = bruto.get("goias") or {}
     go_ant = (anterior or {}).get("goias") or {}
     go_hist = validar_historias(go_b.get("historias"), REG_GO, local=True)
+    luto = [h for h in hist + go_hist if h.get("luto")]
+    for h in luto[1:]:  # só um luto por edição
+        h.pop("luto", None)
     urg = [h for h in hist + go_hist if h.get("urgente")]
-    for h in urg[1:]:  # só um plantão por edição
+    for h in urg[(0 if luto else 1):]:  # só um destaque especial por edição; o luto tem prioridade
         h.pop("urgente", None); h.pop("reacao", None)
     numero = int((anterior or {}).get("numero", 0)) + 1
     return {
@@ -355,6 +366,25 @@ def _plantao(u, img_base):
             + _fontes(u, "#ffffff") + '</td></tr></table></td></tr>')
 
 
+def _luto(u, img_base):
+    """Bloco preto, sóbrio, para a morte de alguém muito importante."""
+    img = (f'<tr><td align="center" style="padding:14px 0 4px"><img src="{img_base}luto.gif" width="240" height="210" '
+           f'alt="O Cre em pixel art, de olhos fechados e com uma fita preta de luto no paletó, ao lado de uma vela acesa" '
+           f'style="display:block;width:240px;max-width:100%;height:auto;border:2px solid #2e2e2e"></td></tr>'
+           f'<tr><td align="center" style="{LED}font-size:11px;letter-spacing:1px;color:#a9a9a9;padding-bottom:8px">CRE DE LUTO · HOMENAGEM</td></tr>'
+           if img_base else "")
+    cor_r, cor_t = "#bdbdbd", "#e6e6e6"
+    return (f'<tr><td style="padding:8px 20px 18px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'bgcolor="#0b0b0b" style="background:#0b0b0b;border:2px solid #7d7d7d"><tr><td style="padding:16px 18px">'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">'
+            f'<tr><td style="{LED}font-size:21px;letter-spacing:2px;color:#f2f2f2;border-bottom:1px solid #2e2e2e;padding-bottom:10px">'
+            f'CRENN DE LUTO</td></tr>{img}</table>'
+            f'<h2 style="margin:10px 0 12px;{TXT}font-size:26px;line-height:1.2;font-weight:800;color:#ffffff">{_e(u["titulo"])}</h2>'
+            + _par("O que aconteceu.", u["aconteceu"], cor_r, cor_t) + _par("Por que importa.", u["importa"], cor_r, cor_t)
+            + _par("O que observar.", u["observar"], cor_r, cor_t) + _par("Como isso te afeta.", u.get("afeta"), cor_r, cor_t)
+            + _fontes(u, "#ffffff") + '</td></tr></table></td></tr>')
+
+
 def _estreia(img_base):
     """Bloco de demonstração do plantão, usado só na edição de estreia (não é notícia)."""
     return (f'<tr><td style="padding:14px 20px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
@@ -377,11 +407,12 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
     img_base = site + "email/" if site else ""
     go = ed.get("goias") or {}
     todas = ed["historias"] + go.get("historias", [])
-    urg = next((h for h in todas if h.get("urgente")), None)
+    urg = next((h for h in todas if h.get("luto")), None) or next((h for h in todas if h.get("urgente")), None)
     mundo = sorted([h for h in ed["historias"] if h is not urg], key=lambda h: ORD[h["nivel"]])
     local = sorted([h for h in go.get("historias", []) if h is not urg], key=lambda h: ORD[h["nivel"]])
     manchete = urg or (mundo[0] if mundo else None)
-    assunto = (f"URGENTE · CreNN nº {ed['numero']}: {urg['titulo']}" if urg
+    assunto = (f"CreNN nº {ed['numero']}: {urg['titulo']}" if urg and urg.get("luto")
+               else f"URGENTE · CreNN nº {ed['numero']}: {urg['titulo']}" if urg
                else f"CreNN nº {ed['numero']}: {manchete['titulo'] if manchete else 'edição do dia'}")[:150]
 
     def modo(h):
@@ -398,7 +429,7 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
              f'<td align="right" style="{TXT}font-size:12px;color:{COR["mute"]}">{_e(ed["edicao"])}</td></tr></table></td></tr>')
     if img_base:
         L.append(f'<tr><td style="padding:6px 0 0"><a href="{_e(site)}" style="text-decoration:none">'
-                 f'<img src="{img_base}topo.gif" width="600" alt="CreNN · Tá na pauta, tá no CreNN. O jornal do Cremosinho." '
+                 f'<img src="{img_base}{'topo-luto.gif' if urg and urg.get('luto') else 'topo.gif'}" width="600" alt="CreNN · Tá na pauta, tá no CreNN. O jornal do Cremosinho." '
                  f'style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>')
     else:
         L.append(f'<tr><td style="padding:22px 20px 0;{LED}font-size:52px;color:{COR["alta"]}">CRE<span style="color:{COR["media"]}">NN</span>'
@@ -409,7 +440,9 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
         L.append(f'<tr><td style="padding:14px 20px 4px"><a href="{_e(site)}" style="display:inline-block;'
                  f'background:{COR["amb"]};color:#1a0a00;{TXT}font-size:15px;font-weight:800;text-decoration:none;padding:12px 20px">'
                  f'Abrir a edição no site &rarr;</a></td></tr>')
-    if urg:
+    if urg and urg.get("luto"):
+        L.append(_luto(urg, img_base))
+    elif urg:
         L.append(_plantao(urg, img_base))
     elif img_base and "8 de dezembro de 2026" in ed.get("edicao", ""):
         L.append(_estreia(img_base))  # só na edição de estreia: demonstração do plantão
