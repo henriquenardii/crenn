@@ -436,26 +436,6 @@
    "data": "20 dez",
    "item": "Começa o recesso do STF, que volta em fevereiro",
    "regiao": "Brasil"
-  },
-  {
-   "data": "21 dez",
-   "item": "Greve geral da CGT contra Milei",
-   "regiao": "Argentina"
-  },
-  {
-   "data": "22 e 30 dez",
-   "item": "Sessões extraordinárias previstas na Câmara argentina (orçamento e acordo com os EUA)",
-   "regiao": "Argentina"
-  },
-  {
-   "data": "1º jan",
-   "item": "Começa a transição da reforma tributária: CBS substitui PIS e Cofins",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato",
-   "regiao": "Brasil"
   }
  ],
  "goias": {
@@ -499,7 +479,6 @@
     "aconteceu": "O governo pediu à Alego, com urgência, para trocar a meta fiscal de 2026: em vez de um superávit de R$ 658,8 milhões, um déficit de R$ 2,944 bilhões, ou R$ 3,021 bilhões contando a previdência dos servidores. Segundo o governo, o rombo vem do uso de dinheiro guardado de anos anteriores, como os cerca de R$ 2,3 bilhões do Fundeinfra, a taxa do agro, para pagar restos a pagar e investimentos. A análise na Comissão Mista foi suspensa na terça (8) por pedidos de vista dos petistas Bia de Lima e Antônio Gomide, e nesta quarta (9) o plenário votou só dois projetos e adiou o resto da pauta para quinta (10).",
     "importa": "Daniel Vilela diz que a alteração só ajusta as metas à realidade e não cria despesas nem renúncia de receita; segundo O Popular, a secretária da Economia nega desajuste nas contas. A oposição já vinha questionando o orçamento de 2027, que também prevê déficit primário.",
     "observar": "Quando o projeto volta à Comissão Mista, já que o pedido de vista costuma segurar a votação por alguns dias, e os questionamentos de deputados e do Tribunal de Contas.",
-    "afeta": "Um déficit maior aperta o caixa do estado no ano que vem, o que pode limitar novas obras e investimentos em saúde, educação e segurança.",
     "fontes": [
      {
       "nome": "Alego",
@@ -513,7 +492,8 @@
       "nome": "Diário de Goiás",
       "url": "https://diariodegoias.com.br/ldo-passa-a-prever-deficit-de-r-3-bi-em-2026/556538/"
      }
-    ]
+    ],
+    "afeta": "Um déficit maior aperta o caixa do estado no ano que vem, o que pode limitar novas obras e investimentos em saúde, educação e segurança."
    },
    {
     "id": "go-loa-goiania",
@@ -549,7 +529,6 @@
     "aconteceu": "Depois do pedido de vista de terça (8), a Comissão Mista da Alego aprovou nesta quarta (9) o projeto que muda os critérios para repartir entre as 246 cidades a parte municipal do IBS, imposto que substituirá aos poucos o ICMS e o ISS; o texto segue agora para o plenário. Pela proposta, a população passa a valer 80% do índice, usando estimativas do IBGE; educação, 10%; meio ambiente, 5%; e 5% são divididos igualmente. Sai o Valor Adicionado Fiscal, ligado à atividade econômica, que hoje responde por 70%. Na mesma reunião, o colegiado aprovou crédito especial para o Funproduzir.",
     "importa": "A mudança segue a lei complementar federal da reforma tributária e redistribui receita: cidades populosas tendem a ganhar fatia, e municípios industriais e do agronegócio com pouca população tendem a perder. Segundo O Popular, entidades municipalistas reforçam que a nova regra trará prejuízos a prefeitos goianos.",
     "observar": "A votação em plenário e a reação da AGM, da FGM e dos prefeitos do interior, que dizem perder receita.",
-    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade.",
     "fontes": [
      {
       "nome": "Alego",
@@ -563,7 +542,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/entidades-reforcam-prejuizos-a-prefeitos-goianos-com-novo-ibs-1.3489215"
      }
-    ]
+    ],
+    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade."
    },
    {
     "id": "go-loa-estado",
@@ -576,7 +556,6 @@
     "aconteceu": "A Alego prorrogou de quarta (9) para segunda (14) o prazo para os deputados apresentarem emendas à proposta de orçamento de 2027, que prevê R$ 54,31 bilhões em receitas e despesas e tem relatoria de Wagner Camargo Neto (Solidariedade). Com isso, a votação final no plenário passou a ser prevista para quinta (17). Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e cobrou mudança na contribuição de 14,25% paga por aposentados.",
     "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega junto com a revisão que leva 2026 a um déficit de cerca de R$ 3 bilhões. A infraestrutura segue prioridade, com cerca de R$ 4,2 bilhões.",
     "observar": "As emendas até o dia 14, a votação de 17 de dezembro e a disputa sobre a contribuição dos aposentados.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
     "fontes": [
      {
       "nome": "Alego",
@@ -586,7 +565,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
    },
    {
     "id": "go-feminicidios",
@@ -599,13 +579,13 @@
     "aconteceu": "Dados da Secretaria da Segurança Pública mostram 74 feminicídios em Goiás até 26 de novembro, em 43 municípios, 51% a mais que no mesmo período de 2025. Depois disso, mais dois casos, em Valparaíso de Goiás e em Jaraguá, elevaram o total a 76, segundo o Diário de Goiás.",
     "importa": "O aumento acontece às vésperas da criação, pela reforma administrativa de Daniel Vilela, de uma secretaria dedicada ao enfrentamento da violência contra a mulher, que deve ser comandada por Valentina Jungmann a partir de janeiro.",
     "observar": "O plano da nova secretaria e se o governo apresenta medidas antes de 2027.",
-    "afeta": "Em caso de violência, o Disque 180 e o 190 funcionam 24 horas; Goiânia tem delegacias especializadas de atendimento à mulher.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
       "url": "https://diariodegoias.com.br/feminicidios-em-goias-chegam-a-76-no-ano-e-sobem-51-em-um-ano/556901/"
      }
-    ]
+    ],
+    "afeta": "Em caso de violência, o Disque 180 e o 190 funcionam 24 horas; Goiânia tem delegacias especializadas de atendimento à mulher."
    },
    {
     "id": "go-mabel-senado",
@@ -683,7 +663,6 @@
     "aconteceu": "A Secretaria da Economia confirmou desconto de 8% no IPVA de 2027 para pagamento em cota única até 15 de janeiro, o mesmo de 2025 e 2026. Além disso, o Decreto 11.006, publicado em 1º de dezembro, permite parcelar o IPVA atrasado em até seis vezes logo no dia seguinte ao vencimento; antes era preciso esperar 90 dias. A regra vale também para débitos de 2026, mas multas e encargos continuam.",
     "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Facilitar o parcelamento e manter o desconto ajuda a antecipar arrecadação num momento de déficit.",
     "observar": "O calendário de vencimentos por final de placa para quem preferir parcelar o imposto de 2027.",
-    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso, com login do ID Goiás ou Gov.br.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -693,7 +672,8 @@
       "nome": "Portal Notícias Goiás",
       "url": "https://portalnoticiasgoias.com.br/goias-libera-parcelamento-de-ipva-atrasado-sem-prazo-de-espera"
      }
-    ]
+    ],
+    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso, com login do ID Goiás ou Gov.br."
    },
    {
     "id": "go-taxa-lixo",
@@ -706,7 +686,6 @@
     "aconteceu": "Em outubro, o Tribunal de Justiça de Goiás declarou inconstitucional a fórmula de cálculo da Taxa de Limpeza Pública. A prefeitura recorreu e conseguiu manter por enquanto os descontos de até 75% e as isenções para famílias de baixa renda, com cobrança até dezembro de 2026. Segundo a CBN Goiânia, para seguir cobrando em 2027 a prefeitura precisará aprovar uma nova lei, que ainda não chegou à Câmara.",
     "importa": "A taxa vem na conta de água desde julho de 2025 e paga a coleta e a limpeza urbana. Os vereadores se dividem: a ação contra o cálculo foi atribuída à vereadora Aava Santiago, e colegas dizem que ela pode acabar levando à cobrança integral para os mais pobres.",
     "observar": "Se a prefeitura manda um novo projeto antes do recesso e o julgamento final do recurso.",
-    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção.",
     "fontes": [
      {
       "nome": "CBN Goiânia",
@@ -720,7 +699,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/politica/taxa-do-lixo-vereadores-alertam-para-risco-de-cobranca-integral-a-familias-de-baixa-renda/"
      }
-    ]
+    ],
+    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção."
    },
    {
     "id": "go-iptu-social",
@@ -733,7 +713,6 @@
     "aconteceu": "Enviado à Câmara em 12 de novembro, o projeto que muda o Código Tributário de Goiânia eleva de R$ 181,6 mil para R$ 185 mil o valor máximo do imóvel no IPTU Social, com correção anual pela inflação. O dono de um único imóvel inscrito no CadÚnico que cumpra os critérios fica isento; os demais inscritos têm 50% de desconto. A multa de ofício cai de 100% para 75% do imposto, e o texto põe no código a isenção da taxa do lixo para as famílias do programa.",
     "importa": "Cerca de 200 mil famílias têm hoje isenção da taxa do lixo, ameaçada pela decisão da Justiça sobre o cálculo da cobrança. Os juros sobre tributos atrasados passariam a seguir o IPCA mais 1% ao mês, limitados à Selic, a partir de janeiro.",
     "observar": "Até esta edição não encontramos registro de votação; para valer em 2027, o projeto precisa passar pela Câmara e ser sancionado.",
-    "afeta": "Se você tem renda baixa e um só imóvel, pode ficar isento do IPTU e da taxa do lixo; se tem imposto municipal atrasado, multas e juros tendem a ficar menores.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -743,7 +722,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/prefeitura-de-goiania-envia-projeto-a-camara-para-reduzir-multas-e-ampliar-isencao-do-iptu-social-888147/"
      }
-    ]
+    ],
+    "afeta": "Se você tem renda baixa e um só imóvel, pode ficar isento do IPTU e da taxa do lixo; se tem imposto municipal atrasado, multas e juros tendem a ficar menores."
    }
   ],
   "agenda": [
