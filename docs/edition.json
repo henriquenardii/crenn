@@ -462,36 +462,6 @@
    "data": "20 dez",
    "item": "Começa o recesso do STF, que volta em fevereiro",
    "regiao": "Brasil"
-  },
-  {
-   "data": "21 dez",
-   "item": "Greve geral da CGT contra Milei",
-   "regiao": "Argentina"
-  },
-  {
-   "data": "22 e 30 dez",
-   "item": "Sessões extraordinárias previstas na Câmara argentina (orçamento e acordo com os EUA)",
-   "regiao": "Argentina"
-  },
-  {
-   "data": "1º jan",
-   "item": "Começa a transição da reforma tributária: CBS substitui PIS e Cofins",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "10 jan",
-   "item": "Fim do prazo atual da trégua comercial EUA–China, que Trump diz que vai prorrogar",
-   "regiao": "EUA / China"
-  },
-  {
-   "data": "19 mar",
-   "item": "Novo prazo do financiamento do governo americano, se o Senado aprovar o texto da Câmara",
-   "regiao": "EUA"
   }
  ],
  "goias": {
@@ -508,7 +478,6 @@
     "aconteceu": "Um dia depois da CCJ, o plenário da Câmara de Goiânia aprovou nesta quinta (10), em primeira votação, o empréstimo de até R$ 590 milhões no BNDES, com garantia da União, e o pedido para remanejar até R$ 355 milhões do financiamento de R$ 710 milhões contratado com o Banco do Brasil em 2024. O dinheiro vai para obras contra alagamentos no Jardim Atlântico e na bacia do Córrego Botafogo, 18 pontes e travessias e parques como o Linear Barreiro, o Bosque dos Buritis e o Buracão. Votaram contra Kátia Maria (PT) e Sanches da Federal (PP); o placar não foi divulgado.",
     "importa": "Kátia Maria questiona novos empréstimos enquanto o de 2024 ainda está em execução, e Sanches cobra clareza sobre as licitações. O líder do prefeito, Wellington Bessa, diz que parte das obras originais, como escolas e Cmeis, não avançou por falta de licitação ou problemas em processos anteriores, e por isso o dinheiro precisa mudar de destino.",
     "observar": "A Comissão de Finanças analisa os projetos nesta sexta (11), às 10h; depois vem a segunda votação, antes do recesso.",
-    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume uma dívida que será paga com o orçamento da cidade nos próximos anos.",
     "fontes": [
      {
       "nome": "Portal Notícias Goiás",
@@ -518,7 +487,8 @@
       "nome": "Diário de Goiás",
       "url": "https://diariodegoias.com.br/camara-aprova-em-primeira-votacao-emprestimo-de-r-590-milhoes-pedido-por-mabel/557127/"
      }
-    ]
+    ],
+    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume uma dívida que será paga com o orçamento da cidade nos próximos anos."
    },
    {
     "id": "go-deficit",
@@ -531,7 +501,6 @@
     "aconteceu": "Destravada depois dos pedidos de vista da semana, a mudança nas metas fiscais de 2026 foi aprovada nesta quinta (10) em primeiro turno por 22 votos a 1, o de Antônio Gomide (PT), e o portal da Alego a lista entre as matérias aptas à sanção depois das sessões do dia. A meta de resultado primário passa de superávit de R$ 658,8 milhões para déficit de R$ 2,94 bilhões, e o déficit nominal vai de R$ 106,1 milhões para R$ 3,18 bilhões. A dívida consolidada líquida projetada é de R$ 18,36 bilhões, 39% da receita corrente líquida.",
     "importa": "O governo diz que a revisão só ajusta as projeções à realidade, com o uso de dinheiro guardado de anos anteriores, como o do Fundeinfra, para pagar investimentos e restos a pagar. A oposição petista questionou as contas e o orçamento de 2027, que também prevê déficit.",
     "observar": "A sanção pelo governador em exercício, Bruno Peixoto, e os questionamentos do Tribunal de Contas.",
-    "afeta": "Um caixa mais apertado em 2026 e 2027 pode limitar novas obras e investimentos estaduais em saúde, educação e segurança.",
     "fontes": [
      {
       "nome": "Alego",
@@ -545,7 +514,8 @@
       "nome": "CBN Goiânia",
       "url": "https://cbngoiania.com.br/cbn-goiania/papo-politico/alego-aprova-mudanca-na-ldo-com-previs-o-de-deficit-de-r-3-bilh-es-1.3490244"
      }
-    ]
+    ],
+    "afeta": "Um caixa mais apertado em 2026 e 2027 pode limitar novas obras e investimentos estaduais em saúde, educação e segurança."
    },
    {
     "id": "go-ibs-municipios",
@@ -558,7 +528,6 @@
     "aconteceu": "Os deputados aprovaram em definitivo nesta quinta (10) o projeto que define como a parte municipal do IBS, imposto que vai substituir aos poucos o ICMS e o ISS, será dividida entre as 246 cidades goianas. A população passa a valer 80% do índice; educação, 10%; meio ambiente, 5%; e 5% são divididos igualmente. Sai o Valor Adicionado Fiscal, ligado à atividade econômica. O texto segue para sanção.",
     "importa": "A regra segue a lei complementar da reforma tributária e redistribui receita: cidades populosas tendem a ganhar, e municípios industriais e do agro com pouca gente tendem a perder. Entidades municipalistas dizem que a mudança trará prejuízos a prefeitos do interior.",
     "observar": "A sanção e a reação da AGM, da FGM e dos prefeitos que dizem perder receita.",
-    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade.",
     "fontes": [
      {
       "nome": "Alego",
@@ -568,7 +537,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/entidades-reforcam-prejuizos-a-prefeitos-goianos-com-novo-ibs-1.3489215"
      }
-    ]
+    ],
+    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade."
    },
    {
     "id": "go-loa-goiania",
@@ -581,7 +551,6 @@
     "aconteceu": "Aprovada por unanimidade dos 37 vereadores em primeira votação na terça (8), a Lei Orçamentária de 2027 ainda precisa de uma segunda votação; até o fechamento desta edição, não encontramos registro de que ela tenha ocorrido. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo. As 929 emendas impositivas dos vereadores somam cerca de R$ 198,7 milhões.",
     "importa": "É a principal votação do ano na Câmara e define quanto a prefeitura pode gastar em cada área. A Câmara manteve em 23% o limite para a prefeitura remanejar verbas sem nova autorização, e 52,4% das emendas foram para a saúde.",
     "observar": "A votação final e a sanção de Sandro Mabel; depois, se as emendas dos vereadores serão de fato pagas.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -591,7 +560,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-de-goiania-aprova-loa-de-2027-com-orcamento-superior-a-r-11-bilhoes-903428/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
    },
    {
     "id": "go-loa-estado",
@@ -604,7 +574,6 @@
     "aconteceu": "O prazo para os deputados apresentarem emendas à proposta de orçamento de 2027, que prevê R$ 54,31 bilhões e tem relatoria de Wagner Camargo Neto (Solidariedade), vai até segunda (14), e a votação final no plenário está prevista para quinta (17). Nesta quinta (10), a Alego aprovou, com 21 votos, que a sessão de terça (15) e as reuniões das comissões sejam em formato híbrido, a pedido de Talles Barreto (União Brasil).",
     "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega logo depois da revisão que leva 2026 a um déficit de quase R$ 3 bilhões. Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e a contribuição de 14,25% paga por aposentados.",
     "observar": "As emendas até o dia 14, a votação de 17 de dezembro e a disputa sobre a contribuição dos aposentados.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
     "fontes": [
      {
       "nome": "Alego (emendas)",
@@ -618,7 +587,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
    },
    {
     "id": "go-pacote-alego",
@@ -631,7 +601,6 @@
     "aconteceu": "No mesmo pacote do governo, os deputados aprovaram a extinção da Goiás Parcerias, cujas participações e recursos passam ao Tesouro estadual, e o fim do Novo Programa Renda Cidadã, que segundo a Secretaria de Desenvolvimento Social não tem execução nem orçamento desde o fim de 2018. Também passaram um crédito de cerca de R$ 50 milhões para auxílios e pensões de servidores de oito órgãos, como Seduc, SSP, PM e Bombeiros, e mais de R$ 39 milhões para quatro obras rodoviárias da Goinfra.",
     "importa": "São ajustes de fim de ano que enxugam a estrutura do estado e remanejam verba às vésperas da reforma administrativa de Daniel Vilela, que começa a valer em janeiro.",
     "observar": "As sanções e o que a reforma administrativa muda em 2027.",
-    "afeta": "Para quem é servidor estadual, o crédito garante o pagamento de auxílios e benefícios até o fim do ano.",
     "fontes": [
      {
       "nome": "Alego",
@@ -641,7 +610,8 @@
       "nome": "Alego (crédito)",
       "url": "https://portal.al.go.leg.br/noticias/169151"
      }
-    ]
+    ],
+    "afeta": "Para quem é servidor estadual, o crédito garante o pagamento de auxílios e benefícios até o fim do ano."
    },
    {
     "id": "go-senadores-ajuste",
@@ -654,7 +624,6 @@
     "aconteceu": "Na votação da PEC do ajuste fiscal no Senado nesta quinta (10), os senadores goianos Vanderlan Cardoso (PSD) e Jorge Kajuru (PSB) votaram sim nos dois turnos, e Wilder Morais (PL) votou não nos dois, segundo a lista nominal publicada pela Revista Fórum. Wilder ficou entre os 7 votos contrários do primeiro turno, ao lado de nomes como Flávio Bolsonaro (PL-RJ) e Eduardo Girão (Novo-CE). A PEC segue para a Câmara, onde votam os 17 deputados federais de Goiás.",
     "importa": "Na primeira etapa do ajuste, em novembro, 13 dos 17 deputados goianos votaram a favor. O pacote corta 10% das emendas parlamentares, que bancam obras e equipamentos no estado.",
     "observar": "Como a bancada goiana vota a PEC na Câmara, que precisa de 308 votos em dois turnos.",
-    "afeta": "Um corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027.",
     "fontes": [
      {
       "nome": "Revista Fórum",
@@ -664,7 +633,8 @@
       "nome": "O Tempo",
       "url": "https://www.otempo.com.br/politica/congresso/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-sem-alterar-regras-da-escala-5x2"
      }
-    ]
+    ],
+    "afeta": "Um corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027."
    },
    {
     "id": "go-alego-presidencia",
@@ -677,13 +647,13 @@
     "aconteceu": "Com a desistência de Cairo Salim (MDB), que passou a apoiá-lo, o deputado Issy Quinan (MDB) soma 34 dos 41 deputados estaduais eleitos para disputar a presidência da Alego no biênio 2027-2028, segundo levantamento do Transmissão Política; a maioria absoluta é de 21 votos. Ficam de fora quatro deputados do PT e outros três, entre eles Talles Barreto (União Brasil) e Jamil Calife (PP).",
     "importa": "O presidente da Alego controla a pauta e é o segundo na linha de sucessão do governador; o atual, Bruno Peixoto (União Brasil), vai para a Câmara dos Deputados. Apoio declarado não garante voto, já que a eleição é em fevereiro.",
     "observar": "A eleição da Mesa Diretora em 1º de fevereiro de 2027, logo após a posse.",
-    "afeta": "Quem comanda a Alego decide o ritmo de votação de projetos do governo que mexem com impostos, orçamento e serviços estaduais.",
     "fontes": [
      {
       "nome": "Transmissão Política",
       "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/09/issy-quinan-34-apoios-cairo-salim-alego/"
      }
-    ]
+    ],
+    "afeta": "Quem comanda a Alego decide o ritmo de votação de projetos do governo que mexem com impostos, orçamento e serviços estaduais."
    },
    {
     "id": "go-sua-nota-iptu",
@@ -696,13 +666,13 @@
     "aconteceu": "O plenário da Câmara de Goiânia aprovou nesta quinta (10), em primeira votação, o programa Sua Nota, Nossa Cidade, da prefeitura, que dá créditos a quem pede nota fiscal eletrônica de serviços. Os créditos são calculados sobre o ISS efetivamente recolhido, com limite de 30% para pessoas físicas, 15% para condomínios e 10% para empresas, e podem abater até 10% do IPTU de um imóvel indicado pelo contribuinte; o programa também prevê sorteios. Votaram contra Aava Santiago (PSB), Igor Franco (Podemos), Kátia Maria (PT) e Professor Edward Madureira (PT).",
     "importa": "A prefeitura quer combater a sonegação do ISS e aumentar a arrecadação. Kátia Maria criticou a falta de estimativa do quanto a cidade deixará de receber com os descontos.",
     "observar": "A Comissão de Finanças analisa o projeto nesta sexta (11), às 10h, antes da votação definitiva; ainda não há data para o programa começar. O projeto que amplia o IPTU Social e reduz multas segue pendente.",
-    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU.",
     "fontes": [
      {
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-aprova-programa-de-mabel-que-permite-abater-ate-10-do-iptu-com-notas-fiscais-904010/"
      }
-    ]
+    ],
+    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU."
    },
    {
     "id": "go-onibus-subsidio",
@@ -715,13 +685,13 @@
     "aconteceu": "A tarifa paga pelo passageiro na Grande Goiânia continua em R$ 4,30, congelada desde 2019, mas o valor pago às empresas subiu em outubro de R$ 11,77 para R$ 12,66 por passageiro, e o subsídio público chegou a R$ 8,36 por viagem. Goiânia e o governo estadual bancam 41,2% cada, e a prefeitura remanejou por decreto R$ 21,5 milhões do orçamento para pagar a sua parte de novembro, segundo O Hoje.",
     "importa": "O subsídio, previsto em R$ 317 milhões para Goiânia em 2027, é o que segura a passagem, e pesa cada vez mais no caixa da prefeitura, que cobra ajuda federal para o transporte.",
     "observar": "O orçamento de 2027 para o transporte e a chegada dos novos ônibus elétricos prometidos pela RMTC.",
-    "afeta": "Por enquanto, a passagem não sobe; o custo de manter os R$ 4,30 sai dos impostos municipais e estaduais.",
     "fontes": [
      {
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/10/goiania-renova-frota-de-onibus-e-reforca-orcamento-do-subsidio/"
      }
-    ]
+    ],
+    "afeta": "Por enquanto, a passagem não sobe; o custo de manter os R$ 4,30 sai dos impostos municipais e estaduais."
    },
    {
     "id": "go-ipva-2027",
@@ -734,7 +704,6 @@
     "aconteceu": "A Secretaria da Economia confirmou desconto de 8% no IPVA de 2027 para pagamento em cota única até 15 de janeiro. O Decreto 11.006, publicado em 1º de dezembro, permite parcelar o IPVA atrasado em até seis vezes logo no dia seguinte ao vencimento; antes era preciso esperar 90 dias. Multas e encargos continuam.",
     "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Facilitar o parcelamento e manter o desconto ajuda a antecipar arrecadação num momento de déficit.",
     "observar": "O calendário de vencimentos por final de placa para quem preferir parcelar o imposto de 2027.",
-    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -744,7 +713,8 @@
       "nome": "Portal Notícias Goiás",
       "url": "https://portalnoticiasgoias.com.br/goias-libera-parcelamento-de-ipva-atrasado-sem-prazo-de-espera"
      }
-    ]
+    ],
+    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso."
    },
    {
     "id": "go-taxa-lixo",
@@ -757,7 +727,6 @@
     "aconteceu": "Em outubro, o Tribunal de Justiça de Goiás declarou inconstitucional a fórmula de cálculo da Taxa de Limpeza Pública. A prefeitura recorreu e manteve por enquanto os descontos de até 75% e as isenções para famílias de baixa renda, com cobrança até dezembro de 2026. Segundo a CBN Goiânia, para seguir cobrando em 2027 a prefeitura precisará aprovar uma nova lei, que ainda não chegou à Câmara.",
     "importa": "A taxa vem na conta de água desde julho de 2025 e paga a coleta e a limpeza urbana. Os vereadores se dividem sobre os efeitos da ação contra o cálculo para as famílias mais pobres.",
     "observar": "Se a prefeitura manda um novo projeto antes do recesso e o julgamento final do recurso.",
-    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção.",
     "fontes": [
      {
       "nome": "CBN Goiânia",
@@ -767,7 +736,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/10/28/decisao-do-tj-go-mantem-descontos-na-taxa-do-lixo-em-goiania/"
      }
-    ]
+    ],
+    "afeta": "Vem na sua conta da Saneago. Quem está no IPTU Social pode pedir isenção."
    }
   ],
   "agenda": [
