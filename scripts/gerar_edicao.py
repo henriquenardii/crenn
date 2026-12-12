@@ -463,6 +463,12 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
             L.append(f'<tr><td style="padding:0 20px 6px"><div style="{TXT}font-size:12px;font-weight:700;letter-spacing:1px;'
                      f'color:{COR["mute"]};padding:0 0 8px">{t}</div><table role="presentation" width="100%" cellpadding="0" '
                      f'cellspacing="0">{_agenda(itens)}</table></td></tr>')
+    L.append(f'<tr><td style="padding:22px 20px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+             f'style="border:2px dashed {COR["amb"]}"><tr><td style="padding:14px 16px">'
+             f'<div style="{LED}font-size:15px;letter-spacing:1px;color:{COR["amb"]};padding-bottom:6px">O QUE ACHOU?</div>'
+             f'<p style="margin:0;{TXT}font-size:15px;line-height:1.6;color:{COR["ink2"]}">O CreNN está em teste. '
+             f'<b style="color:{COR["ink"]}">Responda este e-mail</b> contando o que achou, o que falta e o que sobra. '
+             f'Eu leio todas as respostas.</p></td></tr></table></td></tr>')
     if site:
         L.append(f'<tr><td align="center" style="padding:22px 20px 8px"><a href="{_e(site)}" style="display:inline-block;'
                  f'background:{COR["amb"]};color:#1a0a00;{TXT}font-size:15px;font-weight:800;text-decoration:none;padding:14px 24px">'
@@ -520,6 +526,23 @@ def gerar_feed(site_url: str) -> None:
     (DOCS / "feed.xml").write_text(rss, "utf-8")
 
 
+def gerar_indice_arquivo() -> None:
+    """docs/edicoes/index.json: a lista das edições guardadas, para a página de arquivo."""
+    itens = []
+    for p in sorted(ARQUIVO.glob("????-??-??.json"), reverse=True):
+        try:
+            ed = json.loads(p.read_text("utf-8"))
+        except Exception:
+            continue
+        hs = ed.get("historias", [])
+        top = next((h for h in hs if h.get("luto") or h.get("urgente")), None) or \
+            next((h for h in sorted(hs, key=lambda h: ORD.get(h.get("nivel"), 1))), None)
+        itens.append({"data": p.stem, "numero": ed.get("numero"), "edicao": ed.get("edicao", ""),
+                      "saudacao": ed.get("saudacao", ""), "manchete": (top or {}).get("titulo", ""),
+                      "resumo": ed.get("resumo", "")})
+    (ARQUIVO / "index.json").write_text(json.dumps(itens, ensure_ascii=False, indent=1), "utf-8")
+
+
 def gravar_site(ed: dict, quando: dt.datetime) -> None:
     ARQUIVO.mkdir(parents=True, exist_ok=True)
     texto = json.dumps(ed, ensure_ascii=False, indent=1)
@@ -529,6 +552,7 @@ def gravar_site(ed: dict, quando: dt.datetime) -> None:
            "site_url": os.environ.get("SITE_URL", "").strip()}
     (DOCS / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), "utf-8")
     gerar_feed(cfg["site_url"])
+    gerar_indice_arquivo()
     log(f"site atualizado: edição nº {ed['numero']}")
 
 

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edições anteriores · CreNN</title>
+<meta name="description" content="Todas as edições do CreNN: política do Brasil, do mundo e de Goiás, explicada todo dia às 7h.">
+<meta property="og:title" content="Edições anteriores · CreNN">
+<meta property="og:image" content="https://henriquenardii.github.io/crenn/email/topo.png">
+<link rel="icon" href="email/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#061331;--deep:#030b1f;--card:#0c2152;--card2:#13306e;--ink:#e2ecff;--ink2:#d3def3;--mute:#93a8cc;--rule:#1d3670;--alta:#ff8a1f;--amb:#ffc24a;--media:#7fb4ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Libre Franklin',Helvetica,Arial,sans-serif;line-height:1.6}
+.dot{font-family:Doto,'Courier New',monospace;font-weight:900;letter-spacing:.04em}
+a{color:var(--media)}
+header{background:var(--deep);border-bottom:1px solid var(--rule);padding:22px 20px}
+.wrap{max-width:860px;margin:0 auto}
+.logo{display:inline-block;text-decoration:none;font-size:clamp(40px,8vw,64px);line-height:1;color:var(--alta);text-shadow:0 0 14px rgba(255,138,31,.45)}
+.logo span{color:var(--media);text-shadow:0 0 14px rgba(127,180,255,.45)}
+.slogan{color:var(--amb);font-size:16px;margin-top:6px}
+h1{font-size:clamp(22px,4vw,30px);margin:28px 0 6px;color:var(--amb)}
+.sub{color:var(--mute);margin:0 0 22px}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ed a{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--alta);padding:16px 18px}
+.ed a:hover,.ed a:focus-visible{background:var(--card2);outline:2px solid var(--amb);outline-offset:2px}
+.k{color:var(--amb);font-size:13px}
+.t{display:block;font-weight:800;font-size:19px;line-height:1.3;color:#fff;margin:6px 0 8px}
+.r{display:block;color:var(--ink2);font-size:15px}
+.vazio{color:var(--mute)}
+footer{max-width:860px;margin:34px auto 40px;padding:18px 20px 0;border-top:1px solid var(--rule);color:var(--mute);font-size:13px}
+.back{display:inline-block;margin-top:14px;padding:7px 14px;border:2px solid var(--amb);color:var(--amb);text-decoration:none;font-weight:700;font-size:14px}
+.back:hover,.back:focus-visible{background:var(--amb);color:var(--deep)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo dot" href="./" aria-label="CreNN, voltar para a edição de hoje">CRE<span>NN</span></a>
+ <div class="slogan dot">ACORDOU? O CRE JÁ APUROU.</div>
+ <a class="back" href="./">Ver a edição de hoje</a>
+</div></header>
+<main class="wrap" style="padding:0 20px">
+ <h1 class="dot">EDIÇÕES ANTERIORES</h1>
+ <p class="sub">Todas as edições do CreNN, da mais nova para a mais antiga. Clique para ler a edição completa.</p>
+ <ul class="lista" id="lista"><li class="vazio">Carregando…</li></ul>
+</main>
+<footer>
+ O CreNN é escrito com inteligência artificial (Claude, da Anthropic) a partir das fontes citadas em cada história, e pode conter erros.
+ <a href="./#assinar">Receber por e-mail</a>
+</footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('edicoes/index.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(l=>{
+ const el=document.getElementById('lista');
+ if(!l.length){el.innerHTML='<li class="vazio">Ainda não há edições guardadas.</li>';return}
+ el.innerHTML=l.map(e=>`<li class="ed"><a href="./?ed=${encodeURIComponent(e.data)}"><span class="k dot">EDIÇÃO Nº ${String(e.numero??'').padStart(3,'0')} · ${esc(e.edicao).toUpperCase()}</span><span class="t">${esc(e.manchete)}</span><span class="r">${esc(e.resumo)}</span></a></li>`).join('');
+}).catch(()=>{document.getElementById('lista').innerHTML='<li class="vazio">Não foi possível carregar o arquivo agora. Tente de novo em instantes.</li>'});
+</script>
+</body>
+</html>
