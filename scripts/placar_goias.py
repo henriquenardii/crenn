@@ -44,7 +44,10 @@ def camara():
     hoje = dt.date.today()
     ini = hoje - dt.timedelta(days=DIAS)
     deps = list(paginas(f"{CAM}/deputados", siglaUf="GO", ordem="ASC", ordenarPor="nome", itens=100))
-    bancada = [{"id": d["id"], "nome": d["nome"], "partido": d.get("siglaPartido") or ""} for d in deps]
+    bancada = []
+    for d in deps:
+        info = (get(f"{CAM}/deputados/{d['id']}") or {}).get("dados") or {}
+        bancada.append({"id": d["id"], "nome": d["nome"], "partido": d.get("siglaPartido") or "", "sexo": info.get("sexo") or ""})
     print(f"Câmara: {len(bancada)} deputados de GO em exercício")
     cand = []
     for v in paginas(f"{CAM}/votacoes", dataInicio=ini.isoformat(), dataFim=hoje.isoformat(), itens=200, ordem="DESC", ordenarPor="dataHoraRegistro"):
