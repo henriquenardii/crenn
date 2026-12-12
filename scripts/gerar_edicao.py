@@ -519,7 +519,7 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
 
 
 def gerar_feed(site_url: str) -> None:
-    eds = sorted(ARQUIVO.glob("*.json"), reverse=True)[:30]
+    eds = sorted(ARQUIVO.glob("????-??-??.json"), reverse=True)[:30]
     itens = []
     for p in eds:
         try:
