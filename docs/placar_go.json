@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 00:26",
+ "atualizado": "12/12/2026 00:29",
  "fonte": "Câmara dos Deputados · Dados Abertos",
  "bancada": [
   {
@@ -94,9 +94,9 @@
    "casa": "Câmara",
    "data": "2026-12-11",
    "hora": "12:55",
-   "proposicao": "PEC 287/2016",
+   "proposicao": "PEC 26/2026",
    "turno": "segundo",
-   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+   "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoame",
    "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
    "aprovada": true,
    "placar": {
@@ -123,16 +123,16 @@
     "220567": "Sim",
     "121948": "Sim"
    },
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881"
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325"
   },
   {
    "id": "2119881-412",
    "casa": "Câmara",
    "data": "2026-12-10",
    "hora": "23:29",
-   "proposicao": "PEC 287/2016",
+   "proposicao": "PEC 26/2026",
    "turno": "primeiro",
-   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+   "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, programa permanente de aperfeiçoame",
    "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
    "aprovada": true,
    "placar": {
@@ -158,7 +158,7 @@
     "220566": "Sim",
     "178876": "Sim"
    },
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881"
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325"
   },
   {
    "id": "2662639-49",
