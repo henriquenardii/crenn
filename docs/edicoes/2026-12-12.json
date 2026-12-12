@@ -1,0 +1,932 @@
+{
+ "saudacao": "Bom dia",
+ "edicao": "Sábado, 12 de dezembro de 2026",
+ "atualizado": "12 dez 2026, 06h20 (Brasília)",
+ "numero": 12,
+ "resumo": "Lula anuncia hoje, às 11h, em live, os primeiros ministros do novo mandato, na véspera de embarcar para o G20 em Miami. Durante a noite, o Senado americano evitou por poucas horas uma paralisação do governo, e na Ucrânia, depois de ataques russos que mataram ao menos 25 pessoas em ônibus, Trump anunciou tréguas de fim de ano aceitas por Putin e Zelensky. Em Israel, Netanyahu leva apoiadores às ruas à noite contra o novo governo de Gadi Eisenkot.",
+ "historias": [
+  {
+   "id": "lula-ministros-live",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula anuncia hoje, às 11h, os primeiros ministros do novo mandato em live",
+   "aconteceu": "Lula faz neste sábado (12), às 11h, uma transmissão ao vivo com o deputado André Janones (Rede-MG) para anunciar ministros do quarto mandato, antes de embarcar no domingo para o G20 em Miami. Os relatos sobre os nomes divergem: a Jovem Pan cita Camilo Santana na Casa Civil, Rui Costa em Minas e Energia, Gilberto Kassab nas Cidades e Domingos Neto na Agricultura, enquanto o Metrópoles diz que a live deve revelar só os escolhidos do PT. Até agora, os únicos nomes oficiais são Geraldo Alckmin, na Segurança Pública, e Luiz Carlos Trabuco, na Fazenda.",
+   "importa": "É a primeira grande leva do ministério que governa a partir de 5 de janeiro e mostra o peso do PT e dos aliados no núcleo do governo. Segundo o Metrópoles, Lula disse a líderes do MDB na sexta que só decide as pastas do Centrão depois de voltar dos EUA, na quarta (16).",
+   "observar": "Quais nomes são confirmados na live, se PSD e MDB entram já nesta leva e a reação dos partidos aliados.",
+   "fontes": [
+    {
+     "nome": "Metrópoles",
+     "url": "https://metropoles.com/colunas/gustavo-zucchi/lula-se-reune-com-centrao-e-avisa-que-so-anunciara-ministerios-apos-g20"
+    },
+    {
+     "nome": "Jovem Pan",
+     "url": "https://jovempan.com.br/politica/kassab-domingos-neto-camilo-e-jaques-wagner-serao-anunciados-ministros-de-lula-em-live-neste-sabado/"
+    }
+   ]
+  },
+  {
+   "id": "ucrania-onibus-tregua",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ua",
+    "ru",
+    "us"
+   ],
+   "titulo": "Rússia mata ao menos 25 em ataques a ônibus; Putin aceita tréguas de fim de ano",
+   "aconteceu": "Ataques russos contra dois ônibus em Zaporíjia, no sul da Ucrânia, mataram ao menos 25 pessoas na sexta (11), segundo autoridades regionais citadas pela AFP; o governador Ivan Fedorov fala em 27 mortos na região, e o Kyiv Independent soma 31 mortos no país em 24 horas. Horas depois, Trump anunciou que Putin aceitou dois cessar-fogos em toda a linha de frente, de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, no Natal ortodoxo, além de uma troca de 3.404 prisioneiros. Zelensky apoiou a trégua, mas chamou o ataque ao ônibus de selvagem e disse que atrasar a ajuda à Ucrânia depois disso seria cumplicidade.",
+   "importa": "É o primeiro acordo de pausa nos combates em meses, mas limitado a poucos dias e sem garantia de que vire negociação de paz; Putin repetiu que suas tropas seguem tentando tomar todo o leste ucraniano. Ucrânia e Rússia já tiveram tréguas curtas violadas, e Kiev acusa o governo Trump de segurar mísseis antiaéreos já pagos por europeus.",
+   "observar": "A troca de prisioneiros, prevista para 15 e 16 de dezembro segundo o Kremlin, e se Kiev consegue incluir também 24 a 26 de dezembro, como propôs Zelensky.",
+   "fontes": [
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+    },
+    {
+     "nome": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/mundo/zelensky-liga-ataque-a-onibus-em-zaporijia-a-atraso-em-ajuda-e-fala-em-cumplicidade/"
+    }
+   ]
+  },
+  {
+   "id": "pec-ajuste-promulgada",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "PEC do ajuste passa por 362 a 121 na Câmara e é promulgada no mesmo dia",
+   "aconteceu": "A Câmara concluiu nesta sexta (11) a votação da PEC do ajuste fiscal, aprovada em segundo turno por 362 votos a 121, com 2 abstenções. Horas depois, o presidente do Congresso, Davi Alcolumbre, promulgou o texto numa cerimônia com Hugo Motta, a ministra da Casa Civil, Miriam Belchior, e o ministro do Planejamento, Bruno Moretti; Lula não compareceu. Como os deputados só retiraram trechos, entre eles a trava aos repasses do FPE, do FPM e do Fundeb, Motta entendeu que o texto não precisava voltar ao Senado.",
+   "importa": "A emenda cria gatilhos automáticos de contenção de gastos quando a dívida cresce em relação ao PIB, limita a alta das despesas do arcabouço a 1,8% acima da inflação, corta 30% do custeio administrativo, 10% das emendas parlamentares e 20% das renúncias fiscais, com exceções como o Simples e a Zona Franca. Moretti calcula que as mudanças do Congresso reduziram em cerca de R$ 8 bilhões a economia prevista para 2027, que era de R$ 78,4 bilhões. O projeto que taxa big techs e bancos, aprovado na véspera, aguarda a sanção de Lula.",
+   "observar": "A sanção ou os vetos de Lula ao projeto que taxa big techs e bancos e a regulamentação das novas regras no Orçamento de 2027, que o Congresso quer votar no dia 17.",
+   "fontes": [
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://www.brasildefato.com.br/2026/12/11/camara-aprova-em-segundo-turno-pec-do-ajuste-fiscal/"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-texto-segue-para-a-promulgacao"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/sem-lula-alcolumbre-promulga-a-pec-do-ajuste-fiscal-do-governo/"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-netanyahu-protestos",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "il"
+   ],
+   "titulo": "Israel: Netanyahu leva apoiadores às ruas hoje contra o governo Eisenkot",
+   "aconteceu": "Benjamin Netanyahu, que perdeu o cargo de primeiro-ministro, convocou para a noite deste sábado (12) um ato contra o novo governo de Gadi Eisenkot no cruzamento Kaplan, em Tel Aviv; um ato a favor do governo está previsto nas proximidades, segundo a Al Jazeera. Eisenkot foi aprovado no Knesset por 58 a 50, com 11 abstenções, e lidera uma coalizão de cinco partidos com 54 das 120 cadeiras, sem maioria própria. Na quarta, o Parlamento já tinha revogado por 65 a 44 a lei que mudava a comissão de escolha de juízes, primeiro passo para desfazer a reforma judicial.",
+   "importa": "O governo depende do apoio de fora dos partidos árabes Raam e Lista Unida, que somam 19 cadeiras e foram decisivos na votação. Analistas apontam o orçamento, em cerca de três meses, como o primeiro grande teste: se ele cair, o governo cai junto.",
+   "observar": "O tamanho dos atos de hoje em Tel Aviv e as primeiras decisões do novo governo sobre Gaza, colonos e o Irã.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/12/a-alianca-improvavel-que-sustenta-o-novo-governo-de-israel.html"
+    }
+   ]
+  },
+  {
+   "id": "ipca-mercados",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Inflação a 4,82% em 12 meses; Bolsa perde 3% na semana e dólar fecha a R$ 5,75",
+   "aconteceu": "O IPCA de novembro subiu 0,36% e levou a inflação em 12 meses a 4,82%, acima do teto de 4,5% da meta, puxado por alimentação e bebidas (1,70%) e pela energia elétrica. Na sexta (11), o dólar caiu 0,54%, a R$ 5,7503, mas subiu 0,74% na semana. O Ibovespa recuou 0,24%, a 165.174 pontos, acumulou perda de 3% na semana e de 7,39% em dezembro, com a Petrobras caindo cerca de 4% após o Brent despencar perto de 6%, a US$ 84,77.",
+   "importa": "Com a inflação fora da meta e a Selic em 13,75%, analistas veem pouco espaço para cortes de juros no curto prazo, o que mantém caros o crédito e as prestações. A queda do petróleo, ligada à expectativa de menos tensão no Oriente Médio, pode aliviar combustíveis mais adiante.",
+   "observar": "A ata do Copom, na terça (15), e se a alta dos alimentos perde força em dezembro.",
+   "fontes": [
+    {
+     "nome": "Agência IBGE",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+    },
+    {
+     "nome": "Itabira Online",
+     "url": "https://itabiraonline.com.br/2026/12/11/dolar-fecha-em-queda-a-r-575-mas-acumula-alta-na-semana-ibovespa-recua-3/"
+    },
+    {
+     "nome": "Suno",
+     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/"
+    }
+   ]
+  },
+  {
+   "id": "escala-6x1-stf",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Fim da 6x1: STF julga regras de transição na segunda, dois dias antes da mudança",
+   "aconteceu": "O presidente do STF, Edson Fachin, marcou para segunda (14), no plenário virtual, a retomada do julgamento das regras de transição para o fim da escala 6x1, depois de Luiz Fux retirar o pedido que levaria o caso ao plenário físico. Os ministros analisam a decisão de Flávio Dino que negou os pedidos da CNC e da CNI para adiar a mudança; o placar estava em 4 a 0 para mantê-la.",
+   "importa": "A partir de quarta (16), a jornada máxima cai de 44 para 42 horas semanais, com duas folgas remuneradas; o corte para 40 horas está previsto para dezembro de 2027. Pela decisão de Dino, empresas sem acordo coletivo até o dia 15 podem distribuir as 42 horas em cinco dias.",
+   "observar": "Os votos que faltam no plenário virtual e os acordos coletivos fechados até terça (15).",
+   "fontes": [
+    {
+     "nome": "BPMoney",
+     "url": "https://bpmoney.com.br/brasil/fim-escala-6x1-fachin-marca-segunda-julgamento-regras-transicao/"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/10/fux-retira-destaque-sobre-regras-da-escala-5x2-e-julgamento-pode-voltar-ao-plenario-virtual-do-stf"
+    }
+   ]
+  },
+  {
+   "id": "caso-master",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Caso Master: PGR analisa relatórios da PF que citam três ministros do STF",
+   "aconteceu": "O presidente do STF, Edson Fachin, encaminhou à Procuradoria-Geral da República os relatórios complementares da Polícia Federal que apontam possíveis irregularidades envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques na relação com o Banco Master. Segundo o Times Brasil, a PGR tem dez dias para se manifestar. Sobre André Mendonça, a PF disse não ter encontrado fatos com relevância criminal, e Fachin devolveu a ele a relatoria da investigação sobre o banco, mantendo na Presidência a parte que trata dos ministros, segundo o JOTA.",
+   "importa": "Indício não é prova de crime: cabe ao procurador-geral, Paulo Gonet, pedir arquivamento, novas diligências ou abertura de inquérito, que contra ministros ainda depende do plenário do Supremo. Até agora, Moraes, Toffoli e Nunes Marques não se manifestaram sobre os relatórios. O caso aumenta a pressão sobre o tribunal e expõe a disputa interna na PF sobre a primeira versão dos documentos.",
+   "observar": "O parecer da PGR nos próximos dias e eventuais respostas dos ministros citados.",
+   "fontes": [
+    {
+     "nome": "Times Brasil",
+     "url": "https://timesbrasil.com.br/brasil/caso-master-fachin-encaminha-a-pgr-investigacao-da-pf-sobre-moraes-toffoli-e-nunes-marques"
+    },
+    {
+     "nome": "JOTA",
+     "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/fachin-envia-a-pgr-novos-relatorios-da-pf-sobre-citacoes-a-ministros-no-caso-master/"
+    }
+   ]
+  },
+  {
+   "id": "eua-shutdown-evitado",
+   "nivel": "media",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us"
+   ],
+   "titulo": "Senado dos EUA aprova verba horas antes do prazo e evita shutdown de Natal",
+   "aconteceu": "O Senado americano aprovou na noite de sexta (11), poucas horas antes do prazo da meia-noite, o texto já aprovado pela Câmara que mantém o governo federal funcionando até 19 de março, evitando uma paralisação. O pacote também inclui o orçamento do ano fiscal de 2027 para Veteranos, obras militares e o Legislativo, financiados até setembro. O texto segue para a sanção de Trump, que tinha dito que assinaria.",
+   "importa": "Ficaram de fora, para votação separada, a lei de defesa (NDAA), a lei agrícola de cinco anos e a renovação da lei de vigilância FISA, e o líder republicano John Thune lamentou não fazer mais. Também não entrou uma emenda democrata que cortaria verba para operações ofensivas na guerra contra o Irã.",
+   "observar": "A assinatura de Trump e a votação das leis que ficaram pendentes antes da posse do novo Congresso, em janeiro.",
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+    },
+    {
+     "nome": "Government Executive",
+     "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    },
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+    }
+   ]
+  },
+  {
+   "id": "g20-xi-confirmado",
+   "nivel": "media",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us",
+    "cn",
+    "br"
+   ],
+   "titulo": "G20 de Miami: Lula embarca amanhã e pode não assinar a declaração final",
+   "aconteceu": "Lula viaja no domingo (13) para a cúpula do G20 em Doral, na Flórida, nos dias 14 e 15, e volta na quarta (16); ele e a comitiva ficam num hotel em Coconut Grove, e não no resort de Trump onde se hospeda a maioria dos líderes. A China confirmou a ida de Xi Jinping, que fica nos EUA de 13 a 16 de dezembro, e um encontro com Trump é esperado à margem da cúpula. O prefeito de Doral espera cerca de 36 líderes.",
+   "importa": "Segundo a Folha, citada pelo Jornal de Brasília, o Brasil pode se recusar a endossar a declaração final se ela contrariar suas posições sobre transição energética e tarifas, mesmo que fique isolado. Trump disse que vai prorrogar a trégua comercial com a China, que vence em 10 de janeiro, e que Pequim vai comprar mais soja americana, o que pode afetar a demanda pela soja brasileira.",
+   "observar": "O encontro Trump–Xi, o texto da declaração final e uma eventual conversa entre Lula e Trump.",
+   "fontes": [
+    {
+     "nome": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/noticias/mundo/maioria-dos-lideres-do-g20-deve-se-hospedar-em-resort-de-trump-enquanto-lula-ficara-em-outro-hotel/"
+    },
+    {
+     "nome": "Political.org",
+     "url": "https://political.org/2026/12/11/china-confirms-xi-jinping-will-attend-g20-summit-at-trumps-doral-resort-in-miami/"
+    }
+   ]
+  },
+  {
+   "id": "ira-ormuz-israel",
+   "nivel": "baixa",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ir",
+    "il",
+    "us"
+   ],
+   "titulo": "Irã vai barrar em Ormuz por até 2 anos navios que passarem por portos de Israel",
+   "aconteceu": "A autoridade iraniana que controla o Estreito de Ormuz anunciou que, a partir de 1º de janeiro, navios que fizerem escala em portos de Israel ficarão proibidos de cruzar o estreito por até 24 meses; embarcações ligadas a Israel por origem, destino, dono ou fretamento ficam vetadas de vez. Até a publicação da Al Jazeera, EUA e Israel não tinham respondido. O bloqueio naval americano aos portos iranianos continua desde abril.",
+   "importa": "O estreito já levou cerca de um quinto do petróleo e do gás do mundo, e o tráfego segue bem abaixo do normal. Analistas ouvidos pela CNBC alertam que, com a receita do petróleo secando, o Irã pode partir para uma escalada.",
+   "observar": "A resposta de Washington e do novo governo israelense e o efeito no preço do petróleo.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+    }
+   ]
+  },
+  {
+   "id": "doacao-empresas-campanhas",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Câmara derruba teto do Senado e libera doação de empresas a campanhas",
+   "aconteceu": "Na votação dos destaques da PEC do ajuste, a Câmara retirou as restrições que o Senado tinha fixado para doações empresariais a campanhas, que as limitavam a 30% do Fundo Eleitoral. Para manter o trecho eram precisos 308 votos, e ele teve 212, contra 174. O texto promulgado permite contribuições de empresas nos termos de uma lei ainda a ser aprovada, e o Fundo Eleitoral sofre corte de 30% quando o gatilho fiscal for acionado.",
+   "importa": "O STF proibiu as doações empresariais em 2015. Partidos de esquerda, entre eles o PT, avaliam recorrer ao Supremo, argumentando que o dinheiro de empresas desequilibra a disputa; defensores dizem que a mudança compensa o corte no fundo público, e parte deles, como a senadora Tereza Cristina (PP-MS), defende algum teto.",
+   "observar": "Se alguma ação chega ao STF e como o Congresso vai regulamentar as doações antes das eleições municipais de 2028.",
+   "fontes": [
+    {
+     "nome": "DGABC",
+     "url": "https://www.dgabc.com.br/Noticia/4373768/camara-derruba-trava-do-senado-e-libera-100-de-doacoes-de-empresas"
+    },
+    {
+     "nome": "A Crítica",
+     "url": "https://acritica.net/politica/financiamento-empresarial-campanhas-stf/"
+    }
+   ]
+  },
+  {
+   "id": "argentina-acordo-eua",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ar",
+    "us"
+   ],
+   "titulo": "Argentina: Senado pode votar acordo com os EUA e Orçamento na quinta (17)",
+   "aconteceu": "O governo Milei espera uma semana de votações decisivas: segundo o Infobae, a Câmara dos Deputados faz sessão na quarta (16) com a reforma eleitoral, que suspende as primárias PASO, além das reformas de biocombustíveis e a Lei de Soberania. Na quinta (17), o Senado deve votar o Orçamento de 2027 e o Súper RIGI, para investimentos acima de US$ 1 bilhão, e pode votar o acordo comercial com os EUA, que já tem parecer favorável mas ainda não reúne o apoio de todos os aliados. Milei vai ao G20 em Miami, sem bilateral prevista com Trump.",
+   "importa": "Pelo acordo, a Argentina zera tarifas de 221 itens americanos e os EUA dão tratamento preferencial a 1.675 produtos argentinos; o Brasil diz que acordos bilaterais de sócios atrapalham a coordenação do Mercosul. O Orçamento mexe na verba das universidades, um dos pontos de maior atrito com a oposição.",
+   "observar": "As sessões de 16 e 17 de dezembro e a greve geral da CGT, marcada para o dia 21.",
+   "fontes": [
+    {
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/11/el-gobierno-encarara-una-semana-con-varias-victorias-al-alcance-de-la-mano/"
+    },
+    {
+     "nome": "Diario Neuquino",
+     "url": "https://diarioneuquino.com.ar/el-acuerdo-comercial-con-estados-unidos-obtuvo-dictamen-en-el-senado-pero-el-gobierno-aun-negocia-los-votos-para-aprobarlo/"
+    }
+   ]
+  },
+  {
+   "id": "venezuela",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ve",
+    "us"
+   ],
+   "titulo": "Venezuela: Rubio adverte Machado sobre contratos de petróleo; negociação não marca eleição",
+   "aconteceu": "O secretário de Estado Marco Rubio disse que seria extremamente destrutivo se María Corina Machado revisasse os contratos de petróleo fechados com os EUA, depois de um assessor dela falar em rever o que foi assinado; o assessor depois disse que contratos legais seriam honrados. Começou a quinta rodada de conversas, apoiadas pelos EUA, entre o governo de Delcy Rodríguez e parte da oposição, sem Machado.",
+   "importa": "Rubio não apoia eleições em 2027 e diz que, só depois de renovar o tribunal supremo e o conselho eleitoral, a Presidência seria declarada vaga, abrindo seis meses de campanha; Machado e Edmundo González pedem votação até 2027.",
+   "observar": "O resultado da rodada de negociações e a definição de um calendário eleitoral.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections"
+    }
+   ]
+  },
+  {
+   "id": "stf-dosimetria",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Dosimetria: STF tem 6 a 0 para validar a lei; julgamento vai até o dia 15",
+   "aconteceu": "O placar no plenário virtual segue com seis votos pela constitucionalidade da Lei da Dosimetria: o relator, Alexandre de Moraes, e os ministros Flávio Dino, Cristiano Zanin, Dias Toffoli, Gilmar Mendes e Nunes Marques. Faltam Edson Fachin, Cármen Lúcia, Luiz Fux e André Mendonça. Até o fim do julgamento, os efeitos da lei continuam suspensos.",
+   "importa": "A lei muda o cálculo e a progressão das penas por golpe de Estado e abolição violenta do Estado Democrático de Direito, o que pode beneficiar Jair Bolsonaro e condenados do 8 de Janeiro. A redução não é automática: cada pena terá de ser recalculada.",
+   "observar": "Os quatro votos restantes até terça (15) e os primeiros pedidos de recálculo das defesas.",
+   "fontes": [
+    {
+     "nome": "Estado de Minas",
+     "url": "https://www.em.com.br/politica/2026/12/7549908-com-voto-de-dino-stf-forma-maioria-a-favor-da-lei-da-dosimetria.html"
+    },
+    {
+     "nome": "Startupi",
+     "url": "https://startupi.com.br/maioria-no-stf-sobre-a-lei-da-dosimetria-pec-fiscal-no-senado-e-super-quarta/"
+    }
+   ]
+  },
+  {
+   "id": "stf-marco-temporal",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "STF retoma no virtual o julgamento da Lei do Marco Temporal, até o dia 18",
+   "aconteceu": "O STF voltou a julgar nesta sexta (11), no plenário virtual, os recursos sobre a Lei do Marco Temporal, interrompidos em agosto por um pedido de vista de Dias Toffoli. Estão em debate a indenização a não indígenas pela terra nua, o direito de permanecer na área até receber o pagamento e novas exigências para demarcar terras. Lideranças indígenas protestam em frente ao tribunal.",
+   "importa": "O resultado define as regras para novas demarcações de terras indígenas e a situação de produtores rurais em áreas em disputa. Organizações indígenas dizem que a lei cria barreiras às demarcações; o setor agropecuário defende segurança jurídica para quem ocupa as áreas.",
+   "observar": "Os votos até sexta (18) e eventuais pedidos de destaque.",
+   "fontes": [
+    {
+     "nome": "Sul21",
+     "url": "https://sul21.com.br/noticias/politica/2026/12/stf-retomara-julgamento-do-marco-temporal-nesta-sexta-11/"
+    }
+   ]
+  },
+  {
+   "id": "maioridade-penal",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Maioridade penal aos 16 fica para a semana que vem na Câmara",
+   "aconteceu": "A PEC que reduz de 18 para 16 anos a maioridade penal para todos os crimes, aprovada por 22 a 7 na comissão especial na terça (8), não foi ao plenário nesta semana, ocupada pelo ajuste fiscal. A decisão de pautá-la ficou para a reunião de líderes de terça (15).",
+   "importa": "Pelo texto, jovens de 16 e 17 anos cumprem pena em unidades separadas dos adultos. Defensores dizem que quem comete crimes aos 16 deve responder criminalmente; críticos defendem o modelo do ECA e dizem que a medida não ataca as causas da violência.",
+   "observar": "A decisão de Hugo Motta na terça (15); no plenário são precisos 308 votos em dois turnos.",
+   "fontes": [
+    {
+     "nome": "NC News",
+     "url": "https://ncnews.com.br/2026/12/09/pec-que-reduz-maioridade-penal-deve-ficar-para-semana-que-vem-veja-os-proximos-passos/"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal"
+    }
+   ]
+  },
+  {
+   "id": "ue-orcamento",
+   "nivel": "baixa",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "eu"
+   ],
+   "titulo": "UE adia para janeiro negociação do orçamento de longo prazo por causa da Espanha",
+   "aconteceu": "O presidente do Conselho Europeu, António Costa, adiou para janeiro as negociações do próximo orçamento de longo prazo da UE, que estavam previstas para a cúpula da semana que vem. O premiê espanhol em fim de mandato, Pedro Sánchez, escreveu que seu governo interino não tem mandato constitucional para assumir compromissos financeiros desse porte. No mesmo dia, a UE fechou acordo para criar o euro digital, com testes a partir do ano que vem.",
+   "importa": "O atraso aumenta a pressão para fechar um acordo no começo de 2027, antes das eleições na França e em outros países do bloco.",
+   "observar": "A cúpula de 17 e 18 de dezembro, em Bruxelas, e a nova data da negociação.",
+   "fontes": [
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot"
+    },
+    {
+     "nome": "AP (via ABC News)",
+     "url": "https://abcnews.com/Business/wireStory/eu-delays-budget-talks-january-after-spain-approve-138813105"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "data": "12 dez",
+   "item": "Lula anuncia ministros em live com André Janones, às 11h; ato de Netanyahu contra o governo Eisenkot em Tel Aviv, à noite",
+   "regiao": "Brasil / Israel"
+  },
+  {
+   "data": "13 dez",
+   "item": "Lula viaja aos EUA para o G20; Xi Jinping chega aos EUA",
+   "regiao": "Brasil / China"
+  },
+  {
+   "data": "14 dez",
+   "item": "STF retoma no virtual o julgamento das regras de transição da escala 6x1; encontro previsto entre Trump e Xi Jinping",
+   "regiao": "Brasil / EUA"
+  },
+  {
+   "data": "14–15 dez",
+   "item": "Cúpula do G20 em Doral, na Flórida",
+   "regiao": "EUA"
+  },
+  {
+   "data": "15 dez",
+   "item": "Fim do julgamento virtual da Lei da Dosimetria; prazo para acordos coletivos sobre a nova jornada; prazo para o Senado fixar a alíquota da CBS; ata do Copom; líderes da Câmara decidem se pautam a maioridade penal",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "15–16 dez",
+   "item": "Troca de 3.404 prisioneiros entre Rússia e Ucrânia, segundo o Kremlin",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "16 dez",
+   "item": "Começa a valer o fim da escala 6x1: jornada máxima cai para 42 horas semanais, com duas folgas remuneradas; Lula volta do G20; Câmara argentina vota a reforma eleitoral",
+   "regiao": "Brasil / Argentina"
+  },
+  {
+   "data": "17 dez",
+   "item": "Votação prevista do Orçamento de 2027 no Congresso; Senado argentino vota o Orçamento e pode votar o acordo com os EUA",
+   "regiao": "Brasil / Argentina"
+  },
+  {
+   "data": "17–18 dez",
+   "item": "Cúpula de líderes da UE em Bruxelas, sem a negociação do orçamento de longo prazo",
+   "regiao": "União Europeia"
+  },
+  {
+   "data": "18 dez",
+   "item": "Congresso tenta encerrar os trabalhos (recesso oficial a partir de 23); fim do julgamento virtual do Marco Temporal no STF",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "19 dez",
+   "item": "Prazo para a diplomação dos eleitos em 2026",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "20 dez",
+   "item": "Começa o recesso do STF, que volta em fevereiro",
+   "regiao": "Brasil"
+  }
+ ],
+ "goias": {
+  "resumo": "A semana que vem é decisiva na Câmara de Goiânia: os empréstimos de Sandro Mabel, o desconto no IPTU com nota fiscal e as mudanças no IPTU Social e na taxa do lixo vão a plenário a partir de terça (15), e o orçamento de 2027 deve ter a votação final. Goiânia teve a maior inflação do país em novembro, 0,97%, e o prefeito diz que vai avaliar o secretariado depois do dia 20. Na Alego, o prazo para emendas ao orçamento estadual termina na segunda (14).",
+  "historias": [
+   {
+    "id": "go-emprestimos-financas",
+    "nivel": "alta",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Empréstimos de Mabel vão à votação final na terça; Caixa e IPTU Social na fila",
+    "aconteceu": "A Comissão de Finanças da Câmara de Goiânia aprovou nesta sexta (11) a autorização para a prefeitura tomar até R$ 590 milhões do BNDES e o remanejamento de parte do financiamento de R$ 710 milhões contratado com o Banco do Brasil em 2024; os dois já tinham passado em primeira votação no plenário na quinta. Em reunião extraordinária, a CCJ aprovou outros oito projetos do prefeito, entre eles um empréstimo de R$ 69,8 milhões da Caixa para drenagem urbana, pelo Novo PAC, com voto contrário de Igor Franco e abstenção de Kátia Maria, e uma mudança no Código Tributário que cria um programa de educação fiscal.",
+    "importa": "O dinheiro do BNDES e do remanejamento vai para obras contra alagamentos no Jardim Atlântico e na bacia do Córrego Botafogo, pontes e parques. A oposição questiona novos empréstimos enquanto o de 2024 ainda está em execução; a base do prefeito diz que parte das obras originais não avançou e por isso o dinheiro precisa mudar de destino.",
+    "observar": "Segundo O Hoje, os projetos que passaram pela Comissão de Finanças, incluindo o empréstimo do BNDES, vão à votação final no plenário na terça (15); os da CCJ, como o da Caixa, devem ter as duas votações entre terça e quarta (16).",
+    "fontes": [
+     {
+      "nome": "Câmara Municipal de Goiânia",
+      "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/comissao-de-financas-apreciou-oito-projetos"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/ccj-aprova-oito-projetos-de-mabel-em-reuniao-extraordinaria-incluindo-emprestimo-de-r-698-milhoes-para-drenagem-urbana-904210/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
+     }
+    ],
+    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume dívidas que serão pagas com o orçamento da cidade nos próximos anos."
+   },
+   {
+    "id": "go-inflacao-goiania",
+    "nivel": "alta",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Goiânia tem a maior inflação do país em novembro: 0,97%, quase o triplo da média",
+    "aconteceu": "Segundo o IBGE, os preços em Goiânia subiram 0,97% em novembro, a maior taxa entre as 16 regiões pesquisadas; a média nacional foi de 0,36%. O tomate subiu 31,06% no mês, a cebola 22,87%, a energia elétrica residencial 6,68%, a terceira alta seguida, e as carnes 3,82%. Em 12 meses, a inflação na capital chega a 5,65%, de acordo com o Portal 6.",
+    "importa": "Alimentos e luz pesam mais no orçamento de quem ganha menos. A conta de energia em Goiás teve reajuste da Equatorial em outubro, e o tomate já acumula alta de quase 150% no ano.",
+    "observar": "Se os preços dos alimentos dão trégua em dezembro e a bandeira tarifária da conta de luz.",
+    "fontes": [
+     {
+      "nome": "Agência IBGE",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+     },
+     {
+      "nome": "Portal 6",
+      "url": "https://portal6.com.br/2026/12/11/com-alta-nos-precos-dos-alimentos-e-da-energia-eletrica-inflacao-em-goiania-e-quase-tres-vezes-maior-que-a-media-nacional/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/10/21/conta-de-luz-em-goias-tera-reajuste-de-ate-736-a-partir-desta-quinta-feira-22/"
+     }
+    ],
+    "afeta": "Sua ida ao supermercado e a conta de luz ficaram mais caras em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia."
+   },
+   {
+    "id": "go-temporal-supermercado",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Temporal derruba teto de supermercado no Jardim São José e destelha escola",
+    "aconteceu": "Durante um temporal na tarde desta sexta (11), parte do teto de um supermercado na Avenida Gercina Borges Teixeira, no Jardim São José, desabou. O Mais Goiás e O Hoje falam em quatro feridos, entre eles uma criança de 9 anos, e o Jornal Opção em dois; segundo os bombeiros, duas pessoas foram levadas a unidades de saúde. A Defesa Civil interditou o prédio. No Conjunto Vera Cruz 2, o vento arrancou a cobertura do pátio da Escola Municipal Laurindo Sobreira e derrubou mais de 30 árvores, sem alunos feridos.",
+    "importa": "Segundo o Cimehgo, choveu 18,2 mm em dez minutos na região. As causas do desabamento ainda serão apuradas. O prefeito Sandro Mabel mandou equipes da Comurg e da Seinfra e um repasse emergencial à escola.",
+    "observar": "A perícia no supermercado e o levantamento de danos em casas do Vera Cruz.",
+    "fontes": [
+     {
+      "nome": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/goiania/teto-de-supermercado-desaba-e-deixa-quatro-feridos-entre-eles-uma-crianca-em-goiania/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/11/queda-de-estrutura-em-supermercado-deixa-quatro-feridos-em-goiania/"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-mobiliza-equipes-e-libera-verba-emergencial-apos-vendaval-destelhar-escola-no-conjunto-vera-cruz-2-904348/"
+     }
+    ],
+    "afeta": "Com a temporada de chuvas, evite ficar sob marquises e perto de árvores durante temporais e comunique estruturas em risco à Defesa Civil."
+   },
+   {
+    "id": "go-mabel-secretariado",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Mabel vai avaliar secretários depois do dia 20 e não descarta trocas",
+    "aconteceu": "O prefeito Sandro Mabel (União Brasil) disse na sexta (11) que vai usar os últimos dias de dezembro para avaliar o desempenho dos secretários municipais e planejar a segunda metade do mandato, mas que ainda não decidiu se haverá mudanças. Segundo o Jornal Opção, a Secretaria de Mulheres, Assistência Social e Direitos Humanos, comandada por Erizânia Freitas, está entre as que podem mudar, com críticas de bastidor sobre a população em situação de rua e a revitalização do Centro.",
+    "importa": "Uma reforma no secretariado indicaria as prioridades da prefeitura para 2027 e 2028 e pode refletir a reorganização partidária depois das eleições; o jornal relata que Mabel avalia trocar de partido para o Republicanos.",
+    "observar": "Os anúncios após o dia 20 e se a troca de partido se confirma.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-vai-avaliar-secretariado-apos-20-de-dezembro-e-sinaliza-possiveis-mudancas-904213/"
+     },
+     {
+      "nome": "Jornal Opção (bastidores)",
+      "url": "https://www.jornalopcao.com.br/bastidores/mabel-avalia-reforma-no-secretariado-e-erizania-freitas-pode-deixar-assistencia-social-de-goiania-901763/"
+     }
+    ],
+    "afeta": "Trocas de secretários podem mudar o ritmo de serviços como assistência social, acolhimento de moradores de rua e Cras."
+   },
+   {
+    "id": "go-bancada-pec",
+    "nivel": "media",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "PEC do ajuste: 12 deputados goianos votam sim e 3 votam não no 2º turno",
+    "aconteceu": "No segundo turno da PEC do ajuste, nesta sexta (11), votaram sim Adriano do Baldy (PP), Célio Silveira (MDB), Adriana Accorsi (PT), Flávia Morais (MDB), Glaustin da Fokus (Podemos), Jeferson Rodrigues (PSDB), José Nelto (União), Lêda Borges (Republicanos), Magda Mofatto (PL), Marussa Boldrin (Republicanos), Professor Alcides (PSDB) e Rubens Otoni (PT), que não tinha votado no primeiro turno. Votaram não Daniel Agrobom (PSD), Gustavo Gayer (PL) e Silvye Alves (União); Ismael Alexandrino (PSD) e Zacharias Calil (MDB) não votaram. No Senado, na quinta, Vanderlan Cardoso (PSD) e Jorge Kajuru (PSB) votaram sim e Wilder Morais (PL) votou não.",
+    "importa": "A maioria da bancada goiana acompanhou o governo, inclusive deputados de partidos de oposição, como Magda Mofatto (PL). Gayer, que votou contra, assume uma vaga no Senado em fevereiro. A PEC corta 10% das emendas parlamentares, que bancam obras e equipamentos no estado.",
+    "observar": "Como a bancada vota o Orçamento de 2027, previsto para o dia 17.",
+    "fontes": [
+     {
+      "nome": "Gazeta do Povo",
+      "url": "https://www.gazetadopovo.com.br/republica/como-cada-deputado-votou-na-pec-do-ajuste-fiscal-de-lula/"
+     },
+     {
+      "nome": "Revista Fórum",
+      "url": "https://revistaforum.com.br/politica/como-cada-senador-votou-ajuste-fiscal"
+     }
+    ],
+    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027."
+   },
+   {
+    "id": "go-deficit",
+    "nivel": "media",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Alego aprova revisão que leva Goiás a prever déficit de quase R$ 3 bi em 2026",
+    "aconteceu": "A mudança nas metas fiscais de 2026 foi aprovada na quinta (10) por 22 votos a 1, o de Antônio Gomide (PT), e entrou no pacote de projetos do governo aprovados em definitivo na semana, segundo o portal da Alego. A meta de resultado primário passa de superávit de R$ 658,8 milhões para déficit de R$ 2,94 bilhões, e o déficit nominal vai de R$ 106,1 milhões para R$ 3,18 bilhões. A dívida consolidada líquida projetada é de R$ 18,36 bilhões, 39% da receita corrente líquida.",
+    "importa": "O governo diz que a revisão só ajusta as projeções à realidade, com o uso de dinheiro guardado de anos anteriores, como o do Fundeinfra, para pagar investimentos e restos a pagar. A oposição petista questionou as contas e o orçamento de 2027, que também prevê déficit.",
+    "observar": "A sanção pelo governador em exercício, Bruno Peixoto, e os questionamentos do Tribunal de Contas.",
+    "fontes": [
+     {
+      "nome": "Alego",
+      "url": "https://portal.al.go.leg.br/noticias/169207/alego-encerra-semana-marcada-por-pacote-de-projetos-do-governo"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/cbn-goiania/papo-politico/alego-aprova-mudanca-na-ldo-com-previs-o-de-deficit-de-r-3-bilh-es-1.3490244"
+     }
+    ],
+    "afeta": "Um caixa mais apertado em 2026 e 2027 pode limitar novas obras e investimentos estaduais em saúde, educação e segurança."
+   },
+   {
+    "id": "go-ibs-municipios",
+    "nivel": "media",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Alego aprova em definitivo a nova divisão do IBS, que favorece cidades populosas",
+    "aconteceu": "Os deputados aprovaram em definitivo na quinta (10) o projeto que define como a parte municipal do IBS, imposto que vai substituir aos poucos o ICMS e o ISS, será dividida entre as 246 cidades goianas. A população passa a valer 80% do índice; educação, 10%; meio ambiente, 5%; e 5% são divididos igualmente. Sai o Valor Adicionado Fiscal, ligado à atividade econômica. O texto segue para sanção.",
+    "importa": "A regra segue a lei complementar da reforma tributária e redistribui receita: cidades populosas tendem a ganhar, e municípios industriais e do agro com pouca gente tendem a perder. Entidades municipalistas dizem que a mudança trará prejuízos a prefeitos do interior.",
+    "observar": "A sanção e a reação da AGM, da FGM e dos prefeitos que dizem perder receita.",
+    "fontes": [
+     {
+      "nome": "Alego",
+      "url": "https://portal.al.go.leg.br/noticias/169184"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/entidades-reforcam-prejuizos-a-prefeitos-goianos-com-novo-ibs-1.3489215"
+     }
+    ],
+    "afeta": "Por ser a cidade mais populosa do estado, Goiânia tende a receber uma fatia maior do novo imposto no longo prazo, o que pesa no caixa da prefeitura e nos serviços da cidade."
+   },
+   {
+    "id": "go-loa-goiania",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Orçamento de Goiânia de R$ 11,7 bi ainda aguarda a votação final na Câmara",
+    "aconteceu": "Aprovada por unanimidade dos 37 vereadores em primeira votação na terça (8), a Lei Orçamentária de 2027 ainda precisa da segunda votação, que, segundo O Hoje, deve acontecer na próxima semana. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo. As 929 emendas impositivas dos vereadores somam cerca de R$ 198,7 milhões.",
+    "importa": "É a principal votação do ano na Câmara e define quanto a prefeitura pode gastar em cada área. A Câmara manteve em 23% o limite para a prefeitura remanejar verbas sem nova autorização, e 52,4% das emendas foram para a saúde.",
+    "observar": "A votação final e a sanção de Sandro Mabel; depois, se as emendas dos vereadores serão de fato pagas.",
+    "fontes": [
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/08/camara-de-goiania-aprova-loa-de-2027-em-1a-votacao/"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-de-goiania-aprova-loa-de-2027-com-orcamento-superior-a-r-11-bilhoes-903428/"
+     },
+     {
+      "nome": "O Hoje (pauta)",
+      "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
+     }
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
+   },
+   {
+    "id": "go-loa-estado",
+    "nivel": "media",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Orçamento estadual de R$ 54,3 bi: emendas até o dia 14 e votação final no dia 17",
+    "aconteceu": "O prazo para os deputados apresentarem emendas à proposta de orçamento de 2027, que prevê R$ 54,31 bilhões e tem relatoria de Wagner Camargo Neto (Solidariedade), vai até segunda (14), e a votação final no plenário está prevista para quinta (17). A sessão de terça (15) e as reuniões das comissões serão em formato híbrido, a pedido de Talles Barreto (União Brasil).",
+    "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega logo depois da revisão que leva 2026 a um déficit de quase R$ 3 bilhões. Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e a contribuição de 14,25% paga por aposentados.",
+    "observar": "As emendas até o dia 14, a votação de 17 de dezembro e a disputa sobre a contribuição dos aposentados.",
+    "fontes": [
+     {
+      "nome": "Alego (emendas)",
+      "url": "https://portal.al.go.leg.br/noticias/169064/prazo-para-apresentacao-de-emendas-a-loa-2027-foi-prorrogado-ate-dia-14"
+     },
+     {
+      "nome": "Alego (sessão híbrida)",
+      "url": "https://portal.al.go.leg.br/noticias/169150"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
+     }
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
+   },
+   {
+    "id": "go-sua-nota-iptu",
+    "nivel": "media",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Desconto no IPTU com nota fiscal passa na Comissão e vai ao plenário na terça",
+    "aconteceu": "A Comissão de Finanças da Câmara de Goiânia aprovou na sexta (11) o programa Sua Nota, Nossa Cidade, com voto contrário de Aava Santiago (PSB), segundo o Jornal Opção. O programa dá créditos a quem pede nota fiscal eletrônica de serviços com CPF ou CNPJ, calculados sobre o ISS recolhido, com limite de 30% para pessoas físicas, 15% para condomínios e 10% para empresas, e eles podem abater até 10% do IPTU de um imóvel indicado; também há sorteios.",
+    "importa": "A prefeitura quer combater a sonegação do ISS e aumentar a arrecadação. Na primeira votação, Aava Santiago (PSB), Igor Franco (Podemos), Kátia Maria (PT) e Professor Edward Madureira (PT) votaram contra; Kátia Maria criticou a falta de estimativa do quanto a cidade deixará de arrecadar.",
+    "observar": "A votação definitiva no plenário, prevista para terça (15), e a data de início do programa, ainda não definida.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/goiania/goiania-avanca-na-camara-com-novo-emprestimo-de-r-590-milhoes-e-revisao-de-investimentos-financiados-pelo-banco-do-brasil-904253/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
+     }
+    ],
+    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU."
+   },
+   {
+    "id": "go-taxa-lixo",
+    "nivel": "baixa",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Taxa do lixo e IPTU Social: mudança no Código Tributário passa na CCJ",
+    "aconteceu": "Entre os oito projetos de Sandro Mabel aprovados pela CCJ da Câmara de Goiânia na sexta (11) está uma alteração no Código Tributário que mexe no IPTU Social, exigindo cadastro no CadÚnico para a isenção total e fixando limites de valor do imóvel, e também na Taxa de Limpeza Pública, segundo O Hoje. Em outubro, o Tribunal de Justiça declarou inconstitucional a fórmula de cálculo da taxa; a prefeitura recorreu e manteve por enquanto os descontos de até 75% e as isenções para baixa renda, com cobrança até dezembro de 2026.",
+    "importa": "A taxa vem na conta de água desde julho de 2025 e paga a coleta e a limpeza urbana; segundo a CBN Goiânia, a prefeitura precisa de uma nova lei para seguir cobrando em 2027. O detalhamento de como ficará a cobrança no próximo ano ainda não foi divulgado.",
+    "observar": "As duas votações em plenário, previstas para terça (15) e quarta (16), e o texto final sobre a taxa de 2027.",
+    "fontes": [
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/cbn-goiania/taxa-do-lixo-prefeitura-de-goiania-tera-de-aprovar-nova-lei-para-manter-a-cobranca-em-2027-1.3469613"
+     }
+    ],
+    "afeta": "Quem tem isenção do IPTU Social deve conferir se está com o CadÚnico em dia. A taxa do lixo vem na sua conta da Saneago."
+   },
+   {
+    "id": "go-ipva-2027",
+    "nivel": "baixa",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "IPVA: 8% de desconto à vista em 2027 e parcelamento de atrasado sem espera",
+    "aconteceu": "A Secretaria da Economia confirmou desconto de 8% no IPVA de 2027 para pagamento em cota única até 15 de janeiro. O Decreto 11.006, publicado em 1º de dezembro, permite parcelar o IPVA atrasado em até seis vezes logo no dia seguinte ao vencimento; antes era preciso esperar 90 dias. Multas e encargos continuam.",
+    "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Facilitar o parcelamento e manter o desconto ajuda a antecipar arrecadação num momento de déficit.",
+    "observar": "O calendário de vencimentos por final de placa para quem preferir parcelar o imposto de 2027.",
+    "fontes": [
+     {
+      "nome": "Diário de Goiás",
+      "url": "https://diariodegoias.com.br/pagamento-a-vista-do-ipva-2027-em-goias-tera-desconto-de-8-ate-dia-15-de-janeiro/556342/"
+     },
+     {
+      "nome": "Portal Notícias Goiás",
+      "url": "https://portalnoticiasgoias.com.br/goias-libera-parcelamento-de-ipva-atrasado-sem-prazo-de-espera"
+     }
+    ],
+    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso."
+   }
+  ],
+  "agenda": [
+   {
+    "data": "Até 12 dez",
+    "item": "Daniel Vilela nos EUA; Bruno Peixoto é governador em exercício",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "14 dez",
+    "item": "Fim do prazo para emendas ao orçamento estadual de 2027 na Alego",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "15 dez",
+    "item": "Câmara de Goiânia vota em definitivo o empréstimo do BNDES, o remanejamento do financiamento do Banco do Brasil e o Sua Nota, Nossa Cidade (previsão); sessão da Alego em formato híbrido",
+    "regiao": "Goiânia / Goiás"
+   },
+   {
+    "data": "15–16 dez",
+    "item": "Votações em plenário dos projetos aprovados na CCJ, entre eles o empréstimo da Caixa para drenagem e as mudanças no IPTU Social e na taxa do lixo (previsão)",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "17 dez",
+    "item": "Votação final do orçamento estadual no plenário da Alego (previsão)",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "18 dez",
+    "item": "Diplomação dos eleitos de 2026 pelo TRE-GO, às 10h, no Auditório Carlos Vieira, na Alego (acesso só para convidados)",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "Semana que vem",
+    "item": "Segunda votação do orçamento de Goiânia para 2027 na Câmara (data não divulgada)",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "Após 20 dez",
+    "item": "Sandro Mabel avalia o secretariado e pode anunciar mudanças",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "1º jan",
+    "item": "Thialu Guiotti assume a presidência da Câmara de Goiânia",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "6 jan",
+    "item": "Começa o novo mandato de Daniel Vilela, com posse restrita à sessão solene na Alego, e passa a valer a reforma administrativa",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "Janeiro",
+    "item": "Edital do concurso da Polícia Municipal de Goiânia (500 vagas)",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "15 jan",
+    "item": "Vence o IPVA 2027 em cota única, com 8% de desconto",
+    "regiao": "No seu bolso"
+   }
+  ],
+  "quem": [
+   {
+    "cargo": "Prefeito de Goiânia",
+    "nome": "Sandro Mabel (União Brasil)",
+    "nota": "Mandato até dezembro de 2028. Eleito em 2024 no segundo turno contra Fred Rodrigues (PL)."
+   },
+   {
+    "cargo": "Governador de Goiás",
+    "nome": "Daniel Vilela (MDB)",
+    "nota": "Assumiu em março de 2026 com a saída de Ronaldo Caiado e foi eleito em outubro no 1º turno, com 59,17% dos votos válidos. Novo mandato a partir de 6/1/2027; vice: Luiz do Carmo (PSD). De 4 a 12/12, em viagem aos EUA, o governo está com Bruno Peixoto, presidente da Alego."
+   },
+   {
+    "cargo": "Senadores eleitos em 2026 (posse em fevereiro)",
+    "nome": "Gustavo Gayer (PL) e Gracinha Caiado (União Brasil)"
+   },
+   {
+    "cargo": "Assembleia Legislativa (Alego)",
+    "nome": "Presidente: Bruno Peixoto (União Brasil)",
+    "nota": "Ele vai para a Câmara dos Deputados em 2027, então a Alego terá novo presidente."
+   },
+   {
+    "cargo": "Câmara Municipal de Goiânia",
+    "nome": "37 vereadores · Presidente: Romário Policarpo",
+    "nota": "A partir de 1º/1/2027, a presidência passa a Thialu Guiotti (Avante), eleito por unanimidade para 2027–2028. Líder do prefeito: Wellington Bessa. Policarpo e Bessa foram eleitos deputados estaduais e deixam a Câmara em 1º de fevereiro de 2027."
+   },
+   {
+    "cargo": "Bancada federal de Goiás a partir de 2027 (17 deputados)",
+    "nome": "PL é a maior bancada, com 4 cadeiras",
+    "lista": [
+     {
+      "nome": "Bruno Peixoto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "José Nelto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Silvye Alves",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Fred Rodrigues",
+      "partido": "PL"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL"
+     },
+     {
+      "nome": "Major Vitor Hugo",
+      "partido": "PL"
+     },
+     {
+      "nome": "Fábio Sousa",
+      "partido": "PL"
+     },
+     {
+      "nome": "Adriana Accorsi",
+      "partido": "PT"
+     },
+     {
+      "nome": "Rubens Otoni",
+      "partido": "PT"
+     },
+     {
+      "nome": "Flávia Morais",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Célio Silveira",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Lucas do Vale",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Daniel Agrobom",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Adriano do Baldy",
+      "partido": "PP"
+     },
+     {
+      "nome": "Lucas Calil",
+      "partido": "PRD"
+     },
+     {
+      "nome": "Glaustin da Fokus",
+      "partido": "PODE"
+     },
+     {
+      "nome": "Marussa Boldrin",
+      "partido": "REP"
+     }
+    ]
+   }
+  ]
+ }
+}
