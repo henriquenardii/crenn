@@ -36,8 +36,8 @@ def paginas(url, **params):
         j = get(prox) if prox else None
 
 
-IMPORTANTE = re.compile(r"^(Aprovad[oa]|Rejeitad[oa])\s+(?:em\s+\S+\s+turno\s+)?(?:a|o)s?\s+(Proposta de Emenda|Projeto|Substitutivo|Medida Provis|Emenda Aglutinativa|Parecer|Redação Final|Subemenda Substitutiva)", re.I)
-FORA = re.compile(r"requerimento|destaque|preferência|adiamento|retirada de pauta|encerramento da discussão|quebra de interstício", re.I)
+IMPORTANTE = re.compile(r"^(Aprovad[oa]s?|Rejeitad[oa]s?)\b[^.]{0,40}?\b(?:a|o)s?\s+(Proposta de Emenda|Projeto|Substitutivo|Medida Provis|Emenda Aglutinativa|Subemenda Substitutiva)", re.I)
+FORA = re.compile(r"requerimento|preferência|adiamento|retirada de pauta|encerramento da discussão|interstício|redação final", re.I)
 
 
 def camara():
@@ -96,7 +96,7 @@ def camara():
                 gov = o.get("orientacaoVoto")
         saida.append({
             "id": vid, "casa": "Câmara", "data": v.get("data"), "hora": (v.get("dataHoraRegistro") or "")[11:16],
-            "proposicao": nome_prop, "ementa": ementa[:400], "descricao": (v.get("descricao") or "")[:500],
+            "proposicao": nome_prop, "turno": (re.search(r"em (primeiro|segundo) turno", v.get("descricao") or "", re.I) or [None, None])[1], "ementa": ementa[:400], "descricao": (v.get("descricao") or "")[:500],
             "aprovada": bool(v.get("aprovacao")), "placar": cont, "governo": gov, "votos": go, "extra": extra,
             "link": (f"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao={prop['id']}"
                      if prop and prop.get("id") else "https://www.camara.leg.br/busca-portal/votacoes"),
