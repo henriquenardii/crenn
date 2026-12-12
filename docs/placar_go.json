@@ -1,0 +1,195 @@
+{
+ "atualizado": "12/12/2026 00:22",
+ "fonte": "Câmara dos Deputados · Dados Abertos",
+ "bancada": [
+  {
+   "id": 121948,
+   "nome": "Adriano do Baldy",
+   "partido": "PP"
+  },
+  {
+   "id": 178876,
+   "nome": "Célio Silveira",
+   "partido": "MDB"
+  },
+  {
+   "id": 220571,
+   "nome": "Daniel Agrobom",
+   "partido": "PSD"
+  },
+  {
+   "id": 220565,
+   "nome": "Delegada Adriana Accorsi",
+   "partido": "PT"
+  },
+  {
+   "id": 220570,
+   "nome": "Dr. Ismael Alexandrino",
+   "partido": "PSD"
+  },
+  {
+   "id": 204412,
+   "nome": "Dr. Zacharias Calil",
+   "partido": "MDB"
+  },
+  {
+   "id": 160598,
+   "nome": "Flávia Morais",
+   "partido": "MDB"
+  },
+  {
+   "id": 204419,
+   "nome": "Glaustin da Fokus",
+   "partido": "PODE"
+  },
+  {
+   "id": 220568,
+   "nome": "Gustavo Gayer",
+   "partido": "PL"
+  },
+  {
+   "id": 220567,
+   "nome": "Jeferson Rodrigues",
+   "partido": "PSDB"
+  },
+  {
+   "id": 204391,
+   "nome": "José Nelto",
+   "partido": "UNIÃO"
+  },
+  {
+   "id": 220566,
+   "nome": "Lêda Borges",
+   "partido": "REPUBLICANOS"
+  },
+  {
+   "id": 166402,
+   "nome": "Magda Mofatto",
+   "partido": "PL"
+  },
+  {
+   "id": 220572,
+   "nome": "Marussa Boldrin",
+   "partido": "REPUBLICANOS"
+  },
+  {
+   "id": 204390,
+   "nome": "Professor Alcides",
+   "partido": "PSDB"
+  },
+  {
+   "id": 74371,
+   "nome": "Rubens Otoni",
+   "partido": "PT"
+  },
+  {
+   "id": 220569,
+   "nome": "Silvye Alves",
+   "partido": "UNIÃO"
+  }
+ ],
+ "votacoes": [
+  {
+   "id": "2636164-37",
+   "casa": "Câmara",
+   "data": "2026-12-02",
+   "hora": "18:33",
+   "proposicao": "PL 3402/2026",
+   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: 1; Total: 410.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 295,
+    "Não": 114,
+    "Abstenção": 1,
+    "Obstrução": 0
+   },
+   "governo": "Sim",
+   "votos": {
+    "166402": "Não",
+    "220571": "Não",
+    "178876": "Sim",
+    "220569": "Sim",
+    "220568": "Não",
+    "74371": "Sim",
+    "204412": "Não",
+    "204390": "Sim",
+    "204419": "Sim",
+    "204391": "Sim",
+    "220566": "Sim",
+    "121948": "Sim",
+    "220567": "Sim"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636164"
+  },
+  {
+   "id": "2394518-60",
+   "casa": "Câmara",
+   "data": "2026-11-25",
+   "hora": "17:35",
+   "proposicao": "PL 4887/2023",
+   "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.887, de 2023, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. Sim: 320; Não: 102; Total: 422.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 320,
+    "Não": 102,
+    "Abstenção": 0,
+    "Obstrução": 0
+   },
+   "governo": "Sim",
+   "votos": {
+    "220567": "Sim",
+    "204390": "Sim",
+    "204391": "Sim",
+    "220571": "Sim",
+    "220566": "Sim",
+    "204412": "Sim",
+    "204419": "Sim",
+    "220570": "Sim",
+    "220569": "Sim",
+    "166402": "Não",
+    "220572": "Sim",
+    "121948": "Sim",
+    "74371": "Sim",
+    "178876": "Sim",
+    "220568": "Não"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394518"
+  },
+  {
+   "id": "2332174-59",
+   "casa": "Câmara",
+   "data": "2026-11-24",
+   "hora": "17:52",
+   "proposicao": "PL 1969/2022",
+   "ementa": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 1.969, de 2022, da Comissão de Direitos Humanos, Minorias e Igualdade Racial. Sim: 292; Não: 147; Abstenção: 2; Total: 441.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 292,
+    "Não": 147,
+    "Abstenção": 2,
+    "Obstrução": 0
+   },
+   "governo": "Sim",
+   "votos": {
+    "204390": "Sim",
+    "160598": "Sim",
+    "178876": "Sim",
+    "74371": "Sim",
+    "204419": "Sim",
+    "220569": "Não",
+    "220571": "Sim",
+    "204391": "Sim",
+    "166402": "Não",
+    "204412": "Não",
+    "121948": "Sim",
+    "220567": "Sim",
+    "220568": "Não",
+    "220565": "Sim"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332174"
+  }
+ ]
+}
