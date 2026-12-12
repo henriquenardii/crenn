@@ -1,0 +1,399 @@
+{
+ "atualizado": "11/12/2026",
+ "nota": "Cúpula do G20 de 2026 nos EUA, prevista para 14 e 15 de dezembro, em Miami. Aprovação: a pesquisa mais recente encontrada de um instituto conhecido em cada país; institutos e perguntas diferem, então os números não são diretamente comparáveis entre países.",
+ "membros": [
+  {
+   "c": "ar",
+   "pais": "Argentina",
+   "cargo": "Presidente",
+   "nome": "Javier Milei",
+   "desde": "10/12/2023",
+   "partido": "La Libertad Avanza",
+   "familia": "Direita libertária",
+   "aprov": {
+    "v": 40.4,
+    "d": 57.2,
+    "rotulo": "aprovam",
+    "fonte": "AtlasIntel/Bloomberg",
+    "data": "nov/2026",
+    "url": "https://www.perfil.com/noticias/amp/politica/encuesta-como-se-ubica-javier-milei-frente-a-los-otros-presidentes-de-america-latina-aGIuw9i3EyEu.phtml"
+   },
+   "eleicao": "Presidencial em outubro de 2027",
+   "jogo": "Entra no último ano do mandato tentando recuperar apoio antes de disputar a reeleição em 2027; a desaprovação ainda supera a aprovação."
+  },
+  {
+   "c": "au",
+   "pais": "Austrália",
+   "cargo": "Primeiro-ministro",
+   "nome": "Anthony Albanese",
+   "desde": "23/05/2022",
+   "partido": "Partido Trabalhista",
+   "familia": "Centro-esquerda",
+   "aprov": {
+    "v": 33,
+    "d": 64,
+    "rotulo": "satisfeitos",
+    "fonte": "Newspoll",
+    "data": "23/11/2026",
+    "url": "https://www.indailysa.com.au/news/just-in/2026/11/23/anthony-albanese-newspoll-pm"
+   },
+   "eleicao": "Federal até maio de 2028",
+   "jogo": "Ficou pela primeira vez atrás do líder da oposição, Angus Taylor, como premiê preferido; a One Nation empatou com os trabalhistas no voto."
+  },
+  {
+   "c": "br",
+   "pais": "Brasil",
+   "cargo": "Presidente",
+   "nome": "Luiz Inácio Lula da Silva",
+   "desde": "01/01/2023",
+   "obs": "Também governou de 2003 a 2010",
+   "partido": "PT",
+   "familia": "Centro-esquerda",
+   "aprov": {
+    "v": 48,
+    "d": 49.2,
+    "rotulo": "aprovam",
+    "fonte": "AtlasIntel/Bloomberg",
+    "data": "02/12/2026",
+    "url": "https://www.oliberal.com/politica/lula-e-desaprovado-por-49-2-e-aprovado-por-48-aponta-pesquisa-atlas-bloomberg-1.1200387"
+   },
+   "eleicao": "Reeleito em 25/10/2026; o 4º mandato começa em 5/1/2027. Próxima eleição: 2030",
+   "jogo": "Toma posse do quarto mandato em janeiro, depois de virar a eleição no segundo turno contra Flávio Bolsonaro, com o país dividido ao meio na avaliação do governo.",
+   "placa": "LULA"
+  },
+  {
+   "c": "ca",
+   "pais": "Canadá",
+   "cargo": "Primeiro-ministro",
+   "nome": "Mark Carney",
+   "desde": "14/03/2025",
+   "partido": "Partido Liberal",
+   "familia": "Centro",
+   "aprov": {
+    "v": 62,
+    "d": null,
+    "rotulo": "aprovam",
+    "fonte": "Research Co.",
+    "data": "2 a 4/11/2026",
+    "url": "https://www.castanet.net/news/Writer-s-Bloc/637733/Canseco-Carney-widens-lead-over-Poilievre-as-Canadians-focus-on-U-S-relations"
+   },
+   "eleicao": "Federal até outubro de 2029",
+   "jogo": "Governa com maioria de 174 cadeiras e tem como principal frente a disputa comercial com os EUA de Trump e a revisão do acordo EUA–México–Canadá."
+  },
+  {
+   "c": "cn",
+   "pais": "China",
+   "cargo": "Presidente e secretário-geral do Partido Comunista",
+   "nome": "Xi Jinping",
+   "desde": "15/11/2012",
+   "obs": "Chefe do partido desde 2012; presidente desde 2013",
+   "partido": "Partido Comunista da China",
+   "familia": "Partido único comunista",
+   "aprov": null,
+   "semAprov": "Não há pesquisa independente: a China não permite sondagens livres sobre o líder.",
+   "eleicao": "Não há eleição competitiva; o 21º Congresso do Partido, previsto para 2027, define a cúpula",
+   "jogo": "Rivalidade comercial e tecnológica com os EUA e a questão de Taiwan; o congresso de 2027 dirá se Xi segue por mais cinco anos à frente do partido."
+  },
+  {
+   "c": "fr",
+   "pais": "França",
+   "cargo": "Presidente",
+   "nome": "Emmanuel Macron",
+   "desde": "14/05/2017",
+   "obs": "Primeiro-ministro: Sébastien Lecornu",
+   "partido": "Renascimento",
+   "familia": "Centro liberal",
+   "aprov": {
+    "v": 14,
+    "d": null,
+    "rotulo": "opinião favorável",
+    "fonte": "Ipsos bva",
+    "data": "nov/2026",
+    "url": "https://www.jeanmarcmorandini.com/article-659261"
+   },
+   "eleicao": "Presidencial em 18/4 e 2/5/2027 (Macron não pode concorrer)",
+   "jogo": "Último ano de mandato com o Parlamento dividido; a disputa pela sucessão de 2027 já domina a política francesa."
+  },
+  {
+   "c": "de",
+   "pais": "Alemanha",
+   "cargo": "Chanceler",
+   "nome": "Friedrich Merz",
+   "desde": "06/05/2025",
+   "partido": "CDU",
+   "familia": "Centro-direita (democracia cristã)",
+   "aprov": {
+    "v": 11,
+    "d": 85,
+    "rotulo": "satisfeitos",
+    "fonte": "ARD-DeutschlandTrend (infratest dimap)",
+    "data": "dez/2026",
+    "url": "https://www.stuttgarter-zeitung.de/politik/ard-deutschlandtrend-85-sind-unzufrieden-mit-friedrich-merz-79815989.html"
+   },
+   "eleicao": "Federal até 2029",
+   "jogo": "Tem a pior avaliação de um chanceler na série do DeutschlandTrend, iniciada em 1997, e vê a AfD à frente da sua aliança CDU/CSU nas pesquisas."
+  },
+  {
+   "c": "in",
+   "pais": "Índia",
+   "cargo": "Primeiro-ministro",
+   "nome": "Narendra Modi",
+   "desde": "26/05/2014",
+   "partido": "BJP",
+   "familia": "Direita nacionalista hindu",
+   "aprov": {
+    "v": 51,
+    "d": 27,
+    "rotulo": "aprovam",
+    "fonte": "India Today–CVoter (Mood of the Nation)",
+    "data": "ago/2026",
+    "url": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_Narendra_Modi_premiership"
+   },
+   "eleicao": "Geral em 2029",
+   "jogo": "Ainda é o favorito para premiê, mas perdeu apoio em 2026, ano de protestos de jovens; a oposição do Congresso ganhou terreno nas projeções.",
+   "placa": "MODI"
+  },
+  {
+   "c": "id",
+   "pais": "Indonésia",
+   "cargo": "Presidente",
+   "nome": "Prabowo Subianto",
+   "desde": "20/10/2024",
+   "partido": "Gerindra",
+   "familia": "Direita nacionalista",
+   "aprov": {
+    "v": 44.5,
+    "d": 53.4,
+    "rotulo": "aprovam",
+    "fonte": "SMRC",
+    "data": "1 a 10/10/2026",
+    "url": "https://asianews.network/indonesia-president-prabowo-begins-third-year-with-tighter-grip-as-public-support-slips/"
+   },
+   "eleicao": "Geral em 2029",
+   "jogo": "A aprovação caiu abaixo de 50% pela primeira vez, puxada pela piora da economia e pelas críticas à política e à aplicação da lei.",
+   "placa": "PRABOWO"
+  },
+  {
+   "c": "it",
+   "pais": "Itália",
+   "cargo": "Primeira-ministra",
+   "nome": "Giorgia Meloni",
+   "desde": "22/10/2022",
+   "partido": "Fratelli d'Italia",
+   "familia": "Direita nacional-conservadora",
+   "aprov": {
+    "v": 54.9,
+    "d": null,
+    "rotulo": "aprovam a atuação",
+    "fonte": "Lab21 para Affaritaliani",
+    "data": "23 a 30/10/2026",
+    "url": "https://www.affaritaliani.it/politica/sondaggi-meloni-sale-al-549-ma-il-governo-frena-testa-a-testa-tra-i-poli-al-437.html"
+   },
+   "eleicao": "Geral até 2027",
+   "jogo": "Comanda o governo mais longevo da República italiana e chega a 2027 com a avaliação do governo pior que a dela própria."
+  },
+  {
+   "c": "jp",
+   "pais": "Japão",
+   "cargo": "Primeira-ministra",
+   "nome": "Sanae Takaichi",
+   "desde": "21/10/2025",
+   "partido": "Partido Liberal Democrata",
+   "familia": "Direita conservadora",
+   "aprov": {
+    "v": 55.5,
+    "d": 40.8,
+    "rotulo": "aprovam o gabinete",
+    "fonte": "JNN",
+    "data": "5 e 6/12/2026",
+    "url": "https://www.khan.co.kr/en/article/202612071813047"
+   },
+   "eleicao": "Câmara Alta em 2028",
+   "jogo": "Venceu com supermaioria em fevereiro, mas perdeu 9,4 pontos em um mês com suspeitas sobre eventos de arrecadação de ministros."
+  },
+  {
+   "c": "mx",
+   "pais": "México",
+   "cargo": "Presidenta",
+   "nome": "Claudia Sheinbaum",
+   "desde": "01/10/2024",
+   "partido": "Morena",
+   "familia": "Esquerda",
+   "aprov": {
+    "v": 68,
+    "d": 32,
+    "rotulo": "aprovam",
+    "fonte": "El Financiero",
+    "data": "nov/2026",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/01/encuesta-ef-obtiene-sheinbaum-aprobacion-de-68-en-noviembre/"
+   },
+   "eleicao": "Legislativas de meio de mandato em junho de 2027",
+   "jogo": "Mantém aprovação alta, mas segurança e corrupção seguem como as áreas pior avaliadas; a revisão do acordo comercial com EUA e Canadá pesa na economia."
+  },
+  {
+   "c": "ru",
+   "pais": "Rússia",
+   "cargo": "Presidente",
+   "nome": "Vladimir Putin",
+   "desde": "07/05/2012",
+   "obs": "No poder, como presidente ou premiê, desde 1999",
+   "partido": "Sem partido (apoiado pela Rússia Unida)",
+   "familia": "Nacionalismo autoritário",
+   "aprov": {
+    "v": 76,
+    "d": null,
+    "rotulo": "aprovam",
+    "fonte": "Levada Center",
+    "data": "ago/2026",
+    "url": "https://www.newsweek.com/vladimir-putins-approval-rating-shifts-before-russias-duma-election-12449490",
+    "alerta": "Sob guerra e censura, pesquisas na Rússia têm limites: discordar abertamente tem custo."
+   },
+   "eleicao": "Presidencial em 2030",
+   "jogo": "Guerra na Ucrânia, inflação e restrições à internet corroeram o apoio medido em 2026, ainda majoritário."
+  },
+  {
+   "c": "sa",
+   "pais": "Arábia Saudita",
+   "cargo": "Príncipe herdeiro e primeiro-ministro",
+   "nome": "Mohammed bin Salman",
+   "desde": "27/09/2022",
+   "obs": "Chefe de Estado: rei Salman, desde 2015. Herdeiro desde 2017",
+   "partido": "Não há partidos",
+   "familia": "Monarquia absoluta",
+   "aprov": null,
+   "semAprov": "Não há pesquisas independentes de aprovação no país.",
+   "eleicao": "Não há eleições nacionais",
+   "jogo": "Toca a Visão 2030 para diversificar a economia enquanto a guerra com o Irã e os ataques houthis pressionam a segurança do reino.",
+   "placa": "MBS"
+  },
+  {
+   "c": "za",
+   "pais": "África do Sul",
+   "cargo": "Presidente",
+   "nome": "Cyril Ramaphosa",
+   "desde": "15/02/2018",
+   "partido": "ANC",
+   "familia": "Centro-esquerda",
+   "aprov": {
+    "v": 38,
+    "d": null,
+    "rotulo": "visão favorável",
+    "fonte": "Social Research Foundation",
+    "data": "out a nov/2025",
+    "url": "https://www.thecommonsense.co.za/polls/ramaphosa-still-most-popular-politician-in-south-africa-survey"
+   },
+   "eleicao": "Geral em 2029; o ANC escolhe novo líder no fim de 2027",
+   "jogo": "Governa em coalizão com a DA e, depois das municipais de 4 de novembro, o ANC se prepara para escolher quem o sucede no comando do partido."
+  },
+  {
+   "c": "kr",
+   "pais": "Coreia do Sul",
+   "cargo": "Presidente",
+   "nome": "Lee Jae-myung",
+   "desde": "04/06/2025",
+   "partido": "Partido Democrático",
+   "familia": "Centro-esquerda",
+   "aprov": {
+    "v": 40,
+    "d": 50,
+    "rotulo": "aprovam",
+    "fonte": "Gallup Korea",
+    "data": "1 a 3/12/2026",
+    "url": "https://www.khan.co.kr/en/article/202612041102027"
+   },
+   "eleicao": "Legislativas em abril de 2028",
+   "jogo": "A aprovação patina perto de 40% há dois meses, com críticas à política imobiliária, e a oposição ganhou fôlego nas pesquisas.",
+   "placa": "LEE"
+  },
+  {
+   "c": "tr",
+   "pais": "Turquia",
+   "cargo": "Presidente",
+   "nome": "Recep Tayyip Erdoğan",
+   "desde": "28/08/2014",
+   "obs": "Foi primeiro-ministro de 2003 a 2014",
+   "partido": "AKP",
+   "familia": "Direita conservadora islâmica",
+   "aprov": {
+    "v": 44.5,
+    "d": 51,
+    "rotulo": "aprovam",
+    "fonte": "MetroPOLL",
+    "data": "jun/2026",
+    "url": "https://halktv.com.tr/turkiye/mhp-secmeninden-soguk-dus-etkisi-yarisina-yakini-erdogani-onaylamadi-1041995h"
+   },
+   "eleicao": "Geral e presidencial previstas para 2028",
+   "jogo": "A aliança governista quer Erdoğan candidato de novo, o que exige mudar a Constituição ou antecipar a eleição.",
+   "placa": "ERDOĞAN"
+  },
+  {
+   "c": "gb",
+   "pais": "Reino Unido",
+   "cargo": "Primeiro-ministro",
+   "nome": "Andy Burnham",
+   "desde": "20/07/2026",
+   "partido": "Partido Trabalhista",
+   "familia": "Centro-esquerda",
+   "aprov": {
+    "v": 41,
+    "d": 34,
+    "rotulo": "visão favorável",
+    "fonte": "Ipsos",
+    "data": "nov/2026",
+    "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-11/Ipsos%20Nov%2026_Ipsos%20Political%20Pulse_Andy%20Burnham%20favourability%20analysis_v1_Public.pdf"
+   },
+   "eleicao": "Geral até agosto de 2029",
+   "jogo": "É o político mais bem avaliado do país, mas a aprovação do governo trabalhista continua bem abaixo da dele."
+  },
+  {
+   "c": "us",
+   "pais": "Estados Unidos",
+   "cargo": "Presidente",
+   "nome": "Donald Trump",
+   "desde": "20/01/2025",
+   "obs": "Também governou de 2017 a 2021",
+   "partido": "Partido Republicano",
+   "familia": "Direita populista",
+   "aprov": {
+    "v": 32,
+    "d": null,
+    "rotulo": "aprovam",
+    "fonte": "Reuters/Ipsos",
+    "data": "2 a 7/12/2026",
+    "url": "https://www.ipsos.com/en-us/node/1089371"
+   },
+   "eleicao": "Presidencial em novembro de 2028 (Trump não pode concorrer)",
+   "jogo": "Democratas assumem Câmara e Senado em janeiro após vencerem as eleições de novembro; a guerra com o Irã e o custo de vida pesam na avaliação."
+  },
+  {
+   "c": "eu",
+   "pais": "União Europeia",
+   "cargo": "Presidente do Conselho Europeu",
+   "nome": "António Costa",
+   "desde": "01/12/2024",
+   "obs": "A Comissão Europeia é presidida por Ursula von der Leyen (CDU, centro-direita), desde 2019",
+   "partido": "PS (Portugal)",
+   "familia": "Centro-esquerda",
+   "aprov": null,
+   "semAprov": "Não há pesquisa de aprovação individual dos dirigentes da UE.",
+   "eleicao": "Parlamento Europeu em 2029",
+   "jogo": "Defesa europeia, apoio à Ucrânia e a relação comercial com os EUA de Trump.",
+   "placa": "COSTA"
+  },
+  {
+   "c": "aun",
+   "pais": "União Africana",
+   "cargo": "Presidente rotativo da UA",
+   "nome": "Évariste Ndayishimiye",
+   "desde": "14/02/2026",
+   "obs": "Presidente do Burundi. A Comissão da UA é presidida por Mahmoud Ali Youssouf, desde 2025",
+   "partido": "CNDD-FDD (Burundi)",
+   "familia": "Partido dominante",
+   "aprov": null,
+   "semAprov": "Cargo rotativo entre chefes de Estado; não há pesquisa continental de aprovação.",
+   "eleicao": "A presidência rotativa passa a Gana, de John Mahama, em fevereiro de 2027",
+   "jogo": "O tema da UA em 2026 é água e saneamento, junto com a reforma das instituições do bloco.",
+   "placa": "NDAYISHIMIYE"
+  }
+ ]
+}

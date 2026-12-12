@@ -206,6 +206,7 @@ html.luto .brand .radar{filter:grayscale(1) brightness(.9)}
 <button type="button" role="tab" data-tab="plantao" aria-selected="false" id="tabUrg" class="urg dot" hidden><i></i>URGENTE</button>
 <button type="button" role="tab" data-tab="mundo" aria-selected="true">Brasil e mundo</button>
 <button type="button" role="tab" data-tab="goias" aria-selected="false" id="tabGo">Goiás e Goiânia</button>
+<button type="button" role="tab" data-tab="lideres" aria-selected="false" id="tabLid">Quem é quem do mundo</button>
 </div></div></nav>
 <section class="band" id="plantaoSec" hidden aria-label="Plantão"><div class="wrap plantao" id="plantao"></div></section>
 <section class="band" id="boardSec" aria-label="Painel da edição">
@@ -247,7 +248,52 @@ html.luto .brand .radar{filter:grayscale(1) brightness(.9)}
 @keyframes fl{0%{box-shadow:0 0 0 2px var(--amb),0 0 24px rgba(var(--gb),.4)}100%{box-shadow:none}}
 .empty{padding:28px 0;color:var(--mute)}
 @media(max-width:760px){.list{grid-template-columns:minmax(0,1fr)}.count{margin-left:0;width:100%}}
+
+.lid-top{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between;margin-bottom:6px}
+.lid-top h3{margin:0;font-size:22px;color:var(--amb)}
+.lid-at{font-size:14px;color:var(--mute)}
+.lid-nota{color:var(--ink2);font-size:15px;margin:0 0 14px;max-width:880px}
+.lid-filtro{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.lid-filtro button{font:inherit;font-size:14px;font-weight:600;min-height:38px;padding:0 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.lid-filtro button[aria-pressed=true]{background:var(--alta);color:var(--on);border-color:var(--alta);box-shadow:var(--glow)}
+.lid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ld{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:18px;background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--media);scroll-margin-top:16px}
+.ld.flash{animation:fl 1.6s ease}
+.ld-fig{display:flex;flex-direction:column;align-items:center;gap:0}
+.ld-fig canvas{width:108px;height:135px;image-rendering:pixelated;image-rendering:crisp-edges;background:radial-gradient(circle at 50% 40%,var(--card2),var(--deep));border:1px solid var(--rule)}
+.ld-placa{width:108px;margin-top:-1px;background:var(--deep);border:1px solid var(--rule);color:var(--amb);font-size:13px;text-align:center;padding:4px 2px;letter-spacing:.06em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 0 6px rgba(var(--gb),.5)}
+.ld-placa.lg{font-size:10px;letter-spacing:0}
+.ld-pais{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:2px}
+.ld-pais .fl{width:24px;height:16px}
+.ld-cargo{font-size:13px;color:var(--amb);letter-spacing:.05em}
+.ld h4{font-size:clamp(20px,2.1vw,24px);margin:2px 0 2px;color:var(--ink)}
+.ld-desde{font-size:14px;color:var(--ink2)}
+.ld-obs{font-size:13px;color:var(--mute);margin-top:2px}
+.ld dl{margin:8px 0 0}
+.ld dt{font-weight:700;font-size:13px;margin-top:9px;color:var(--amb)}
+.ld dd{margin:2px 0 0;color:var(--ink2);font-size:15px}
+.ld-bar{display:flex;gap:2px;margin:5px 0 3px}
+.ld-bar i{flex:1;height:10px;background:var(--rule)}
+.ld-bar i.on{background:var(--amb);box-shadow:0 0 6px rgba(var(--gb),.45)}
+.ld-num{font-size:15px}.ld-num b{color:var(--ink);font-size:17px}
+.ld-src{font-size:13px;color:var(--mute)}
+.ld-src a{color:var(--media);text-underline-offset:2px}
+.ld-alerta{font-size:13px;color:var(--mute);font-style:italic}
+.ld-hoje{margin-top:10px;font:inherit;font-size:14px;font-weight:700;background:none;border:1px solid var(--alta);color:var(--alta);padding:6px 12px;cursor:pointer}
+.ld-hoje:hover,.ld-hoje:focus-visible{background:var(--alta);color:var(--on)}
+.mapa-lid{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;font-weight:700;color:var(--amb);text-decoration:none;border:1px dashed var(--amb);padding:7px 12px}
+.mapa-lid:hover,.mapa-lid:focus-visible{background:var(--amb);color:var(--deep)}
+@media(max-width:820px){.lid-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.ld{grid-template-columns:92px minmax(0,1fr);gap:12px;padding:14px}.ld-fig canvas{width:88px;height:110px}.ld-placa{width:88px;font-size:12px}}
 </style>
+<section class="band" id="lidSec" hidden style="padding-top:0" aria-label="Quem é quem do mundo">
+ <div class="wrap">
+  <div class="lid-top"><h3 class="dot">QUEM É QUEM DO MUNDO · G20</h3><span class="lid-at" id="lidAt"></span></div>
+  <p class="lid-nota" id="lidNota">Carregando os líderes…</p>
+  <div class="lid-filtro" id="lidFiltro" role="group" aria-label="Filtrar líderes"></div>
+  <div class="lid-grid" id="lidGrid"></div>
+ </div>
+</section>
 <section class="band" id="quemSec" hidden style="padding-top:0"><div class="wrap"><h3 class="dot" style="font-size:22px;color:var(--amb);margin:0">QUEM É QUEM EM GOIÁS</h3><div class="quem" id="quem"></div></div></section>
 <section class="band" id="listSec" style="padding-top:0">
  <div class="wrap">
@@ -417,7 +463,7 @@ const ICO={
  graf:`<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 20h18"/><path d="M4 16l5-5 4 3 7-8"/><path d="M15 6h5v5"/></svg>`
 };
 const RF={'Goiânia':ICO.pin,'Governo de Goiás':flag('go'),'Deputados e vereadores':ICO.pess,'No seu bolso':ICO.moeda,'Brasil':flag('br'),'EUA e Europa':flag('us')+flag('eu'),'Conflitos e geopolítica':ICO.globo,'América Latina e economia':ICO.graf};
-let D=null,fN='todas',fR='todas',tab=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':'mundo';
+let D=null,fN='todas',fR='todas',tab=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':location.hash==='#lideres'?'lideres':'mundo';
 const URG=()=>{if(!D)return null;const a=[...(D.historias||[]),...(D.goias?.historias||[])];return a.find(h=>h&&h.luto===true)||a.find(h=>h&&h.urgente===true)||null};
 const LUTO=()=>{const u=URG();return !!(u&&u.luto===true)};
 const cur=()=>(tab==='goias'||(tab==='plantao'&&URG()&&(D.goias?.historias||[]).includes(URG())))&&D&&D.goias?{h:D.goias.historias||[],reg:REGGO,resumo:D.goias.resumo||'',agenda:D.goias.agenda||[]}:{h:D?D.historias:[],reg:REG,resumo:D?D.resumo:'',agenda:D?D.agenda||[]:[]};
@@ -447,7 +493,7 @@ const MAPA=(()=>{
  const P=[];for(let la=-82;la<=84;la+=2.5){const st=2.5/Math.max(.22,Math.cos(la*R));for(let lo=-180;lo<180;lo+=st)if(land(la,lo))P.push([Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)])}
  const LOC={br:[-10,-52,'Brasil'],go:[-16,-49.5,'Goiás'],us:[39,-98,'Estados Unidos'],mx:[23.5,-102,'México'],co:[4.5,-74,'Colômbia'],ve:[7,-66,'Venezuela'],ar:[-34.5,-64,'Argentina'],uy:[-32.8,-56,'Uruguai'],cl:[-33,-71,'Chile'],
   eu:[50.8,4.4,'União Europeia'],gb:[54,-2,'Reino Unido'],fr:[46.5,2.5,'França'],de:[51,10.5,'Alemanha'],it:[42.8,12.5,'Itália'],ua:[49,31.5,'Ucrânia'],ru:[56,40,'Rússia'],
-  il:[31.6,34.9,'Israel'],ps:[31.4,34.3,'Palestina'],lb:[33.9,35.9,'Líbano'],sy:[35,38.5,'Síria'],ir:[32.5,53.7,'Irã'],qa:[25.3,51.2,'Catar'],cn:[35,104,'China'],tw:[23.7,121,'Taiwan'],jp:[36.5,138.5,'Japão']};
+  il:[31.6,34.9,'Israel'],ps:[31.4,34.3,'Palestina'],lb:[33.9,35.9,'Líbano'],sy:[35,38.5,'Síria'],ir:[32.5,53.7,'Irã'],qa:[25.3,51.2,'Catar'],cn:[35,104,'China'],tw:[23.7,121,'Taiwan'],jp:[36.5,138.5,'Japão'],au:[-25,134,'Austrália'],ca:[56,-106,'Canadá'],in:[22,79,'Índia'],id:[-2,118,'Indonésia'],kr:[36.5,127.8,'Coreia do Sul'],sa:[24,45,'Arábia Saudita'],za:[-29,24,'África do Sul'],tr:[39,35,'Turquia']};
  const v3=(la,lo)=>[Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)];
  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
  let mais=false,cv,g,sz=0,dpr=1,cLo=-40,cLa=8,tgt=null,sel=null,items=[],drag=null,raf=0,vis=false,last=0,hold=0,col={};
@@ -476,7 +522,7 @@ const MAPA=(()=>{
  function ui(){const box=$('mapaPaises'),hb=$('mapaHist');if(!box)return;
   box.innerHTML=items.map(it=>`<button type="button" data-pais="${it.c}" aria-pressed="${it.c===sel}">${flag(it.c)}<span>${esc(LOC[it.c][2])}</span><span class="n dot">${it.n}</span></button>`).join('')||'<span style="color:var(--mute)">Sem países marcados nesta edição.</span>';
   const it=items.find(i=>i.c===sel);if(!it){hb.innerHTML='';return}const hs=[...it.hs].sort((a,b)=>ORD[a.nivel]-ORD[b.nivel]),vis=mais?hs:hs.slice(0,4);
-  hb.innerHTML=`<h4>NOTÍCIAS COM ${esc(LOC[it.c][2].toUpperCase())}</h4>`+vis.map(h=>`<a class="chip ${esc(h.nivel)}" href="#s-${esc(h.id)}" data-id="${esc(h.id)}"><span class="tri">${TRI[h.nivel]}</span><span>${esc(h.titulo)}</span></a>`).join('')+(hs.length>4&&!mais?`<button type="button" class="mapa-mais" data-mais="1">Ver mais ${hs.length-4} ${hs.length-4>1?'notícias':'notícia'}</button>`:'')}
+  hb.innerHTML=`<h4>NOTÍCIAS COM ${esc(LOC[it.c][2].toUpperCase())}</h4>`+vis.map(h=>`<a class="chip ${esc(h.nivel)}" href="#s-${esc(h.id)}" data-id="${esc(h.id)}"><span class="tri">${TRI[h.nivel]}</span><span>${esc(h.titulo)}</span></a>`).join('')+(hs.length>4&&!mais?`<button type="button" class="mapa-mais" data-mais="1">Ver mais ${hs.length-4} ${hs.length-4>1?'notícias':'notícia'}</button>`:'')+(()=>{const m=LIDER.de(it.c);return m?`<div><a class="mapa-lid" href="#lideres" data-lid="${esc(it.c)}">QUEM GOVERNA: ${esc(m.nome)} →</a></div>`:''})()}
  function init(){cv=$('globo');if(!cv||g)return;g=cv.getContext('2d');css();
   new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis){kick();if(still)draw()}}).observe(cv);
   if(window.ResizeObserver)new ResizeObserver(()=>{sz=0;draw()}).observe(cv);
@@ -493,7 +539,103 @@ const MAPA=(()=>{
   items=Object.values(m).sort((a,b)=>b.n-a.n||a.c.localeCompare(b.c));
   if(!items.find(i=>i.c===sel)){sel=items[0]?.c||null;if(sel){const L=LOC[sel];cLo=L[1]-35;cLa=Math.max(-30,Math.min(30,L[0]))}}
   ui();sz=0;draw();kick()}
- return {update};
+ return {update,focus:c=>{if(LOC[c])pick(c)}};
+})();
+
+/* QUEM É QUEM DO MUNDO: líderes do G20 com bonequinhos genéricos (não são retratos) */
+const FLX={
+ au:`<rect width="30" height="20" fill="#012169"/><path d="M0 0L13 9M13 0L0 9" stroke="#fff" stroke-width="2"/><path d="M6.5 0v9M0 4.5h13" stroke="#fff" stroke-width="3"/><path d="M6.5 0v9M0 4.5h13" stroke="#c8102e" stroke-width="1.6"/>${star(7,14.5,2.4,'#fff')}${star(22,5,1.2,'#fff')}${star(25.5,10,1.2,'#fff')}${star(22,16,1.2,'#fff')}${star(18.5,9,1.2,'#fff')}`,
+ ca:`<rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#d52b1e"/><rect x="22.5" width="7.5" height="20" fill="#d52b1e"/>${star(15,10,4.2,'#d52b1e')}`,
+ in:`${H(['#ff9933','#fff','#138808'])}<circle cx="15" cy="10" r="2.4" fill="none" stroke="#000080" stroke-width=".8"/>`,
+ id:H(['#ce1126','#fff']),
+ kr:`<rect width="30" height="20" fill="#fff"/><path d="M15 6a4 4 0 0 1 0 8a2 2 0 0 1 0-4a2 2 0 0 0 0-4z" fill="#0047a0"/><path d="M15 6a4 4 0 0 0 0 8a2 2 0 0 0 0-4a2 2 0 0 1 0-4z" fill="#cd2e3a"/><path d="M5 3l3 4M22 3l3 4M5 17l3-4M22 17l3-4" stroke="#000" stroke-width="1.2"/>`,
+ sa:`<rect width="30" height="20" fill="#006c35"/><rect x="8" y="8" width="14" height="1.6" fill="#fff"/><rect x="8" y="12.5" width="13" height="1" fill="#fff"/>`,
+ za:`<rect width="30" height="20" fill="#fff"/><rect width="30" height="6.7" fill="#de3831"/><rect y="13.3" width="30" height="6.7" fill="#002395"/><polygon points="0,0 13,10 0,20" fill="#ffb612"/><polygon points="0,2.4 10,10 0,17.6" fill="#000"/><path d="M0 0L13 10L0 20M13 10H30" stroke="#007a4d" stroke-width="3.2" fill="none"/>`,
+ tr:`<rect width="30" height="20" fill="#e30a17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.3" cy="10" r="4" fill="#e30a17"/>${star(17.5,10,2.2,'#fff')}`,
+ aun:`<rect width="30" height="20" fill="#078930"/><rect y="13.4" width="30" height="1.2" fill="#fcdd09"/><circle cx="15" cy="8.5" r="5" fill="#fff"/><circle cx="15" cy="8.5" r="3.6" fill="#078930"/><path d="M14 5.5l2 .3 1 1.8-.6 2-1.4 1.6-.8-1.5-.7-2z" fill="#fcdd09"/>`
+};
+Object.assign(FL,FLX);
+const LIDER=(()=>{
+ let L=null,fil='todos',ok=false;
+ const TINT={ar:['#74acdf','#ffffff','#74acdf'],au:['#012169','#ffffff','#e4002b'],br:['#009c3b','#ffdf00','#002776'],ca:['#d52b1e','#ffffff','#d52b1e'],cn:['#de2910','#ffde00','#de2910'],
+  fr:['#002395','#ffffff','#ed2939'],de:['#1a1a1a','#dd0000','#ffce00'],in:['#ff9933','#ffffff','#138808'],id:['#ce1126','#ffffff','#ce1126'],it:['#009246','#ffffff','#ce2b37'],
+  jp:['#ffffff','#bc002d','#ffffff'],mx:['#006847','#ffffff','#ce1126'],ru:['#ffffff','#0039a6','#d52b1e'],sa:['#006c35','#ffffff','#006c35'],za:['#007a4d','#ffb612','#de3831'],
+  kr:['#ffffff','#cd2e3a','#0047a0'],tr:['#e30a17','#ffffff','#e30a17'],gb:['#012169','#ffffff','#c8102e'],us:['#b22234','#ffffff','#3c3b6e'],eu:['#003399','#ffcc00','#003399'],aun:['#078930','#fcdd09','#da121a']};
+ /* o mesmo boneco para todos: terno, gravata e faixa nas cores da bandeira, broche e nada de traço pessoal */
+ const BODY=[
+  "................................",
+  "................................",
+  "...........hhhhhhhhhh...........",
+  ".........hhhhhhhhhhhhhh.........",
+  "........hhhhhhhhhhhhhhhh........",
+  ".......hhhhhhhhhhhhhhhhhh.......",
+  ".......hhssssssssssssssshh......",
+  ".......hsssssssssssssssssh......",
+  ".......sssssssssssssssssss......",
+  ".......ssbbbssssssssbbbsss......",
+  ".......sssssssssssssssssss......",
+  "......tssskkssssssssskksssst....",
+  "......tssskkssssssssskksssst....",
+  ".......sssssssssssssssssss......",
+  ".......ssssssssddsssssssss......",
+  ".......sssssssssssssssssss......",
+  "........ssssssmmmmmmsssss.......",
+  ".........sssssssssssssss........",
+  "..........sssssssssssss.........",
+  "............sssssssss...........",
+  ".............sssssss............",
+  "..........JJJJwwwwwJJJJ.........",
+  ".......JJJJJJJJwgwJJJJJJJJ......",
+  ".....JJJJJJJJJJwgwJJJJJJJJJJ....",
+  "....JJJJJJJJJJJwgwJJJJJJJJJJJ...",
+  "...JJJJJJJJJJJJwgwJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJgJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJgJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJgJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ..",
+  "...JJJJJJJJJJJJJJJJJJJJJJJJJJJ.."];
+ const PB={h:'#3a3d4a',s:'#d9b08c',b:'#3a3d4a',k:'#1d1f27',t:'#c99a76',d:'#b8906e',m:'#8a5a48',J:'#1b2338',w:'#f2f2ee'};
+ function fig(cv,c,blink){const g=cv.getContext('2d');const T=TINT[c]||['#888','#ccc','#888'];g.clearRect(0,0,32,40);
+  BODY.forEach((row,y)=>[...row].forEach((ch,x)=>{let col=PB[ch];if(ch==='g')col=T[0];if(col){g.fillStyle=col;g.fillRect(x,y,1,1)}}));
+  /* lapela */g.fillStyle='#121829';for(let i=0;i<4;i++){g.fillRect(12-i,22+i,1,1);g.fillRect(19+i,22+i,1,1)}
+  /* faixa diagonal nas cores da bandeira */for(let i=0;i<19;i++){const x=6+i,y=23+Math.round(i*.85);T.forEach((col,k)=>{g.fillStyle=col;g.fillRect(x,y+k,1,1)})}
+  /* broche */g.fillStyle=T[1];g.fillRect(22,24,2,2);g.fillStyle=T[2];g.fillRect(23,25,1,1);
+  if(blink){g.fillStyle=PB.s;g.fillRect(10,11,2,2);g.fillRect(21,11,2,2);g.fillStyle=PB.k;g.fillRect(10,12,2,1);g.fillRect(21,12,2,1)}}
+ const anos=s=>{const[d,m,a]=s.split('/').map(Number);const t=new Date(a,m-1,d),n=new Date();let y=n.getFullYear()-a-((n.getMonth()<m-1||(n.getMonth()===m-1&&n.getDate()<d))?1:0);return y<1?'há menos de um ano':y===1?'há 1 ano':`há ${y} anos`};
+ const pct=v=>String(v).replace('.',',')+'%';
+ const hoje=c=>D?[...(D.historias||[])].filter(h=>(h.paises||[]).includes(c)).length:0;
+ const sobren=n=>{const p=n.trim().split(/\s+/);return p.length>2&&p[p.length-1].length<5?p.slice(-2).join(' '):p[p.length-1]};
+ function card(m){const a=m.aprov,n=hoje(m.c);
+  const ap=a?`<div class="ld-bar" aria-hidden="true">${[...Array(20)].map((_,i)=>`<i class="${i<Math.round(a.v/5)?'on':''}"></i>`).join('')}</div><div class="ld-num"><b>${pct(a.v)}</b> ${esc(a.rotulo)}${a.d!=null?` · ${pct(a.d)} contra`:''}</div><div class="ld-src">${esc(a.fonte)}, ${esc(a.data)} · <a href="${esc(a.url)}" target="_blank" rel="noopener">ver fonte</a></div>${a.alerta?`<div class="ld-alerta">${esc(a.alerta)}</div>`:''}`:`<div>${esc(m.semAprov||'Sem pesquisa disponível.')}</div>`;
+  return `<article class="ld" id="ld-${esc(m.c)}"><div class="ld-fig"><canvas width="32" height="40" data-c="${esc(m.c)}" role="img" aria-label="Bonequinho genérico de terno, com faixa e gravata nas cores da bandeira de ${esc(m.pais)}"></canvas><div class="ld-placa dot${(m.placa||sobren(m.nome)).length>9?' lg':''}">${esc((m.placa||sobren(m.nome)).toUpperCase())}</div></div>
+  <div><div class="ld-pais">${flag(m.c)}<span>${esc(m.pais)}</span></div><div class="ld-cargo dot">${esc(m.cargo.toUpperCase())}</div><h4>${esc(m.nome)}</h4><div class="ld-desde">No cargo desde ${esc(m.desde)} (${anos(m.desde)})</div>${m.obs?`<div class="ld-obs">${esc(m.obs)}</div>`:''}
+  <dl><dt>Partido e família política</dt><dd>${esc(m.partido)} · ${esc(m.familia)}</dd><dt>Aprovação</dt><dd>${ap}</dd><dt>Próxima eleição</dt><dd>${esc(m.eleicao)}</dd><dt>O que está em jogo agora</dt><dd>${esc(m.jogo)}</dd></dl>
+  ${n?`<button type="button" class="ld-hoje" data-mapa="${esc(m.c)}">${n} ${n>1?'notícias':'notícia'} hoje · ver no Mapa do dia</button>`:''}</div></article>`}
+ const GR=[['todos','Todos'],['americas','Américas'],['europa','Europa'],['asia','Ásia e Oceania'],['africa','África e Oriente Médio']];
+ const REGI={ar:'americas',br:'americas',ca:'americas',mx:'americas',us:'americas',fr:'europa',de:'europa',it:'europa',gb:'europa',ru:'europa',eu:'europa',tr:'europa',cn:'asia',in:'asia',id:'asia',jp:'asia',kr:'asia',au:'asia',sa:'africa',za:'africa',aun:'africa'};
+ function render(){const gr=$('lidGrid');if(!gr)return;
+  if(!L){$('lidNota').textContent=ok?'Não foi possível carregar os líderes agora.':'Carregando os líderes…';return}
+  $('lidAt').textContent='Dados conferidos em '+L.atualizado;$('lidNota').textContent=L.nota;
+  $('lidFiltro').innerHTML=GR.map(([k,t])=>`<button type="button" data-lf="${k}" aria-pressed="${k===fil}">${t}</button>`).join('');
+  const ms=L.membros.filter(m=>fil==='todos'||REGI[m.c]===fil);gr.innerHTML=ms.map(card).join('');
+  gr.querySelectorAll('canvas[data-c]').forEach(cv=>fig(cv,cv.dataset.c,false))}
+ function go(c){if(!L)return;fil='todos';tab='lideres';try{history.replaceState(null,'','#lideres')}catch(_){}if(D)render0();const el=$('ld-'+c);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}
+ const render0=()=>window.render?window.render():null;
+ document.addEventListener('click',e=>{const f=e.target.closest('button[data-lf]');if(f){fil=f.dataset.lf;render();return}
+  const a=e.target.closest('a[data-lid]');if(a){e.preventDefault();go(a.dataset.lid);return}
+  const b=e.target.closest('button[data-mapa]');if(b){const c=b.dataset.mapa;tab='mundo';try{history.replaceState(null,'',location.pathname+location.search)}catch(_){}render0();MAPA.focus(c);const s=$('mapaSec');if(s)s.scrollIntoView({behavior:'smooth',block:'start'})}});
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{const cs=[...document.querySelectorAll('#lidGrid canvas[data-c]')];if(!cs.length||$('lidSec').hidden)return;const cv=cs[Math.floor(Math.random()*cs.length)];fig(cv,cv.dataset.c,true);setTimeout(()=>fig(cv,cv.dataset.c,false),170)},1300);
+ fetch('lideres.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{L=j;ok=true;if(D)render0()}).catch(()=>{ok=true;render()});
+ return {render,de:c=>L?L.membros.find(m=>m.c===c)||null:null};
 })();
 function render(){
   $('num').textContent='EDIÇÃO Nº '+String(D.numero).padStart(3,'0');
@@ -504,7 +646,7 @@ function render(){
   const U=URG();if(!U&&tab==='plantao')tab='mundo';
   $('tabUrg').hidden=!U;const LT=LUTO();$('tabUrg').classList.toggle('luto',LT);$('tabUrg').lastChild.textContent=LT?'LUTO':'URGENTE';
   document.documentElement.classList.toggle('luto',LT);$('plantao').classList.toggle('luto',LT);$('plantaoSec').setAttribute('aria-label',LT?'Luto':'Plantão');
-  const pl=tab==='plantao';$('plantaoSec').hidden=!pl;$('boardSec').hidden=pl;$('leadSec').hidden=pl;$('listSec').hidden=pl;$('mapaSec').hidden=pl||tab==='goias';
+  const pl=tab==='plantao';const ld=tab==='lideres';$('plantaoSec').hidden=!pl;$('boardSec').hidden=pl||ld;$('leadSec').hidden=pl||ld;$('listSec').hidden=pl||ld;$('mapaSec').hidden=pl||ld||tab==='goias';$('lidSec').hidden=!ld;if(ld)LIDER.render();
   $('tick').parentNode.classList.toggle('urg',!!U&&!LT);
   if(U)$('plantao').innerHTML=`<div class="pl-head"><span class="pl-kick dot">${LT?'CRENN DE LUTO':'<b>●</b> PLANTÃO CRENN · URGENTE'}</span><span class="pl-tag">${flags(U.paises)}<span>${esc(U.regiao)}</span></span></div>
   <figure class="pl-stage" style="margin:0"><canvas id="plCanvas" width="64" height="56" role="img" aria-label="${LT?'O Cre em pixel art, de olhos fechados e com uma fita preta de luto no paletó, ao lado de uma vela acesa':'O Cre em pixel art reage à notícia urgente: arregala os olhos e abre a boca de susto'}"></canvas><figcaption class="cap"><span class="dot">${LT?'CRE DE LUTO':'CRE AO VIVO'}</span><span>${LT?'homenagem':'reação à notícia'}</span></figcaption></figure>
@@ -521,7 +663,7 @@ function render(){
   $('tick').style.setProperty('--dur',Math.max(60,tk.length*9)+'s');
   const L=hs[0];
   if(L)$('lead').innerHTML=`<div><div class="kick dot">▲ MANCHETE ${flags(L.paises)}</div><h2>${esc(L.titulo)}</h2></div><div><p>${esc(L.aconteceu)}</p><p class="why"><b>Por que importa.</b> ${esc(L.importa)}</p><p><b>O que observar.</b> ${esc(L.observar)}</p></div>`;
-  if(!pl&&tab!=='goias')MAPA.update(hs);
+  if(!pl&&!ld&&tab!=='goias')MAPA.update(hs);
   $('board').innerHTML=C.reg.map(r=>{const it=hs.filter(h=>h.regiao===r);
     return `<div class="col"><h4>${RF[r]}<span>${esc(r)}</span><span class="n dot">${String(it.length).padStart(2,'0')}</span></h4>${it.map(h=>`<a class="chip ${esc(h.nivel)}" href="#s-${esc(h.id)}" data-id="${esc(h.id)}"><span class="tri">${TRI[h.nivel]}</span><span>${esc(h.titulo)}</span></a>`).join('')||'<span style="font-size:14px;color:var(--mute)">Sem destaques nesta edição.</span>'}</div>`}).join('');
   $('agenda').innerHTML=C.agenda.map(a=>`<div class="ag"><span class="d dot">${esc(String(a.data).toUpperCase())}</span><span>${esc(a.item)}</span><span class="r">${esc(a.regiao)}</span></div>`).join('');
@@ -530,8 +672,9 @@ function render(){
   if(Q)$('quem').innerHTML=Q.map(q=>`<div class="qc"><h4>${esc(q.cargo)}</h4><div class="nm">${esc(q.nome)}</div>${q.nota?`<p>${esc(q.nota)}</p>`:''}${q.lista?`<ul>${q.lista.map(x=>`<li>${esc(x.nome)} <b>${esc(x.partido)}</b></li>`).join('')}</ul>`:''}</div>`).join('');
   segs();list();
 }
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b||b.dataset.tab===tab)return;tab=b.dataset.tab;fR='todas';save();try{history.replaceState(null,'',tab==='goias'?'#goias':tab==='plantao'?'#urgente':location.pathname+location.search)}catch(_){}if(D)render()});
-window.addEventListener('hashchange',()=>{const t=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':'mundo';if(t!==tab){tab=t;fR='todas';if(D)render()}});
+window.render=render;
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b||b.dataset.tab===tab)return;tab=b.dataset.tab;fR='todas';save();try{history.replaceState(null,'',tab==='goias'?'#goias':tab==='plantao'?'#urgente':tab==='lideres'?'#lideres':location.pathname+location.search)}catch(_){}if(D)render()});
+window.addEventListener('hashchange',()=>{const t=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':location.hash==='#lideres'?'lideres':'mundo';if(t!==tab){tab=t;fR='todas';if(D)render()}});
 document.addEventListener('click',e=>{
   const b=e.target.closest('button[data-n],button[data-r]');
   if(b){if(b.dataset.n)fN=b.dataset.n;if(b.dataset.r)fR=b.dataset.r;save();segs();list();return}
