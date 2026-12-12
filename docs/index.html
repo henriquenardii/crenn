@@ -40,6 +40,9 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 .fl{display:inline-block;width:21px;height:14px;vertical-align:-2px;border-radius:1px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.radar.globo .mx{display:none}
+.radar.globo .lg3{position:absolute;inset:0;width:100%;height:100%;border-radius:50%}
+.radar.globo .av canvas{height:72%;filter:drop-shadow(0 0 5px rgba(3,11,31,.9)) drop-shadow(0 0 8px rgba(var(--gm),.3))}
 </style>
 </head>
 <body>
@@ -589,7 +592,7 @@ const MAPA=(()=>{
   items=Object.values(m).sort((a,b)=>b.n-a.n||a.c.localeCompare(b.c));
   if(!items.find(i=>i.c===sel)){sel=items[0]?.c||null;if(sel){const L=LOC[sel];cLo=L[1]-35;cLa=Math.max(-30,Math.min(30,L[0]))}}
   ui();sz=0;draw();kick()}
- return {update,focus:c=>{if(LOC[c])pick(c)}};
+ return {update,focus:c=>{if(LOC[c])pick(c)},pts:P};
 })();
 
 /* QUEM É QUEM DO MUNDO: líderes do G20 com bonequinhos genéricos (não são retratos) */
@@ -1022,6 +1025,39 @@ function render(){
   if(Q)$('quem').innerHTML=Q.map(q=>`<div class="qc"><h4>${esc(q.cargo)}</h4><div class="nm">${esc(q.nome)}</div>${q.nota?`<p>${esc(q.nota)}</p>`:''}${q.lista?`<ul>${q.lista.map(x=>`<li>${esc(x.nome)} <b>${esc(x.partido)}</b></li>`).join('')}</ul>`:''}</div>`).join('');
   segs();list();
 }
+/* LOGO: globo girando atrás do Cre, dentro do círculo da marca */
+const LOGOGLOBO=window.LOGOGLOBO=((VAR)=>{
+ const box=document.querySelector('.brand .radar');if(!box||!MAPA.pts)return null;
+ const cv=document.createElement('canvas');cv.className='lg3';cv.setAttribute('aria-hidden','true');box.insertBefore(cv,box.querySelector('.av'));box.classList.add('globo');
+ const R=Math.PI/180,GO=[-16.68,-49.25],P=MAPA.pts,lento=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const TILT=-18*R;let lon0=-49+20,last=0,ok=true;
+ const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+ function grade(){const L=[];for(let la=-60;la<=60;la+=30){const r=[];for(let lo=-180;lo<=180;lo+=6)r.push([la,lo]);L.push(r)}for(let lo=-180;lo<180;lo+=30){const r=[];for(let la=-84;la<=84;la+=6)r.push([la,lo]);L.push(r)}return L}
+ const GR=grade();
+ const v3=(la,lo)=>[Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)];
+ function proj(p,cx,cy,r){const a=lon0*R,ca=Math.cos(a),sa=Math.sin(a);let x=p[0]*ca-p[2]*sa,z=p[0]*sa+p[2]*ca,y=p[1];
+  const ct=Math.cos(TILT),st=Math.sin(TILT);const y2=y*ct-z*st,z2=y*st+z*ct;return[cx+x*r,cy-y2*r,z2]}
+ function draw(t){const d=Math.min(2,devicePixelRatio||1),S=Math.round(box.clientWidth*d);if(!S)return;if(cv.width!==S||cv.height!==S){cv.width=S;cv.height=S}
+  const g=cv.getContext('2d'),cx=S/2,cy=S*.44,r=S*.38;g.clearRect(0,0,S,S);
+  const amb=css('--amb')||'#ffc24a',med=css('--media')||'#7fb4ff',alta=css('--alta')||'#ff8a1f';
+  /* oceano */const oc=g.createRadialGradient(cx-r*.35,cy-r*.4,r*.1,cx,cy,r);
+  if(VAR==='b'){oc.addColorStop(0,'#2a5fbf');oc.addColorStop(.7,'#123a86');oc.addColorStop(1,'#08214f')}else{oc.addColorStop(0,'#16357a');oc.addColorStop(1,'#061331')}
+  g.fillStyle=oc;g.beginPath();g.arc(cx,cy,r,0,7);g.fill();
+  /* grade de meridianos e paralelos */
+  if(VAR==='b'){g.strokeStyle='rgba(180,215,255,.28)';g.lineWidth=Math.max(1,S/260);GR.forEach(l=>{g.beginPath();let on=false;l.forEach(([la,lo])=>{const[x,y,z]=proj(v3(la,lo),cx,cy,r);if(z>0){on?g.lineTo(x,y):g.moveTo(x,y);on=true}else on=false});g.stroke()})}
+  /* terra em pontos de LED */
+  const dot=Math.max(1.5,S/105);
+  for(const p of P){const[x,y,z]=proj(p,cx,cy,r);if(z<=.12)continue;g.globalAlpha=.25+.75*z;g.fillStyle=VAR==='b'?'#e9f3ff':amb;g.fillRect(x-dot/2,y-dot/2,dot,dot)}
+  g.globalAlpha=1;
+  /* Goiânia piscando */
+  const[gx,gy,gz]=proj(v3(GO[0],GO[1]),cx,cy,r);if(gz>0){const k=(t/1000)%1.6/1.6;g.fillStyle=alta;g.beginPath();g.arc(gx,gy,dot*1.6,0,7);g.fill();g.strokeStyle=alta;g.globalAlpha=1-k;g.lineWidth=dot*.8;g.beginPath();g.arc(gx,gy,dot*(1.6+k*5),0,7);g.stroke();g.globalAlpha=1}
+  /* brilho e borda */const hl=g.createRadialGradient(cx-r*.45,cy-r*.5,0,cx-r*.45,cy-r*.5,r*.9);hl.addColorStop(0,'rgba(255,255,255,.16)');hl.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=hl;g.beginPath();g.arc(cx,cy,r,0,7);g.fill();
+  g.strokeStyle=VAR==='b'?'rgba(180,215,255,.55)':'rgba(127,180,255,.45)';g.lineWidth=Math.max(1,S/120);g.beginPath();g.arc(cx,cy,r,0,7);g.stroke()}
+ function loop(t){if(!ok)return;const dt=last?Math.min(100,t-last):16;last=t;if(!lento)lon0+=dt*0.008;if(!document.hidden)draw(t);requestAnimationFrame(loop)}
+ requestAnimationFrame(loop);addEventListener('resize',()=>draw(performance.now()));
+ return {draw,set:l=>{lon0=l;draw(performance.now())}};
+})('b');
+
 window.render=render;
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-tab]');if(!b||b.dataset.tab===tab)return;tab=b.dataset.tab;fR='todas';save();try{history.replaceState(null,'',tab==='goias'?'#goias':tab==='plantao'?'#urgente':tab==='lideres'?'#lideres':location.pathname+location.search)}catch(_){}if(D)render()});
 window.addEventListener('hashchange',()=>{const t=location.hash==='#goias'?'goias':location.hash==='#urgente'?'plantao':location.hash==='#lideres'?'lideres':'mundo';if(t!==tab){tab=t;fR='todas';if(D)render()}});
