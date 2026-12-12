@@ -265,6 +265,33 @@ html.luto .brand .radar{filter:grayscale(1) brightness(.9)}
 @media(min-width:760px){.lid-fi{right:24px;top:24px;bottom:24px;width:560px}}
 @media(max-width:759px){.lid-fi{left:0;right:0;bottom:0;max-height:84vh}}
 .lid-sub{margin:26px 0 10px;font-size:18px;color:var(--amb)}
+
+button.gl{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-decoration:underline dotted var(--amb);text-decoration-thickness:2px;text-underline-offset:3px}
+button.gl:hover,button.gl:focus-visible,button.gl[aria-expanded=true]{color:var(--amb);outline:none}
+.glpop{position:absolute;z-index:60;background:var(--card);border:1px solid var(--amb);box-shadow:0 8px 30px rgba(0,0,0,.5),0 0 0 3px rgba(var(--gb),.12);padding:12px 14px 14px;color:var(--ink2);font-size:15px;line-height:1.45}
+.glpop .glh{display:flex;align-items:center;gap:8px;margin-bottom:6px;color:var(--amb);font-size:14px;letter-spacing:.05em}
+.glpop canvas{width:28px;height:34px;image-rendering:pixelated;background:var(--deep);border:1px solid var(--rule)}
+.glpop b{color:var(--ink);font-size:16px}.glpop p{margin:4px 0 0}
+.glx{margin-left:auto;font:inherit;font-size:18px;width:32px;height:32px;background:none;border:1px solid var(--rule);color:var(--ink);cursor:pointer}
+#placarSec h3{font-size:22px;color:var(--amb);margin:0 0 4px}
+.pv-sub{color:var(--mute);font-size:14px;margin:0 0 12px}
+.pv-lista{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
+.pv-lista button{flex:0 0 auto;font:inherit;font-size:14px;text-align:left;min-height:52px;padding:6px 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:1px}
+.pv-lista button i{font-style:normal;color:var(--mute);font-size:12px}.pv-lista button span{color:var(--mute);font-size:12px}
+.pv-lista button[aria-pressed=true]{border-color:var(--amb);box-shadow:var(--glow);background:var(--card2)}
+.pv-card{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--amb);padding:18px;margin-top:6px}
+.pv-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}.pv-top h4{margin:0;font-size:20px;color:var(--ink)}
+.pv-res{font-size:14px;padding:3px 8px;border:1px solid}.pv-res.ok{color:#7ee787;border-color:#2e7d32}.pv-res.no{color:#ff8a80;border-color:#c62828}
+.pv-data{color:var(--mute);font-size:14px;margin-left:auto}
+.pv-em{color:var(--ink2);margin:10px 0 6px}.pv-pl{margin:0 0 10px;color:var(--ink2)}.pv-pl b{color:var(--ink)}
+.pv-go{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-bottom:12px}.pv-go .dot{color:var(--amb);font-size:15px}
+.pv-n{font-size:14px;padding:3px 8px;border-left:4px solid var(--c);background:var(--deep)}
+.pv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
+.pd{margin:0;display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--deep);border:1px solid var(--rule);padding:8px 6px 10px}
+.pd canvas{width:80px;height:116px;image-rendering:pixelated;image-rendering:crisp-edges}
+.pd figcaption{font-size:13px;line-height:1.3;margin-top:4px}.pd b{display:block;color:var(--ink)}.pd span{color:var(--mute);font-size:12px}
+.pv-nota{color:var(--mute);font-size:13px;margin:14px 0 0}.pv-nota a{color:var(--media)}
+@media(max-width:420px){.pv-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.pd canvas{width:64px;height:93px}.pd figcaption{font-size:12px}}
 .lid-top{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between;margin-bottom:6px}
 .lid-top h3{margin:0;font-size:22px;color:var(--amb)}
 .lid-at{font-size:14px;color:var(--mute)}
@@ -315,6 +342,7 @@ html.luto .brand .radar{filter:grayscale(1) brightness(.9)}
 </section>
 <div class="lid-ov" id="lidOv" hidden></div><aside class="lid-fi" id="lidFi" hidden role="dialog" aria-modal="true" aria-label="Ficha do líder"></aside>
 <section class="band" id="quemSec" hidden style="padding-top:0"><div class="wrap"><h3 class="dot" style="font-size:22px;color:var(--amb);margin:0">QUEM É QUEM EM GOIÁS</h3><div class="quem" id="quem"></div></div></section>
+<section class="band" id="placarSec" hidden style="padding-top:0" aria-label="Placar da bancada goiana"><div class="wrap"><h3 class="dot">PLACAR DA BANCADA GOIANA</h3><p class="pv-sub">Como os deputados federais de Goiás votaram nas votações mais importantes do plenário da Câmara. Escolha a votação:</p><div id="placar"></div></div></section>
 <section class="band" id="listSec" style="padding-top:0">
  <div class="wrap">
   <div class="tools" role="toolbar" aria-label="Filtros">
@@ -496,9 +524,10 @@ function segs(){
   $('fReg').innerHTML=[`<button type="button" data-r="todas" aria-pressed="${fR==='todas'}">Todas as editorias</button>`,...cur().reg.map(r=>`<button type="button" data-r="${esc(r)}" aria-pressed="${fR===r}">${RF[r]}${esc(r)}</button>`)].join('');
 }
 function card(h){
+  const gu=new Set(),G=s=>GLO.mark(esc(s),gu);
   const f=(h.fontes||[]).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nome)}</a>`).join(' · ');
   return `<article class="story ${esc(h.nivel)}" id="s-${esc(h.id)}"><div class="tag"><span class="lvl dot ${esc(h.nivel)}">${TRI[h.nivel]||''} ${NIV[h.nivel]||''}</span>${flags(h.paises)}<span>${esc(h.regiao)}</span></div>
-  <h3>${esc(h.titulo)}</h3><dl><dt>O que aconteceu</dt><dd>${esc(h.aconteceu)}</dd><dt>Por que importa</dt><dd>${esc(h.importa)}</dd><dt>O que observar</dt><dd>${esc(h.observar)}</dd>${h.afeta?`<dt>Como isso te afeta</dt><dd>${esc(h.afeta)}</dd>`:''}</dl>
+  <h3>${esc(h.titulo)}</h3><dl><dt>O que aconteceu</dt><dd>${G(h.aconteceu)}</dd><dt>Por que importa</dt><dd>${G(h.importa)}</dd><dt>O que observar</dt><dd>${G(h.observar)}</dd>${h.afeta?`<dt>Como isso te afeta</dt><dd>${G(h.afeta)}</dd>`:''}</dl>
   ${f?`<div class="src">Fontes: ${f}</div>`:''}<button type="button" class="debbtn" data-deb="${esc(h.id)}">Debater esta história</button></article>`;
 }
 function list(){
@@ -735,6 +764,133 @@ const CENA_F=(LD)=>(()=>{
  return {montar,W,H,SEATS};
 })();
 
+const creMini=c=>{const s=document.querySelector('canvas.crelogo');if(s)c.getContext('2d').drawImage(s,0,0)};
+/* CRE EXPLICA: glossário de termos da política. Cada termo vira um botão no texto e abre uma explicação curta. */
+const GLOSS=[
+ ['PEC','\\bPECs?\\b|propostas? de emenda à Constituição','PEC (Proposta de Emenda à Constituição)','Muda a Constituição. Precisa de 3/5 dos votos (308 deputados e 49 senadores) em dois turnos em cada Casa, e não passa pela sanção do presidente.'],
+ ['primeiro turno','primeiro turno|1º turno','Turnos de votação','Algumas propostas, como as PECs, são votadas duas vezes na mesma Casa. O primeiro turno aprova o texto; o segundo confirma, com prazo e regras próprias entre eles.'],
+ ['segundo turno','segundo turno|2º turno','Segundo turno','Em eleições, é a disputa entre os dois mais votados quando ninguém passa de 50% dos votos válidos. No Congresso, é a segunda votação obrigatória de uma PEC.'],
+ ['sanção','sanç(?:ão|ões)|sancion\\w*','Sanção','É quando o presidente (ou governador, ou prefeito) assina um projeto aprovado e ele vira lei. Ele pode sancionar tudo, vetar partes ou vetar tudo.'],
+ ['veto','vetos?|vet(?:ou|ar|ado|ada)\\b','Veto','O chefe do Executivo recusa um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com maioria absoluta: 257 deputados e 41 senadores.'],
+ ['medida provisória','medidas? provisórias?|\\bMPs?\\b','Medida provisória (MP)','Norma que o presidente edita com força de lei imediata, em caso de urgência. O Congresso tem até 120 dias para aprovar; se não aprovar, ela perde a validade.'],
+ ['quórum','quóruns?','Quórum','Número mínimo de parlamentares presentes ou de votos para uma decisão valer. Varia: projeto de lei comum precisa de maioria simples; PEC precisa de 3/5.'],
+ ['maioria absoluta','maioria absoluta','Maioria absoluta','Mais da metade de todos os membros da Casa, presentes ou não: 257 dos 513 deputados ou 41 dos 81 senadores.'],
+ ['maioria simples','maioria simples','Maioria simples','Mais da metade dos votos de quem está presente na sessão, desde que haja quórum mínimo.'],
+ ['texto-base','texto[- ]base','Texto-base','A versão principal de um projeto. Costuma ser votada primeiro; depois vêm os destaques, que tentam mudar trechos específicos.'],
+ ['destaque','destaques?','Destaque','Pedido para votar separadamente um trecho do projeto, para tirá-lo ou mudá-lo depois de aprovado o texto-base.'],
+ ['relator','relatora?s?\\b|relatoria','Relator','Parlamentar escolhido para analisar um projeto e apresentar um parecer, muitas vezes com um texto alternativo (substitutivo).'],
+ ['urgência','regime de urgência|urgência','Urgência','Regime que acelera a tramitação: o projeto pula etapas nas comissões e pode ir direto ao plenário.'],
+ ['plenário','plenários?','Plenário','A reunião com todos os parlamentares da Casa, onde acontecem as votações finais.'],
+ ['CPI','\\bCPIs?\\b|\\bCPMIs?\\b','CPI (Comissão Parlamentar de Inquérito)','Comissão que investiga um fato específico por prazo definido, com poderes de convocar testemunhas e quebrar sigilos. A CPMI reúne deputados e senadores.'],
+ ['emendas parlamentares','emendas? parlamentar(?:es)?|emendas? Pix|emendas? de bancada|emendas? de comissão','Emendas parlamentares','Parte do Orçamento que deputados e senadores indicam para obras e serviços nas suas bases. Algumas são obrigatórias para o governo pagar.'],
+ ['LDO','\\bLDO\\b|Lei de Diretrizes Orçamentárias','LDO (Lei de Diretrizes Orçamentárias)','Define as metas e regras para montar o Orçamento do ano seguinte, como a meta de resultado das contas públicas.'],
+ ['LOA','\\bLOA\\b|Lei Orçamentária Anual|Orçamento de 20\\d\\d','Orçamento (LOA)','A Lei Orçamentária Anual estima quanto o governo vai arrecadar e autoriza quanto pode gastar em cada área no ano.'],
+ ['arcabouço fiscal','arcabouço fiscal|regra fiscal','Arcabouço fiscal','Conjunto de regras que limita o crescimento dos gastos do governo federal e define metas para o resultado das contas públicas.'],
+ ['déficit primário','(?:déficit|superávit|resultado) primário','Resultado primário','Diferença entre o que o governo arrecada e o que gasta, sem contar os juros da dívida. Positivo é superávit; negativo é déficit.'],
+ ['IPCA','\\bIPCA(?:-15)?\\b','IPCA','O índice oficial de inflação do Brasil, medido pelo IBGE. É o que a meta de inflação usa.'],
+ ['Selic','\\bSelic\\b|taxa básica de juros','Selic','A taxa básica de juros da economia, definida pelo Copom do Banco Central. Influencia juros de empréstimos, financiamentos e aplicações.'],
+ ['Copom','\\bCopom\\b','Copom','O Comitê de Política Monetária do Banco Central. Reúne-se a cada 45 dias para decidir a Selic.'],
+ ['PIB','\\bPIB\\b','PIB','Produto Interno Bruto: a soma de tudo o que o país produz num período. Serve para medir se a economia cresce ou encolhe.'],
+ ['STF','\\bSTF\\b|Supremo Tribunal Federal|\\bo Supremo\\b','STF','Supremo Tribunal Federal: a corte mais alta do país, com 11 ministros. Decide se leis e atos respeitam a Constituição e julga autoridades com foro.'],
+ ['STJ','\\bSTJ\\b','STJ','Superior Tribunal de Justiça: uniformiza a interpretação das leis federais (fora as questões constitucionais, que são do STF).'],
+ ['TSE','\\bTSE\\b','TSE','Tribunal Superior Eleitoral: organiza as eleições e julga questões eleitorais, como cassações e inelegibilidades.'],
+ ['PGR','\\bPGR\\b|Procuradoria-Geral da República|procurador-geral da República','PGR','A Procuradoria-Geral da República comanda o Ministério Público Federal e é quem pode denunciar ao STF autoridades com foro.'],
+ ['PF','\\bPF\\b|Polícia Federal','Polícia Federal','Polícia da União: investiga crimes federais, como corrupção com dinheiro federal, e cumpre ordens da Justiça.'],
+ ['foro privilegiado','foro privilegiado|foro especial|\\bforo\\b','Foro privilegiado','Regra que faz certas autoridades serem julgadas direto em tribunais superiores, como o STF, em vez de começarem na primeira instância.'],
+ ['inquérito','inquéritos?','Inquérito','Investigação da polícia ou do Ministério Público para apurar um possível crime. Não é condenação nem acusação formal.'],
+ ['denúncia','denúncias?|denunciad[oa]s?','Denúncia','Acusação formal que o Ministério Público apresenta à Justiça. Se for aceita, o investigado vira réu e começa o processo.'],
+ ['delação premiada','delaç(?:ão|ões) premiadas?|colaboração premiada','Delação premiada','Acordo em que um investigado conta o que sabe e entrega provas em troca de redução de pena. O que ele diz precisa ser comprovado.'],
+ ['habeas corpus','habeas corpus','Habeas corpus','Pedido à Justiça para proteger alguém de uma prisão ou ameaça de prisão considerada ilegal.'],
+ ['inelegível','inelegíve(?:l|is)|inelegibilidade|Ficha Limpa','Inelegibilidade','Proibição de disputar eleições por um período, por exemplo após condenação por órgão colegiado (Lei da Ficha Limpa) ou decisão da Justiça Eleitoral.'],
+ ['cassação','cassaç(?:ão|ões)|cassad[oa]s?','Cassação','Perda do mandato, decidida pela própria Casa legislativa ou pela Justiça Eleitoral.'],
+ ['impeachment','impeachment','Impeachment','Processo que pode tirar do cargo um presidente, governador ou prefeito por crime de responsabilidade. Para presidente, a Câmara autoriza com 2/3 e o Senado julga.'],
+ ['Centrão','\\bCentrão\\b','Centrão','Bloco informal de partidos de centro e centro-direita que costuma negociar apoio a governos de diferentes lados em troca de cargos e verbas.'],
+ ['base aliada','base aliada|base do governo|base governista','Base aliada','Os partidos e parlamentares que costumam votar com o governo.'],
+ ['obstrução','obstruç(?:ão|ões)','Obstrução','Estratégia para atrasar ou impedir uma votação, por exemplo saindo do plenário para derrubar o quórum ou apresentando muitos requerimentos.'],
+ ['recesso','recesso parlamentar|recesso','Recesso','Período sem sessões ordinárias no Congresso: de 18 a 31 de julho e de 23 de dezembro a 1º de fevereiro.'],
+ ['shutdown','\\bshutdown\\b|paralisação do governo','Shutdown','Nos EUA, quando o Congresso não aprova o dinheiro do governo a tempo, serviços federais param e funcionários ficam sem salário até um acordo.'],
+ ['filibuster','\\bfilibuster\\b','Filibuster','Regra do Senado dos EUA que exige 60 dos 100 votos para encerrar o debate da maioria dos projetos, o que dá poder de bloqueio à minoria.'],
+ ['midterms','\\bmidterms?\\b|eleições de meio de mandato|eleições legislativas de meio de mandato','Eleições de meio de mandato','Nos EUA, a eleição que acontece no meio do mandato presidencial e renova toda a Câmara e um terço do Senado.'],
+ ['moção de censura','moç(?:ão|ões) de (?:censura|desconfiança)|voto de (?:censura|desconfiança)','Moção de censura','Em regimes parlamentaristas, votação em que o Parlamento pode derrubar o governo do primeiro-ministro.'],
+ ['parlamentarismo','parlamentarismo|parlamentarista','Parlamentarismo','Sistema em que o governo nasce do Parlamento: o primeiro-ministro precisa de maioria lá e pode cair numa moção de censura.'],
+ ['coalizão','coaliz(?:ão|ões)','Coalizão','Aliança entre partidos para formar maioria e governar, comum quando nenhum partido sozinho tem cadeiras suficientes.'],
+ ['cessar-fogo','cessar-fogo|trégua','Cessar-fogo','Acordo para suspender os combates. Pode ser temporário e não significa, por si só, o fim da guerra.'],
+ ['sanções','sanç(?:ões|ão) (?:econômicas?|internacionais?|dos EUA|da UE|contra)','Sanções internacionais','Punições econômicas ou políticas impostas a um país, empresa ou pessoa, como bloqueio de bens e proibição de comércio.'],
+ ['tarifa','tarifas?(?: de importação)?|tarifaç\\w+','Tarifa','Imposto cobrado sobre produtos importados. Encarece o produto estrangeiro e costuma ser usado em disputas comerciais.'],
+ ['OTAN','\\bOTAN\\b|\\bNATO\\b','OTAN','Aliança militar de países da América do Norte e da Europa. Pela regra de defesa coletiva, um ataque a um membro é tratado como ataque a todos.'],
+ ['Conselho de Segurança','Conselho de Segurança','Conselho de Segurança da ONU','Órgão da ONU que decide sobre paz e segurança. Tem 15 membros; EUA, China, Rússia, Reino Unido e França têm poder de veto.'],
+ ['G20','\\bG20\\b','G20','Grupo das 19 maiores economias do mundo, mais a União Europeia e a União Africana. Reúne os líderes uma vez por ano.'],
+ ['BRICS','\\bBRICS\\b','BRICS','Grupo criado por Brasil, Rússia, Índia, China e África do Sul, depois ampliado com outros países emergentes.'],
+ ['Mercosul','\\bMercosul\\b','Mercosul','Bloco econômico da América do Sul formado por Brasil, Argentina, Paraguai, Uruguai e Bolívia, com tarifa comum para o comércio externo.'],
+ ['FMI','\\bFMI\\b','FMI','Fundo Monetário Internacional: empresta dinheiro a países em crise e acompanha a economia mundial, geralmente exigindo ajustes em troca.'],
+ ['ICMS','\\bICMS\\b','ICMS','Imposto estadual sobre mercadorias e serviços, como combustível, energia e comunicação. É a principal receita dos estados.'],
+ ['IPTU','\\bIPTU\\b','IPTU','Imposto municipal sobre imóveis urbanos, cobrado pela prefeitura todo ano.'],
+ ['Alego','\\bAlego\\b|Assembleia Legislativa de Goiás','Alego','A Assembleia Legislativa de Goiás: 41 deputados estaduais que fazem as leis do estado e fiscalizam o governador.'],
+ ['TCE','\\bTCE\\b|\\bTCM\\b|Tribunal de Contas','Tribunal de Contas','Órgão que fiscaliza como o dinheiro público é gasto. Em Goiás, o TCE olha as contas do estado e o TCM, as dos municípios.'],
+ ['Câmara Municipal','Câmara Municipal|Câmara de Goiânia','Câmara Municipal','O Legislativo da cidade: os vereadores votam as leis municipais e fiscalizam o prefeito.']
+];
+const GLO=(()=>{const L=GLOSS.map(([k,re,tit,txt],i)=>({i,tit,txt,re:new RegExp(`(^|[^\\p{L}\\p{N}])(${re})(?![\\p{L}\\p{N}])`,'iu')}));
+ /* marca no máximo 4 termos por texto, cada um uma vez só por história */
+ function mark(s,usados){let out=s,n=0;for(const g of L){if(n>=4)break;if(usados&&usados.has(g.i))continue;const m=out.match(g.re);if(!m)continue;
+   const pre=out.slice(0,m.index+m[1].length);if((pre.match(/</g)||[]).length!==(pre.match(/>/g)||[]).length)continue;
+   out=pre+`<button type="button" class="gl" data-gl="${g.i}" aria-expanded="false">${m[2]}</button>`+out.slice(m.index+m[0].length);n++;usados&&usados.add(g.i)}return out}
+ let pop=null,dono=null;
+ function fecha(){if(pop){pop.remove();pop=null}if(dono){dono.setAttribute('aria-expanded','false');dono=null}}
+ function abre(b){fecha();const g=L[+b.dataset.gl];if(!g)return;dono=b;b.setAttribute('aria-expanded','true');
+  pop=document.createElement('div');pop.className='glpop';pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Cre explica: '+g.tit);
+  pop.innerHTML=`<div class="glh"><canvas width="28" height="34" aria-hidden="true"></canvas><span class="dot">CRE EXPLICA</span><button type="button" class="glx" aria-label="Fechar">×</button></div><b>${esc(g.tit)}</b><p>${esc(g.txt)}</p>`;
+  document.body.append(pop);const c=pop.querySelector('canvas');if(typeof creMini==='function')creMini(c);
+  const r=b.getBoundingClientRect(),w=Math.min(320,innerWidth-24);pop.style.width=w+'px';
+  let x=r.left+scrollX+r.width/2-w/2;x=Math.max(12+scrollX,Math.min(x,scrollX+innerWidth-w-12));pop.style.left=x+'px';
+  const h=pop.offsetHeight;let y=r.bottom+scrollY+8;if(r.bottom+h+16>innerHeight&&r.top>h+16)y=r.top+scrollY-h-8;pop.style.top=y+'px';pop.querySelector('.glx').focus({preventScroll:true})}
+ document.addEventListener('click',e=>{const b=e.target.closest('button.gl');if(b){e.preventDefault();e.stopPropagation();if(dono===b)fecha();else abre(b);return}if(pop&&(e.target.closest('.glx')||!e.target.closest('.glpop'))){const d=dono;fecha();if(e.target.closest('.glx')&&d)d.focus()}},true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pop){const d=dono;fecha();d&&d.focus()}});
+ addEventListener('resize',fecha);
+ return {mark,fecha};
+})();
+
+/* PLACAR DA BANCADA GOIANA: como cada deputado federal de Goiás votou nas votações nominais do plenário */
+const PLACAR=(()=>{
+ let P=null,sel=0,ok=false;
+ LOOK._m={sk:'L2',hair:'curto',hc:'#3a3a40',hl:'#55555c',suit:'#22283a',tie:'#5a6a85'};
+ LOOK._f={sk:'L2',hair:'chanel',hc:'#4a3426',hl:'#6a4e3c',roupa:'blazer',suit:'#2c3550'};
+ const VOTO={'Sim':['#2e7d32','SIM'],'Não':['#c62828','NAO'],'Abstenção':['#6b7280','ABS'],'Obstrução':['#ef6c00','OBS'],'Artigo 17':['#455a64','PRES'],'':['#263238','---']};
+ const ORDEM={'Sim':0,'Não':1,'Abstenção':2,'Obstrução':3,'Artigo 17':4,'':5};
+ const ROT={'Sim':'Sim','Não':'Não','Abstenção':'Abstenção','Obstrução':'Obstrução','Artigo 17':'Presidiu a sessão','':'Não votou'};
+ const F={S:[".##","#..",".#.","..#","##."],I:["###",".#.",".#.",".#.","###"],M:["#...#","##.##","#.#.#","#...#","#...#"],N:["#..#","##.#","#.##","#..#","#..#"],A:[".#.","#.#","###","#.#","#.#"],O:[".#.","#.#","#.#","#.#",".#."],B:["##.","#.#","##.","#.#","##."],P:["##.","#.#","##.","#..","#.."],R:["##.","#.#","##.","#.#","#.#"],E:["###","#..","##.","#..","###"],'-':["...","...","###","...","..."]};
+ const largura=t=>[...t].reduce((a,c)=>a+(F[c]?F[c][0].length+1:0),0)-1;
+ const tmp=document.createElement('canvas');tmp.width=32;tmp.height=40;
+ function boneco(cv,sexo,voto){const g=cv.getContext('2d');g.clearRect(0,0,40,58);const[cor,t]=VOTO[voto]||VOTO[''];
+  const w=largura(t)+6,x=Math.round((40-w)/2),y=1;
+  g.fillStyle='#6d4c2f';g.fillRect(19,y+10,2,14);                      /* cabo da plaquinha */
+  drawLeader(tmp,sexo==='F'?'_f':'_m',false);g.drawImage(tmp,4,18);
+  g.fillStyle='#0b0b0b';g.fillRect(x-1,y-1,w+2,13);g.fillStyle=cor;g.fillRect(x,y,w,11);g.fillStyle='rgba(255,255,255,.18)';g.fillRect(x,y,w,1);
+  let cx=x+3;g.fillStyle='#ffffff';for(const ch of t){const gl=F[ch];if(!gl)continue;gl.forEach((row,j)=>[...row].forEach((c,i)=>{if(c==='#')g.fillRect(cx+i,y+4+j,1,1)}));
+   if(t==='NAO'&&ch==='A'){g.fillRect(cx,y+2,1,1);g.fillRect(cx+1,y+1,1,1);g.fillRect(cx+2,y+2,1,1)}cx+=gl[0].length+1}
+  /* mãos segurando o cabo */g.fillStyle='#d4a27c';g.fillRect(18,y+21,4,2)}
+ const dataBR=s=>{const[a,m,d]=String(s||'').split('-');return d?`${d}/${m}`:''};
+ const corta=(s,n)=>s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;
+ function render(){const box=$('placar');if(!box)return;
+  if(!P){box.innerHTML=`<p class="empty">${ok?'O placar não está disponível agora.':'Carregando o placar…'}</p>`;return}
+  const vs=P.votacoes||[];if(!vs.length){box.innerHTML='<p class="empty">Nenhuma votação nominal importante no plenário nas últimas semanas.</p>';return}
+  if(sel>=vs.length)sel=0;const v=vs[sel],pl=v.placar||{};
+  const bs=P.bancada.filter(b=>!b.fora||v.votos[String(b.id)]!==undefined).map(b=>({...b,voto:v.votos[String(b.id)]||''})).sort((a,b)=>ORDEM[a.voto]-ORDEM[b.voto]||a.nome.localeCompare(b.nome,'pt'));
+  const resumo=Object.entries(bs.reduce((o,b)=>(o[b.voto]=(o[b.voto]||0)+1,o),{})).sort((a,b)=>ORDEM[a[0]]-ORDEM[b[0]]).map(([k,n])=>`<span class="pv-n" style="--c:${VOTO[k][0]}">${n} ${esc(ROT[k].toLowerCase())}</span>`).join('');
+  const turno=v.turno?` · ${v.turno.toLowerCase()==='primeiro'?'1º':'2º'} turno`:'';
+  box.innerHTML=`<div class="pv-lista" role="group" aria-label="Escolha a votação">${vs.map((x,i)=>`<button type="button" data-pv="${i}" aria-pressed="${i===sel}"><b>${esc(x.proposicao)}</b>${x.turno?`<i>${x.turno.toLowerCase()==='primeiro'?'1º':'2º'} turno</i>`:''}<span>${esc(dataBR(x.data))}</span></button>`).join('')}</div>
+  <div class="pv-card"><div class="pv-top"><span class="pv-res dot ${v.aprovada?'ok':'no'}">${v.aprovada?'APROVADA':'REJEITADA'}</span><h4>${esc(v.proposicao)}${turno}</h4><span class="pv-data">${esc(dataBR(v.data))}${v.hora?' às '+esc(v.hora):''}</span></div>
+  ${v.ementa?`<p class="pv-em">${GLO.mark(esc(corta(v.ementa,260)),new Set())}</p>`:''}
+  <p class="pv-pl"><b>${pl['Sim']||0} a ${pl['Não']||0}</b> no plenário${pl['Abstenção']?` · ${pl['Abstenção']} abstenç${pl['Abstenção']>1?'ões':'ão'}`:''}${v.governo?` · Orientação do governo: <b>${esc(v.governo)}</b>`:''}</p>
+  <div class="pv-go"><span class="dot">GOIÁS</span>${resumo}</div>
+  <div class="pv-grid">${bs.map(b=>`<figure class="pd" title="${esc(b.nome)} (${esc(b.partido)}): ${esc(ROT[b.voto])}"><canvas width="40" height="58" data-dep="${b.id}" data-sx="${esc(b.sexo||'')}" data-v="${esc(b.voto)}" role="img" aria-label="${esc(b.nome)}, ${esc(b.partido)}: ${esc(ROT[b.voto])}"></canvas><figcaption><b>${esc(b.nome)}</b><span>${esc(b.partido)} · ${esc(ROT[b.voto])}</span></figcaption></figure>`).join('')}</div>
+  <p class="pv-nota">Votação nominal no plenário da Câmara. "Não votou" inclui ausência e quem estava presente mas não registrou voto. Bonequinhos genéricos. Fonte: ${esc(P.fonte)}, atualizado em ${esc(P.atualizado)} · <a href="${esc(v.link)}" target="_blank" rel="noopener">ver a proposta na Câmara</a></p></div>`;
+  box.querySelectorAll('canvas[data-dep]').forEach(c=>boneco(c,c.dataset.sx,c.dataset.v))}
+ document.addEventListener('click',e=>{const b=e.target.closest('button[data-pv]');if(b){sel=+b.dataset.pv;render()}});
+ const pega=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
+ pega('placar_go.json?v='+Date.now()).catch(()=>pega('https://henriquenardii.github.io/crenn/placar_go.json?v='+Date.now())).then(j=>{P=j;ok=true;render()}).catch(()=>{ok=true;render()});
+ return {render};
+})();
+
 const LIDER=(()=>{
  let L=null,fil='todos',ok=false;
  const TINT={ar:['#74acdf','#ffffff','#74acdf'],au:['#012169','#ffffff','#e4002b'],br:['#009c3b','#ffdf00','#002776'],ca:['#d52b1e','#ffffff','#d52b1e'],cn:['#de2910','#ffde00','#de2910'],
@@ -830,6 +986,7 @@ const LIDER=(()=>{
  return {render,de:c=>L?L.membros.find(m=>m.c===c)||null:null};
 })();
 function render(){
+  GLO.fecha();
   $('num').textContent='EDIÇÃO Nº '+String(D.numero).padStart(3,'0');
   $('edicao').textContent=D.edicao;
   $('atual').textContent='Atualizado em '+D.atualizado;
@@ -840,9 +997,9 @@ function render(){
   document.documentElement.classList.toggle('luto',LT);$('plantao').classList.toggle('luto',LT);$('plantaoSec').setAttribute('aria-label',LT?'Luto':'Plantão');
   const pl=tab==='plantao';const ld=tab==='lideres';$('plantaoSec').hidden=!pl;$('boardSec').hidden=pl||ld;$('leadSec').hidden=pl||ld;$('listSec').hidden=pl||ld;$('mapaSec').hidden=pl||ld||tab==='goias';$('lidSec').hidden=!ld;if(ld)LIDER.render();
   $('tick').parentNode.classList.toggle('urg',!!U&&!LT);
-  if(U)$('plantao').innerHTML=`<div class="pl-head"><span class="pl-kick dot">${LT?'CRENN DE LUTO':'<b>●</b> PLANTÃO CRENN · URGENTE'}</span><span class="pl-tag">${flags(U.paises)}<span>${esc(U.regiao)}</span></span></div>
+  const UG=new Set();if(U)$('plantao').innerHTML=`<div class="pl-head"><span class="pl-kick dot">${LT?'CRENN DE LUTO':'<b>●</b> PLANTÃO CRENN · URGENTE'}</span><span class="pl-tag">${flags(U.paises)}<span>${esc(U.regiao)}</span></span></div>
   <figure class="pl-stage" style="margin:0"><canvas id="plCanvas" width="64" height="56" role="img" aria-label="${LT?'O Cre em pixel art, de olhos fechados e com uma fita preta de luto no paletó, ao lado de uma vela acesa':'O Cre em pixel art reage à notícia urgente: arregala os olhos e abre a boca de susto'}"></canvas><figcaption class="cap"><span class="dot">${LT?'CRE DE LUTO':'CRE AO VIVO'}</span><span>${LT?'homenagem':'reação à notícia'}</span></figcaption></figure>
-  <div><h2>${esc(U.titulo)}</h2><dl><dt>O que aconteceu</dt><dd>${esc(U.aconteceu)}</dd><dt>Por que importa</dt><dd>${esc(U.importa)}</dd><dt>O que observar</dt><dd>${esc(U.observar)}</dd>${U.afeta?`<dt>Como isso te afeta</dt><dd>${esc(U.afeta)}</dd>`:''}</dl>
+  <div><h2>${esc(U.titulo)}</h2><dl><dt>O que aconteceu</dt><dd>${GLO.mark(esc(U.aconteceu),UG)}</dd><dt>Por que importa</dt><dd>${GLO.mark(esc(U.importa),UG)}</dd><dt>O que observar</dt><dd>${GLO.mark(esc(U.observar),UG)}</dd>${U.afeta?`<dt>Como isso te afeta</dt><dd>${GLO.mark(esc(U.afeta),UG)}</dd>`:''}</dl>
   ${(U.fontes||[]).length?`<div class="src">Fontes: ${U.fontes.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nome)}</a>`).join(' · ')}</div>`:''}<button type="button" class="debbtn" data-deb="${esc(U.id)}">Debater esta história</button></div>`;
   const C=cur();$('resumo').textContent=C.resumo;
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));
@@ -853,14 +1010,14 @@ function render(){
   const uh=U?`<span class="ti ${LT?'luto':'urg'}"><span class="dot">${LT?'LUTO':'URGENTE'}</span>${flags(U.paises)}<span>${esc(U.titulo)}</span></span>`:'';
   $('tick').innerHTML=uh+one+uh+one;
   $('tick').style.setProperty('--dur',Math.max(60,tk.length*9)+'s');
-  const L=hs[0];
-  if(L)$('lead').innerHTML=`<div><div class="kick dot">▲ MANCHETE ${flags(L.paises)}</div><h2>${esc(L.titulo)}</h2></div><div><p>${esc(L.aconteceu)}</p><p class="why"><b>Por que importa.</b> ${esc(L.importa)}</p><p><b>O que observar.</b> ${esc(L.observar)}</p></div>`;
+  const L=hs[0],LG=new Set();
+  if(L)$('lead').innerHTML=`<div><div class="kick dot">▲ MANCHETE ${flags(L.paises)}</div><h2>${esc(L.titulo)}</h2></div><div><p>${GLO.mark(esc(L.aconteceu),LG)}</p><p class="why"><b>Por que importa.</b> ${GLO.mark(esc(L.importa),LG)}</p><p><b>O que observar.</b> ${GLO.mark(esc(L.observar),LG)}</p></div>`;
   if(!pl&&!ld&&tab!=='goias')MAPA.update(hs);
   $('board').innerHTML=C.reg.map(r=>{const it=hs.filter(h=>h.regiao===r);
     return `<div class="col"><h4>${RF[r]}<span>${esc(r)}</span><span class="n dot">${String(it.length).padStart(2,'0')}</span></h4>${it.map(h=>`<a class="chip ${esc(h.nivel)}" href="#s-${esc(h.id)}" data-id="${esc(h.id)}"><span class="tri">${TRI[h.nivel]}</span><span>${esc(h.titulo)}</span></a>`).join('')||'<span style="font-size:14px;color:var(--mute)">Sem destaques nesta edição.</span>'}</div>`}).join('');
   $('agenda').innerHTML=C.agenda.map(a=>`<div class="ag"><span class="d dot">${esc(String(a.data).toUpperCase())}</span><span>${esc(a.item)}</span><span class="r">${esc(a.regiao)}</span></div>`).join('');
   $('dTema').innerHTML='<option value="">Toda a edição</option>'+hs.map(h=>`<option value="${esc(h.id)}">${esc(h.titulo)}</option>`).join('');
-  const Q=D.goias?.quem;$('quemSec').hidden=!(tab==='goias'&&Q);
+  const Q=D.goias?.quem;$('quemSec').hidden=!(tab==='goias'&&Q);$('placarSec').hidden=tab!=='goias';if(tab==='goias')PLACAR.render();
   if(Q)$('quem').innerHTML=Q.map(q=>`<div class="qc"><h4>${esc(q.cargo)}</h4><div class="nm">${esc(q.nome)}</div>${q.nota?`<p>${esc(q.nota)}</p>`:''}${q.lista?`<ul>${q.lista.map(x=>`<li>${esc(x.nome)} <b>${esc(x.partido)}</b></li>`).join('')}</ul>`:''}</div>`).join('');
   segs();list();
 }
