@@ -74,7 +74,22 @@ def camara():
                     break
             if prop:
                 break
-        nome_prop = f"{prop['siglaTipo']} {prop['numero']}/{prop['ano']}" if prop else (v.get("proposicaoObjeto") or "")
+        # o nome que vale é o que está escrito na votação (às vezes a proposta vem apensada a outra mais antiga)
+        m = re.search(r"(Proposta de Emenda à Constituição|Projeto de Lei Complementar|Projeto de Lei|Medida Provisória|Projeto de Decreto Legislativo)\s+n[º°o.]*\s*([\d.]+),?\s+de\s+(\d{4})", v.get("descricao") or "", re.I)
+        if m:
+            sig = {"proposta de emenda à constituição": "PEC", "projeto de lei complementar": "PLP", "projeto de lei": "PL", "medida provisória": "MPV", "projeto de decreto legislativo": "PDL"}[m[1].lower()]
+            num, ano = m[2].replace(".", ""), m[3]
+            todas = (det.get("proposicoesAfetadas") or []) + (det.get("objetosPossiveis") or [])
+            achou = next((p for p in todas if p.get("siglaTipo") == sig and str(p.get("numero")) == num and str(p.get("ano")) == ano), None)
+            if not achou:
+                lst = (get(f"{CAM}/proposicoes", siglaTipo=sig, numero=num, ano=ano) or {}).get("dados") or []
+                if lst:
+                    achou = (get(f"{CAM}/proposicoes/{lst[0]['id']}") or {}).get("dados")
+            if achou:
+                prop = achou
+            nome_prop = f"{sig} {num}/{ano}"
+        else:
+            nome_prop = f"{prop['siglaTipo']} {prop['numero']}/{prop['ano']}" if prop else (v.get("proposicaoObjeto") or "")
         ementa = (prop or {}).get("ementa") or ""
         cont = {"Sim": 0, "Não": 0, "Abstenção": 0, "Obstrução": 0}
         go = {}
