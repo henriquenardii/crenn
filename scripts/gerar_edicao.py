@@ -437,6 +437,22 @@ def email_html(ed: dict, site_url: str, compacto: int = 0) -> tuple[str, str]:
         L.append(f'<tr><td style="padding:14px 20px 4px"><a href="{_e(site)}" style="display:inline-block;'
                  f'background:{COR["amb"]};color:#1a0a00;{TXT}font-size:15px;font-weight:800;text-decoration:none;padding:12px 20px">'
                  f'Abrir a edição no site &rarr;</a></td></tr>')
+    mapa = ed.get("_mapa")
+    paises = paises_do_dia(ed)
+    if img_base and mapa and paises:
+        nomes = " &nbsp;·&nbsp; ".join(f'<span style="white-space:nowrap">{LOC[c][2]} <b style="color:{COR["amb"]}">{n}</b></span>'
+                                        for c, n in paises[:8])
+        L.append(f'<tr><td style="padding:18px 20px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+                 f'bgcolor="{COR["card"]}" style="background:{COR["card"]};border:1px solid {COR["rule"]}"><tr>'
+                 f'<td align="center" style="padding:14px 14px 4px">'
+                 f'<div style="{LED}font-size:17px;letter-spacing:1px;color:{COR["amb"]};padding-bottom:6px">MAPA DO DIA</div>'
+                 f'<a href="{_e(site)}#mapaSec"><img src="{img_base}{mapa}" width="220" height="220" '
+                 f'alt="Globo girando com os países das notícias de hoje acesos em laranja" '
+                 f'style="display:block;width:220px;height:220px;border:0;margin:0 auto"></a></td></tr>'
+                 f'<tr><td align="center" style="padding:4px 16px 14px">'
+                 f'<p style="margin:0;{TXT}font-size:14px;line-height:1.7;color:{COR["ink2"]}">{nomes}</p>'
+                 f'<p style="margin:6px 0 0;{TXT}font-size:13px"><a href="{_e(site)}#mapaSec" style="color:{COR["media"]}">Girar o globo no site</a></p>'
+                 f'</td></tr></table></td></tr>')
     if urg and urg.get("luto"):
         L.append(_luto(urg, img_base))
     elif urg:
@@ -526,6 +542,99 @@ def gerar_feed(site_url: str) -> None:
     (DOCS / "feed.xml").write_text(rss, "utf-8")
 
 
+LOC = {"br": (-10, -52, "Brasil"), "us": (39, -98, "EUA"), "mx": (23.5, -102, "México"), "co": (4.5, -74, "Colômbia"),
+       "ve": (7, -66, "Venezuela"), "ar": (-34.5, -64, "Argentina"), "uy": (-32.8, -56, "Uruguai"), "cl": (-33, -71, "Chile"),
+       "eu": (50.8, 4.4, "União Europeia"), "gb": (54, -2, "Reino Unido"), "fr": (46.5, 2.5, "França"), "de": (51, 10.5, "Alemanha"),
+       "it": (42.8, 12.5, "Itália"), "ua": (49, 31.5, "Ucrânia"), "ru": (56, 40, "Rússia"), "il": (31.6, 34.9, "Israel"),
+       "ps": (31.4, 34.3, "Palestina"), "lb": (33.9, 35.9, "Líbano"), "sy": (35, 38.5, "Síria"), "ir": (32.5, 53.7, "Irã"),
+       "qa": (25.3, 51.2, "Catar"), "cn": (35, 104, "China"), "tw": (23.7, 121, "Taiwan"), "jp": (36.5, 138.5, "Japão")}
+
+
+def paises_do_dia(ed: dict) -> list[tuple[str, int]]:
+    cont: dict[str, int] = {}
+    for h in ed.get("historias", []):
+        for c in h.get("paises", []):
+            if c in LOC:
+                cont[c] = cont.get(c, 0) + 1
+    return sorted(cont.items(), key=lambda kv: (-kv[1], kv[0]))
+
+
+def gerar_globo(ed: dict, destino: Path) -> bool:
+    """GIF do Mapa do dia: globo de LED girando, com os países das notícias acesos."""
+    import base64, math
+    from PIL import Image, ImageDraw
+    paises = paises_do_dia(ed)
+    if not paises:
+        return False
+    mb = base64.b64decode((Path(__file__).with_name("terra.b64")).read_text().strip())
+    W, H, R = 180, 90, math.pi / 180
+
+    def terra(la, lo):
+        x, y = int((lo + 180) // 2) % W, max(0, min(H - 1, int((90 - la) // 2)))
+        i = y * W + x
+        return (mb[i >> 3] >> (i & 7)) & 1
+
+    pts = []
+    la = -82.0
+    while la <= 84:
+        st = 2.5 / max(.22, math.cos(la * R))
+        lo = -180.0
+        while lo < 180:
+            if terra(la, lo):
+                pts.append((math.cos(la * R) * math.sin(lo * R), math.sin(la * R), math.cos(la * R) * math.cos(lo * R)))
+            lo += st
+        la += 2.5
+    mk = [((math.cos(LOC[c][0] * R) * math.sin(LOC[c][1] * R), math.sin(LOC[c][0] * R),
+            math.cos(LOC[c][0] * R) * math.cos(LOC[c][1] * R)), n) for c, n in paises]
+    S, r, cx, cy = 360, 160, 180, 180
+    fundo = Image.new("RGB", (S, S), (12, 33, 82))  # mesma cor do cartão do e-mail
+    d0 = ImageDraw.Draw(fundo)
+    for k in range(r, 0, -8):  # disco com leve brilho no centro
+        t = k / r
+        cor = tuple(int(a + (b - a) * (1 - t) * .7) for a, b in zip((3, 11, 31), (19, 48, 110)))
+        d0.ellipse((cx - k, cy - k, cx + k, cy + k), fill=cor)
+    d0.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(29, 54, 112), width=2)
+    quadros, N, inc = [], 24, 15 * R
+    for f in range(N):
+        a = (LOC[paises[0][0]][1] + 25 - f * (360 / N)) * R  # o 1º quadro mostra o país com mais notícias
+        im = fundo.copy()
+        dr = ImageDraw.Draw(im)
+
+        def rot(p):
+            x, y, z = p
+            x1, z1 = x * math.cos(a) - z * math.sin(a), x * math.sin(a) + z * math.cos(a)
+            return x1, y * math.cos(inc) - z1 * math.sin(inc), y * math.sin(inc) + z1 * math.cos(inc)
+
+        for p in pts:
+            x, y, z = rot(p)
+            if z <= 0:
+                continue
+            k = .25 + .75 * z
+            c = (int(19 + (127 - 19) * k), int(48 + (180 - 48) * k), int(110 + (255 - 110) * k))
+            px, py = cx + x * r, cy - y * r
+            dr.rectangle((px - 1, py - 1, px + 1, py + 1), fill=c)
+        for i, (p, n) in enumerate(mk):
+            x, y, z = rot(p)
+            if z < -.02:
+                continue
+            px, py, rr = cx + x * r, cy - y * r, 3.5 + 2.2 * math.sqrt(n)
+            fase = ((f / N) * 3 + i * .37) % 1
+            rg = rr * (1 + fase * 1.8)
+            ca = tuple(int(c1 * (1 - fase) + c2 * fase) for c1, c2 in zip((255, 138, 31), (19, 48, 110)))
+            dr.ellipse((px - rg, py - rg, px + rg, py + rg), outline=ca, width=2)
+            dr.rectangle((px - rr / 2, py - rr / 2, px + rr / 2, py + rr / 2), fill=(255, 194, 74) if i == 0 else (255, 138, 31))
+        quadros.append(im)
+    amostra = Image.new("RGB", (S * 2, S))
+    amostra.paste(quadros[0], (0, 0)); amostra.paste(quadros[N // 2], (S, 0))
+    ImageDraw.Draw(amostra).rectangle((0, 0, 40, 20), fill=(255, 138, 31))
+    ImageDraw.Draw(amostra).rectangle((40, 0, 80, 20), fill=(255, 194, 74))
+    pal = amostra.quantize(colors=40, method=Image.Quantize.MEDIANCUT)
+    q = [im.quantize(palette=pal, dither=Image.Dither.NONE) for im in quadros]
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    q[0].save(destino, save_all=True, append_images=q[1:], duration=130, loop=0, optimize=True, disposal=1)
+    return True
+
+
 def gerar_indice_arquivo() -> None:
     """docs/edicoes/index.json: a lista das edições guardadas, para a página de arquivo."""
     itens = []
@@ -553,6 +662,15 @@ def gravar_site(ed: dict, quando: dt.datetime) -> None:
     (DOCS / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), "utf-8")
     gerar_feed(cfg["site_url"])
     gerar_indice_arquivo()
+    nome = f"mapa-{quando:%Y-%m-%d}.gif"
+    try:
+        if gerar_globo(ed, DOCS / "email" / nome):
+            log(f"mapa do dia gerado: {nome}")
+            antigos = sorted((DOCS / "email").glob("mapa-????-??-??.gif"))[:-30]
+            for a in antigos:
+                a.unlink()
+    except Exception as erro:  # o mapa é enfeite: se falhar, a edição sai sem ele
+        log(f"não consegui gerar o mapa do dia: {erro}")
     log(f"site atualizado: edição nº {ed['numero']}")
 
 
@@ -719,13 +837,18 @@ def main() -> int:
         if not anterior:
             log("não há docs/edition.json para publicar")
             return 1
+        etapa = os.environ.get("ETAPA", "tudo").strip() or "tudo"
         ed = normalizar_edicao(anterior, quando)
         hoje = f"{quando.day} de {MESES[quando.month - 1]}"
-        if hoje not in ed["edicao"]:
-            log(f"a edição em docs/edition.json não é de hoje ({ed['edicao']}): só atualizo o site")
+        if etapa in ("site", "tudo"):
             gravar_site(ed, quando)
+        if hoje not in ed["edicao"]:
+            log(f"a edição em docs/edition.json não é de hoje ({ed['edicao']}): não mando e-mail")
             return 0
-        gravar_site(ed, quando)
+        if etapa == "site":
+            return 0
+        if (DOCS / "email" / f"mapa-{quando:%Y-%m-%d}.gif").exists():
+            ed["_mapa"] = f"mapa-{quando:%Y-%m-%d}.gif"
         ja_foi = ULTIMO_ENVIO.exists() and ULTIMO_ENVIO.read_text().strip() == f"{quando:%Y-%m-%d}"
         if modo == "publicar" and not ja_foi:
             enviar_email(ed, "normal")
