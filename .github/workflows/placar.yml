@@ -1,0 +1,71 @@
+name: Placar da bancada goiana
+
+on:
+  schedule:
+    - cron: "7 9 * * *"     # 06:07 em Brasília, antes da edição da manhã
+    - cron: "17 15 * * *"   # 12:17 em Brasília
+  workflow_dispatch:
+    inputs:
+      debug:
+        description: "Mostrar detalhes no log"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: crenn-placar
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      mudou: ${{ steps.commit.outputs.mudou }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar votações
+        run: python scripts/placar_goias.py 45 ${{ inputs.debug && '--debug' || '' }}
+      - id: commit
+        name: Salvar
+        run: |
+          if git diff --quiet -- docs/placar_go.json && git ls-files --error-unmatch docs/placar_go.json >/dev/null 2>&1; then
+            echo "mudou=nao" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "CreNN (robô)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/placar_go.json
+          git commit -m "Placar da bancada goiana"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          echo "mudou=sim" >> "$GITHUB_OUTPUT"
+
+  montar:
+    needs: atualizar
+    if: needs.atualizar.outputs.mudou == 'sim'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  publicar:
+    needs: montar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
