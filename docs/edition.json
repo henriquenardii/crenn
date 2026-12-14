@@ -1,36 +1,10 @@
 {
  "saudacao": "Bom dia",
- "edicao": "Domingo, 13 de dezembro de 2026",
- "atualizado": "13 dez 2026, 06h17 (Brasília)",
- "numero": 14,
- "resumo": "Lula embarca hoje para a cúpula do G20 em Miami, que começa amanhã, deixando o novo ministério em aberto: só Luiz Carlos Trabuco e Geraldo Alckmin estão confirmados. Na Europa, a Sérvia começa hoje três dias de luto pelas 11 vítimas da explosão numa fábrica de explosivos, e a Bélgica amanhece com governo provisório. Em Israel, a noite teve 30 presos num protesto contra o governo de Gadi Eisenkot, e Netanyahu disse que a oposição está \"só começando\".",
+ "edicao": "Segunda-feira, 14 de dezembro de 2026",
+ "atualizado": "14 dez 2026, 06h35 (Brasília)",
+ "numero": 16,
+ "resumo": "O STF retoma hoje o julgamento das regras de transição do fim da escala 6x1, que começa a valer na quarta, e a cúpula do G20 abre em Miami com Lula, que se reúne com Xi Jinping e não tem encontro marcado com Trump. Durante a noite, a Guarda Revolucionária do Irã disse ter atacado com mísseis e drones um centro de controle de drones americanos numa base no Kuwait, que condenou a ofensiva, e mais um petroleiro foi atingido perto de Ormuz. Em Brasília, o Congresso abre a última semana de votações do ano com a LDO amanhã e o Orçamento de 2027 até quinta.",
  "historias": [
-  {
-   "id": "lula-adia-ministros",
-   "nivel": "alta",
-   "regiao": "Brasil",
-   "paises": [
-    "br"
-   ],
-   "titulo": "Lula embarca hoje ao G20 com ministério em aberto e promete reforma política",
-   "aconteceu": "Lula viaja neste domingo (13) para Miami e só volta na madrugada de quarta (16); até o embarque, apenas Luiz Carlos Trabuco (Fazenda) e Geraldo Alckmin (Segurança Pública) estavam confirmados no ministério do quarto mandato. Segundo a CNN Brasil, citada pela TV Sim, Gilberto Kassab (Cidades) e Domingos Neto (Agricultura), ambos do PSD, foram convidados, mas sem anúncio oficial. Na live de sábado (12), Lula disse que não queria anunciar nomes e viajar logo em seguida, e prometeu mandar ao Congresso na segunda (14) um projeto de reforma política, cujo conteúdo não detalhou.",
-   "importa": "Lula condicionou a entrada dos partidos à entrega de votos das bancadas e também defendeu uma reforma do Judiciário, sem dizer se já há proposta. A escolha de Trabuco dividiu os aliados: o presidente do PL, Valdemar Costa Neto, elogiou as indicações, enquanto o vice-líder do governo no Congresso, Lindbergh Farias (PT-RJ), criticou a ida de um banqueiro para a Fazenda.",
-   "observar": "O envio dos projetos de reforma política e de limite aos supersalários na segunda e a retomada das conversas com o Centrão depois do dia 16.",
-   "fontes": [
-    {
-     "nome": "TV Sim",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/13/lula-embarca-g20-deixa-trabuco-alckmin-confirmados"
-    },
-    {
-     "nome": "VG Notícias",
-     "url": "https://www.vgnoticias.com.br/politica/lula-promete-projeto-de-reforma-politica-para-segunda-feira-e-defende-reforma-no-judiciario/156371"
-    },
-    {
-     "nome": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-anunciara-ministros-apos-voltar-de-viagem-aos-eua"
-    }
-   ]
-  },
   {
    "id": "escala-6x1-stf",
    "nivel": "alta",
@@ -38,99 +12,144 @@
    "paises": [
     "br"
    ],
-   "titulo": "Fim da 6x1: STF retoma amanhã o julgamento; PGR quer adiar, governo defende a data",
-   "aconteceu": "O plenário virtual do STF retoma na segunda (14), às 9h, e vota até terça (15) à noite a ação da CNI contra as regras de transição da redução da jornada, que começa a valer na quarta (16). O procurador-geral, Paulo Gonet, pediu na sexta (11) que a primeira etapa seja adiada, sem sugerir nova data, por considerar dois meses insuficientes para as empresas se adaptarem. No sábado (12), a Advocacia-Geral da União levou ao tribunal a posição de Lula pela rejeição da ação e pela manutenção do calendário.",
-   "importa": "A emenda constitucional reduz a jornada máxima de 44 para 42 horas semanais a partir de quarta, com duas folgas remuneradas, e para 40 horas em dezembro de 2027. O relator, Flávio Dino, já negou o adiamento pedido por CNC e CNI e criou regras de transição, como permitir as 42 horas em cinco dias para empresas sem acordo coletivo até o dia 15; o placar estava em 4 a 0 a favor dele.",
-   "observar": "O resultado do plenário virtual até terça e se o STF muda as regras de transição a poucas horas de a mudança começar a valer.",
+   "titulo": "Fim da 6x1: STF retoma hoje julgamento; liminar de Dino tem 4 votos e precisa de 6",
+   "aconteceu": "O Supremo volta a julgar hoje, no plenário virtual, as quatro ações sobre a transição para o fim da escala 6x1, numa sessão extraordinária marcada pelo presidente Edson Fachin; os ministros têm até as 23h59 de terça (15) para votar. O relator, Flávio Dino, deu uma liminar que permite jornada de até 8h24 por dia em cinco dias, com os 24 minutos além da oitava hora pagos sem adicional de hora extra, quando patrões e empregados não fecharem acordo coletivo até terça. Moraes, Cármen Lúcia, Gilmar Mendes e Dino já votaram para manter a liminar; são necessários seis votos para formar maioria. O julgamento tinha começado em novembro e foi levado ao plenário físico por um pedido de destaque de Luiz Fux.",
+   "importa": "A emenda constitucional prevê que a jornada máxima caia para 42 horas semanais, com duas folgas, já na quarta (16). O procurador-geral Paulo Gonet defende adiar essa primeira etapa por decreto, por considerar curto o prazo de dois meses, mantendo as 40 horas para dezembro de 2027. Empresas pedem mais tempo para se adaptar; centrais sindicais querem a mudança na data prevista.",
+   "observar": "Se a liminar alcança seis votos até terça à noite ou se algum ministro pede vista ou destaque, o que deixaria a transição sem definição do plenário na véspera.",
    "fontes": [
     {
-     "nome": "Diário do Pará",
-     "url": "https://diariodopara.com.br/noticias/brasil/pgr-defende-adiar-primeira-etapa-do-fim-da-escala-6x1-em-manifestacao-ao-stf/"
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-retoma-julgamento-sobre-fim-da-escala-6x1-nesta-segunda-14"
     },
     {
-     "nome": "A Gazeta de Dourados",
-     "url": "https://www.agazetadedourados.com.br/noticias/politica/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2/12/12/2026/"
+     "nome": "Conjur",
+     "url": "https://conjur.com.br/2026-dez-11/fachin-marca-sessao-extraordinaria-do-stf-para-julgar-fim-da-escala-6x1/"
+    }
+   ]
+  },
+  {
+   "id": "lula-g20-ministerio",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br",
+    "us"
+   ],
+   "titulo": "Lula abre agenda no G20 com Xi, Sheinbaum e Carney; Trump fica fora da lista",
+   "aconteceu": "Lula chegou a Miami no domingo e participa hoje e amanhã da cúpula do G20 no resort Trump National Doral. Estão previstas uma reunião bilateral com o presidente chinês, Xi Jinping, e uma conversa a três, inédita, com a mexicana Claudia Sheinbaum e o canadense Mark Carney; segundo a TV Sim Brasil, Lula recebeu dez pedidos de bilateral, nenhum dos EUA, e não há encontro marcado com Donald Trump. No discurso, ele pretende cobrar o fim das guerras no Oriente Médio e na Ucrânia. Antes de embarcar, adiou para depois da viagem o anúncio do ministério do quarto mandato.",
+   "importa": "O Brasil é o único país que trava o texto do G20 sobre energia e se opõe a propostas americanas de energia e comércio. Ao mesmo tempo, os EUA propuseram tarifa adicional de 10% sobre aviões, o que atinge a Embraer, e aumentaram a tarifa sobre o açúcar fora da cota.",
+   "observar": "O tom do discurso de Lula, um eventual encontro de corredor com Trump e se a cúpula termina com declaração final. O Brasil tem até 30 de dezembro para contestar a tarifa sobre aviões.",
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/14/lula-reune-xi-jinping-evita-trump-g20-miami"
     },
     {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/master-e-escala-5-x-2-stf-se-prepara-para-semana-decisiva-antes-de-recesso"
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/lula-ja-esta-em-miami-para-encontro-do-g20"
+    }
+   ]
+  },
+  {
+   "id": "g20-miami",
+   "nivel": "alta",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us",
+    "cn",
+    "ru"
+   ],
+   "titulo": "G20 começa hoje em Doral, com Putin por vídeo, Lavrov presente e Ucrânia de fora",
+   "aconteceu": "A 21ª cúpula do G20 começa hoje e vai até terça no resort de Trump em Doral, na Flórida, com sessões sobre crescimento, desregulamentação, energia e novas tecnologias e um jantar em Mar-a-Lago à noite. Trump disse que Vladimir Putin participará por vídeo, citando \"complexidades\"; Moscou não confirmou, e o chanceler Serguei Lavrov irá pessoalmente. A Ucrânia não foi convidada, e o príncipe herdeiro saudita, Mohammed bin Salman, cancelou a viagem por causa de ataques dos houthis, segundo a Al Jazeera.",
+   "importa": "É a primeira cúpula sob presidência americana desde a volta de Trump, que chega enfraquecido pela derrota nas eleições de meio de mandato e com a guerra contra o Irã ao fundo. A Casa Branca não espera anúncios no jantar com Xi Jinping na terça, mas uma prorrogação da trégua comercial é possível; um acordo comercial com o Vietnã deve ser assinado.",
+   "observar": "A participação de Putin, o encontro Trump–Xi e se haverá declaração final conjunta.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    },
+    {
+     "nome": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+    }
+   ]
+  },
+  {
+   "id": "ira-kuwait-ormuz",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ir",
+    "us"
+   ],
+   "titulo": "Irã diz ter atacado centro de drones dos EUA no Kuwait; petroleiro é atingido perto de Ormuz",
+   "aconteceu": "A Guarda Revolucionária do Irã afirmou ter lançado na madrugada desta segunda ataques com mísseis e drones contra um centro de comando de drones americanos na base aérea de Ali Al Salem, no Kuwait, em retaliação a um ataque dos EUA e de Israel a uma torre de comunicações na ilha iraniana de Hengam. As Forças Armadas do Kuwait disseram que a defesa aérea respondeu a ameaças de drones, e a chancelaria kuwaitiana condenou a ofensiva como violação da soberania; não há relato de vítimas nem de danos confirmados. Também nesta madrugada, um projétil não identificado atingiu um petroleiro a cerca de 11 milhas náuticas de Limah, em Omã, segundo a agência marítima britânica UKMTO, o quinto ataque a navios na região neste mês.",
+   "importa": "O Irã diz que cinco petroleiros bateram em minas desde domingo, mas o Comando Central dos EUA nega que algum navio tenha sido atingido por minas nas rotas internacionais. Um ataque iraniano a uma base no Kuwait amplia o risco de a guerra se espalhar pelo Golfo e pressiona o preço do petróleo, no dia em que começa o G20.",
+   "observar": "Uma eventual resposta americana; segundo o Axios, citado pela IBTimes, Trump avalia novos ataques, embora diga que o foco é a paz. Também vale observar o tráfego de navios em Ormuz.",
+   "fontes": [
+    {
+     "nome": "Xinhua",
+     "url": "https://english.news.cn/20261214/26f4eeca7edb405298062023fa578322/c.html"
+    },
+    {
+     "nome": "IBTimes",
+     "url": "https://www.ibtimes.com.au/tanker-fire-projectile-strike-strait-hormuz-tensions-1880452"
+    },
+    {
+     "nome": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+    }
+   ]
+  },
+  {
+   "id": "israel-inquerito-7out",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "il",
+    "ps"
+   ],
+   "titulo": "Israel: Eisenkot leva hoje ao gabinete a comissão de inquérito sobre o 7 de outubro",
+   "aconteceu": "O novo primeiro-ministro de Israel, Gadi Eisenkot, que assumiu na quinta depois de o Parlamento aprovar seu governo por 58 a 50 e encerrar a era Netanyahu, vai pedir hoje ao gabinete a criação de uma comissão estatal de inquérito sobre as falhas em torno do ataque do Hamas de outubro de 2023. Segundo a Anadolu, Trump deve recebê-lo em Mar-a-Lago na semana de 20 de dezembro, em data não divulgada. Turquia e outros sete países condenaram o mais recente bombardeio israelense em Gaza, que deixou vítimas civis.",
+   "importa": "Uma comissão estatal, com poderes amplos, era uma cobrança antiga de famílias de vítimas e da oposição e foi evitada pelo governo anterior. O resultado pode atingir chefes militares e políticos da época, inclusive Netanyahu.",
+   "observar": "A votação no gabinete, a escolha dos integrantes da comissão e a viagem de Eisenkot aos EUA.",
+   "fontes": [
+    {
+     "nome": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+    },
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/"
     }
    ]
   },
   {
    "id": "servia-explosao",
-   "nivel": "alta",
+   "nivel": "media",
    "regiao": "EUA e Europa",
    "paises": [],
-   "titulo": "Sérvia começa três dias de luto após explosão que matou 11 numa fábrica de explosivos",
-   "aconteceu": "A Sérvia começa neste domingo (13) três dias de luto nacional pelas vítimas das explosões de sábado (12) no complexo da Prva Iskra, em Baric, a sudoeste de Belgrado. Segundo a ABC australiana e a CBS, são 11 mortos, entre eles um bombeiro, e mais de 1.700 pessoas buscaram atendimento médico; a TV estatal chinesa informou que 14 chineses estão hospitalizados. O presidente interino, Aleksandar Cupic, convocou para hoje o Conselho de Segurança Nacional, com ministros e chefes do Exército e dos serviços de inteligência.",
-   "importa": "A causa não foi esclarecida: o diretor da fábrica diz que a primeira explosão ocorreu na área de secagem de explosivos e causou uma reação em cadeia, e o ministro da Defesa, Bratislav Gasic, que está de saída, não descarta sabotagem. Cupic pediu que não se especule. O chefe da Defesa Civil diz que o ar está seguro, mas a água da torneira não, e um parlamentar alertou que a água usada no combate ao fogo escorreu para o rio Sava.",
-   "observar": "A reunião do Conselho de Segurança Nacional, a análise da água do Sava e a atualização do número de vítimas.",
+   "titulo": "Sérvia: mortos em explosão de fábrica sobem para pelo menos 13; sabotagem não é descartada",
+   "aconteceu": "A Sérvia começou neste domingo (13) três dias de luto pelas vítimas das explosões de sábado no complexo estatal de explosivos Prva Iskra, em Baric, a sudoeste de Belgrado. As equipes de resgate acharam mais dois corpos em casas perto da fábrica e o número de mortos chegou a 13, segundo a Al Jazeera; o Irish Times, em versão atualizada, já fala em 14. Mais de 1.770 pessoas receberam atendimento e milhares tiveram de deixar suas casas.",
+   "importa": "A causa ainda é desconhecida: o ministro da Defesa interino, Bratislav Gasic, diz que não descarta sabotagem, e a promotoria de crime organizado investiga o caso. O presidente interino, Aleksandar Cupic, convocou o Conselho de Segurança Nacional e pediu que a população evite especulações; a Al Jazeera lembra que sabotagens recentes na Europa foram atribuídas a operações híbridas russas.",
+   "observar": "As conclusões do Conselho de Segurança Nacional e da investigação, o número final de vítimas e a qualidade da água na região.",
    "fontes": [
-    {
-     "nome": "ABC News (Austrália)",
-     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680"
-    },
-    {
-     "nome": "CBS News",
-     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
-    },
     {
      "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    },
+    {
+     "nome": "Irish Times",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/13/serbia-begins-three-days-of-national-mourning-following-factory-blast-that-killed-11-people/"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
     }
    ]
   },
   {
-   "id": "belgica-renuncia",
-   "nivel": "alta",
-   "regiao": "EUA e Europa",
-   "paises": [
-    "eu"
-   ],
-   "titulo": "Bélgica amanhece com governo provisório após rei aceitar a renúncia de De Wever",
-   "aconteceu": "O rei Philippe aceitou neste sábado (12) a renúncia do primeiro-ministro Bart De Wever e pediu que o gabinete continue em caráter provisório, segundo o palácio, citado pela Euronews. De Wever já tinha oferecido a renúncia em novembro, mas o rei recusou e deu prazo até o fim do ano para um acordo. Os cinco partidos da coalizão não chegaram a um entendimento sobre como cortar 10 bilhões de euros do déficit até 2029.",
-   "importa": "A Comissão Europeia projeta a dívida belga em 110% do PIB neste ano, entre as maiores da UE, ao lado de França e Itália. Não está claro se haverá nova coalizão ou eleição antecipada; De Wever levou sete meses para formar o governo atual, e a crise atinge o país que sedia as instituições europeias.",
-   "observar": "Se haverá tentativa de nova coalizão ou eleição antecipada, e a cúpula de líderes da UE de 17 e 18 de dezembro, em Bruxelas.",
-   "fontes": [
-    {
-     "nome": "Euronews",
-     "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
-    },
-    {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
-    }
-   ]
-  },
-  {
-   "id": "israel-atos-eisenkot",
-   "nivel": "alta",
-   "regiao": "Conflitos e geopolítica",
-   "paises": [
-    "il"
-   ],
-   "titulo": "Israel: 30 presos em ato contra Eisenkot; Netanyahu diz que está \"só começando\"",
-   "aconteceu": "Dezenas de milhares de pessoas foram a atos rivais em Tel Aviv no sábado (12), a favor e contra o governo de Gadi Eisenkot, empossado no dia 10. Algumas centenas de manifestantes de direita bloquearam a rodovia Ayalon por cerca de cinco horas; a polícia prendeu 30 pessoas e cinco policiais ficaram feridos, um deles atingido por uma pedra, segundo o Times of Israel. Ao mesmo tempo, milhares fizeram um ato de apoio ao governo na Praça dos Reféns.",
-   "importa": "Netanyahu, agora na oposição, convocou o protesto em vídeo e depois disse ter orgulho dele, afirmando que \"estamos só começando\". Os manifestantes criticam a dependência do governo em relação a partidos árabes; o ministro Yair Golan disse que gritos como \"morte aos árabes\" são uma linha vermelha. A coalizão de Eisenkot é minoritária.",
-   "observar": "A comissão estatal de inquérito sobre o 7 de outubro, que deve começar nos próximos dias, e as primeiras decisões do governo sobre Gaza e o Irã.",
-   "fontes": [
-    {
-     "nome": "Times of Israel",
-     "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-    },
-    {
-     "nome": "ABC News (Austrália)",
-     "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256"
-    },
-    {
-     "nome": "Jerusalem Post",
-     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951"
-    }
-   ]
-  },
-  {
-   "id": "ucrania-onibus-tregua",
+   "id": "ucrania-g20",
    "nivel": "media",
    "regiao": "Conflitos e geopolítica",
    "paises": [
@@ -138,44 +157,36 @@
     "ru",
     "us"
    ],
-   "titulo": "Ucrânia: carro-bomba matou general em Kiev; Zelensky convida Trump ao país",
-   "aconteceu": "O carro-bomba que explodiu em Kiev na sexta (11) matou o general de brigada Serhii Sirchenko e outras três pessoas; segundo Zelensky, o suspeito é um militar da reserva com ligações com a Rússia, levado para lá via Belarus. O total de mortos nos ataques russos a um ônibus e uma van em Zaporíjia chegou a 27, entre eles uma criança, com 50 feridos. Zelensky renovou o convite para Trump visitar a Ucrânia e apoiou as tréguas de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro; uma pausa de 24 a 26 de dezembro está em discussão.",
-   "importa": "Zelensky confirmou a troca de 1.702 prisioneiros de cada lado, que o assessor de Putin Yuri Ushakov diz que ocorre em 15 e 16 de dezembro e seria a maior da guerra. Ele disse que o serviço de segurança ucraniano tem o direito de responder ao atentado em Kiev, o que pode tensionar as conversas sobre as tréguas.",
-   "observar": "A troca de prisioneiros nesta semana e as conversas sobre a Ucrânia no G20, que não terá Putin nem Zelensky.",
+   "titulo": "Zelensky pede que aliados não reabilitem a Rússia; Trump cobra acordo de Kiev",
+   "aconteceu": "Zelensky pediu neste domingo (13) que os parceiros da Ucrânia não recebam a Rússia de volta no cenário internacional enquanto Moscou ataca a rede de energia; segundo ele, ataques da noite danificaram infraestrutura em Zaporíjia, Chernihiv, Mykolaiv, Dnipro, Chernivtsi e Ternopil, e a Rússia lançou na última semana cerca de 1.740 drones, quase 1.500 bombas aéreas e mais de 80 mísseis. Trump disse ter dito a Zelensky que a Ucrânia precisa fechar um acordo com Moscou, e o Kremlin confirmou que Putin participa do G20 por vídeo.",
+   "importa": "O apelo é dirigido aos líderes reunidos em Miami, onde a Rússia estará representada por Lavrov e Putin falará por vídeo, sem a presença de Zelensky. Os dois lados aceitaram tréguas de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, e uma pausa de 24 a 26 de dezembro está em discussão; Zelensky também pediu aos aliados mais mísseis antibalísticos.",
+   "observar": "A troca de 1.702 prisioneiros de cada lado, prevista para 15 e 16 de dezembro, que seria a maior da guerra, e o que for dito sobre a Ucrânia no G20.",
    "fontes": [
     {
-     "nome": "Korea Times (AP)",
-     "url": "https://www.koreatimes.co.kr/world/20261213/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set"
+     "nome": "ABC News (AP)",
+     "url": "https://abcnews.com/International/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138883749"
     },
     {
-     "nome": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+     "nome": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/13/russia-ukraine-putin-trump-zelenskyy-g20/18fc7258-f6ea-11f1-bec4-04625276562d_story.html"
     }
    ]
   },
   {
-   "id": "pec-ajuste-promulgada",
+   "id": "congresso-ultima-semana",
    "nivel": "media",
    "regiao": "Brasil",
    "paises": [
     "br"
    ],
-   "titulo": "PEC do ajuste em vigor: Lula agradece ao Congresso; taxa sobre big techs aguarda sanção",
-   "aconteceu": "Promulgada na noite de sexta (11), depois de passar na Câmara por 362 votos a 121 no segundo turno, a emenda do ajuste fiscal já está em vigor. Lula, que não foi à cerimônia de promulgação, agradeceu na live deste sábado a Hugo Motta e Davi Alcolumbre pelo apoio e disse que as medidas reorganizam as contas públicas e ampliam a capacidade de investimento, sem cortar benefícios sociais. Como os deputados só retiraram trechos, entre eles a trava aos repasses do FPE, do FPM e do Fundeb, o texto não voltou ao Senado.",
-   "importa": "A emenda cria gatilhos automáticos de contenção de gastos quando a dívida cresce em relação ao PIB, limita a alta das despesas do arcabouço a 1,8% acima da inflação, corta 30% do custeio administrativo, 10% das emendas parlamentares e 20% das renúncias fiscais, com exceções como o Simples e a Zona Franca. Moretti calcula que as mudanças do Congresso reduziram em cerca de R$ 8 bilhões a economia prevista para 2027, que era de R$ 78,4 bilhões. O projeto que taxa big techs e bancos, aprovado na véspera, aguarda a sanção de Lula.",
-   "observar": "A sanção ou os vetos de Lula ao projeto que taxa big techs e bancos e a regulamentação das novas regras no Orçamento de 2027, que o Congresso quer votar no dia 17.",
+   "titulo": "Congresso vota LDO amanhã e Orçamento até quinta; Motta decide sobre maioridade penal",
+   "aconteceu": "Começa hoje a última semana de votações do ano. A sessão do Congresso de terça (15), às 10h, analisa a LDO de 2027, relatada por Eduardo Gomes (PL-TO), que fixa meta de superávit de R$ 73,22 bilhões (0,5% do PIB), e 28 vetos presidenciais. A Comissão Mista de Orçamento vota na quarta o relatório do Orçamento, de Eduardo Braga (MDB-AM), que precisa acomodar até R$ 57,5 bilhões em emendas, e a votação em plenário está prevista para quinta. Na terça, Hugo Motta decide com os líderes se leva ao plenário a PEC que reduz a maioridade penal de 18 para 16 anos.",
+   "importa": "Sem a LDO não há recesso, e o Orçamento define o espaço para emendas depois da PEC do ajuste. A PEC da maioridade passou na comissão especial por 22 a 7; o relator, Mendonça Filho, prevê aprovação ampla, enquanto PT, PSOL e PCdoB são contra, e Lula disse apoiar a redução só para crimes hediondos.",
+   "observar": "A reunião de líderes de terça e o quórum de 308 votos, em dois turnos, que a PEC precisa na Câmara; Alcolumbre condiciona a votação no Senado à aprovação dos deputados.",
    "fontes": [
     {
-     "nome": "Brasil de Fato",
-     "url": "https://www.brasildefato.com.br/2026/12/11/camara-aprova-em-segundo-turno-pec-do-ajuste-fiscal/"
-    },
-    {
-     "nome": "Revista Oeste",
-     "url": "https://revistaoeste.com/politica/sem-lula-alcolumbre-promulga-a-pec-do-ajuste-fiscal-do-governo/"
-    },
-    {
-     "nome": "ISTOÉ",
-     "url": "https://istoe.com.br/lula-live-janones-ministerios-novo-governo-2027"
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/13/congresso-vota-orcamento-de-2027-na-ultima-semana-do-ano-e-motta-decide-se-pauta-maioridade-penal"
     }
    ]
   },
@@ -186,76 +197,44 @@
    "paises": [
     "br"
    ],
-   "titulo": "Caso Master: PGR analisa relatórios sobre ministros; STF discute delegados em gabinetes",
-   "aconteceu": "O presidente do STF, Edson Fachin, encaminhou à Procuradoria-Geral da República os relatórios complementares da Polícia Federal que apontam possíveis irregularidades envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques na relação com o Banco Master. Segundo o Times Brasil, a PGR tem dez dias para se manifestar. Sobre André Mendonça, a PF disse não ter encontrado fatos com relevância criminal, e Fachin devolveu a ele a relatoria da investigação sobre o banco, mantendo na Presidência a parte que trata dos ministros, segundo o JOTA.",
-   "importa": "Indício não é prova de crime: cabe ao procurador-geral, Paulo Gonet, pedir arquivamento, novas diligências ou abertura de inquérito, que contra ministros ainda depende do plenário do Supremo. Até agora, Moraes, Toffoli e Nunes Marques não se manifestaram sobre os relatórios. O caso aumenta a pressão sobre o tribunal e expõe a disputa interna na PF sobre a primeira versão dos documentos.",
-   "observar": "O parecer da PGR nos próximos dias e a sessão administrativa de segunda (14), proposta por Gilmar Mendes, que decide se delegados da PF podem trabalhar em gabinetes de ministros; segundo o Metrópoles, também está pendente a prisão preventiva de Augusto Lima, ex-sócio de Daniel Vorcaro.",
+   "titulo": "Caso Master: senador vê acordo entre Poderes; PGR analisa relatórios sobre ministros",
+   "aconteceu": "O senador Alessandro Vieira disse em entrevista ao Estadão, publicada neste domingo (13), que há uma articulação em setores dos Três Poderes para evitar punições no caso Banco Master, nas fraudes do INSS e no desvio de emendas, e acusou o diretor-geral da PF, Andrei Rodrigues, de interferir na reformulação dos relatórios sobre ministros do STF. Esses relatórios complementares, que apontam possíveis irregularidades envolvendo Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, estão com a Procuradoria-Geral da República, que tem dez dias para se manifestar.",
+   "importa": "As acusações de Vieira não foram comprovadas, e indício não é prova de crime: cabe ao procurador-geral, Paulo Gonet, pedir arquivamento, novas diligências ou abertura de inquérito. Segundo o Brasil 247, o STF não tem sessão marcada sobre o caso, mas pode retomá-lo antes do recesso, porque termina nesta semana o prazo do pedido de vista de Flávio Dino sobre pedidos de investigação contra Moraes e André Mendonça. Vieira diz ainda que a CPI do Master, que já reuniu as assinaturas, está travada.",
+   "observar": "O parecer da PGR, a proposta de Gilmar Mendes que proíbe policiais e militares em gabinetes de ministros e a eleição para a presidência do Senado, em 1º de fevereiro, que Vieira vê como decisiva para uma CPI.",
    "fontes": [
+    {
+     "nome": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4374056/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicao-no-stf-no-caso-master"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/poder/stf-define-escala-5x2-e-analisa-desdobramentos-do-caso-master-nesta-semana/"
+    },
     {
      "nome": "Times Brasil",
      "url": "https://timesbrasil.com.br/brasil/caso-master-fachin-encaminha-a-pgr-investigacao-da-pf-sobre-moraes-toffoli-e-nunes-marques"
-    },
-    {
-     "nome": "JOTA",
-     "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia"
-    },
-    {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/master-e-escala-5-x-2-stf-se-prepara-para-semana-decisiva-antes-de-recesso"
     }
    ]
   },
   {
-   "id": "milwaukee-mesquita",
+   "id": "belgica-provisorio",
    "nivel": "media",
    "regiao": "EUA e Europa",
    "paises": [
-    "us"
+    "eu"
    ],
-   "titulo": "Ataque a mesquita em Milwaukee mata um; atirador de 19 anos deixou texto racista",
-   "aconteceu": "Um jovem de 19 anos abriu fogo na tarde de sexta (11) em frente ao Islamic Dawah Center, mesquita no norte de Milwaukee, no estado americano de Wisconsin, e matou David Alston, voluntário da comunidade, além de ferir outra pessoa. Uma pessoa armada que estava no local atirou no agressor, que morreu no hospital. A polícia encontrou armas, munição e um colete balístico com uma suástica, e o chefe de polícia, Jeffrey Norman, classificou o caso como ataque direcionado à comunidade muçulmana.",
-   "importa": "Um documento atribuído ao atirador, obtido pela AP, traz queixas raciais sobre mudança demográfica e diz que o ataque foi planejado por meses e seria transmitido ao vivo; um vídeo em primeira pessoa apareceu na plataforma Kick. O FBI participa da investigação.",
-   "observar": "O avanço da investigação sobre como o atirador se armou e a reação das plataformas que exibiram o vídeo.",
+   "titulo": "Bélgica sob governo provisório; eleição no início de 2027 é a saída mais provável",
+   "aconteceu": "Depois de o rei Philippe aceitar no sábado (12) a renúncia de Bart De Wever, o gabinete segue em caráter provisório, com orçamentos temporários, até haver um sucessor. A coalizão de cinco partidos não chegou a acordo sobre como cortar 10 bilhões de euros do déficit até 2029, e o Brussels Times aponta o Vooruit e o MR como centro do impasse.",
+   "importa": "As alternativas são frágeis: o socialista Paul Magnette descartou levar o PS ao governo, e trocar o Vooruit pelo Anders daria uma maioria apertada, com um partido que até agora não quis entrar na coalizão. Por isso, o Brussels Times vê eleições no início de 2027 como o desfecho mais provável, com pesquisas indicando perdas para MR e N-VA e ganhos para PS e Vlaams Belang. A Comissão Europeia projeta a dívida belga em 110% do PIB neste ano.",
+   "observar": "As consultas do rei nos próximos dias e a cúpula de líderes da UE de 17 e 18 de dezembro, em Bruxelas.",
    "fontes": [
     {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+     "nome": "Brussels Times",
+     "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/"
     },
     {
-     "nome": "WPR",
-     "url": "https://www.wpr.org/news/police-respond-milwaukee-islamic-center-shooting-multiple-victims"
-    },
-    {
-     "nome": "The Hill",
-     "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/"
-    }
-   ]
-  },
-  {
-   "id": "g20-miami",
-   "nivel": "media",
-   "regiao": "EUA e Europa",
-   "paises": [
-    "us",
-    "br",
-    "cn"
-   ],
-   "titulo": "G20 começa amanhã em Doral; Trump janta com Xi na terça e Lula tem bilateral com Xi",
-   "aconteceu": "Os líderes chegam a Miami neste domingo à noite para a cúpula de segunda (14) e terça (15) no clube de golfe de Trump em Doral; o jantar oficial será na segunda em Mar-a-Lago. Segundo a Korea Times, Trump terá um jantar bilateral com Xi Jinping na terça e deve assinar um acordo comercial com o Vietnã; o príncipe saudita Mohammed bin Salman cancelou a viagem. Lula tem bilateral com Xi e uma reunião com Claudia Sheinbaum e Mark Carney, mas nenhuma conversa marcada com Trump.",
-   "importa": "A diplomacia brasileira diz que a presidência americana esvaziou os grupos de trabalho e ameaça rejeitar a declaração final por divergências sobre tarifas e transição energética. Putin não vai e manda o chanceler Lavrov; segundo autoridades americanas, o encontro Trump–Xi pode abrir caminho para prorrogar a trégua comercial entre EUA e China.",
-   "observar": "Se haverá declaração conjunta, o resultado do jantar Trump–Xi e uma eventual conversa de Lula com Trump.",
-   "fontes": [
-    {
-     "nome": "Korea Times (AP)",
-     "url": "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club"
-    },
-    {
-     "nome": "TV Sim",
-     "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/13/lula-embarca-g20-deixa-trabuco-alckmin-confirmados"
-    },
-    {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
     }
    ]
   },
@@ -269,7 +248,7 @@
    "titulo": "Inflação a 4,82% em 12 meses; Bolsa perde 3% na semana e dólar fecha a R$ 5,75",
    "aconteceu": "O IPCA de novembro subiu 0,36% e levou a inflação em 12 meses a 4,82%, acima do teto de 4,5% da meta, puxado por alimentação e bebidas (1,70%) e pela energia elétrica. Na sexta (11), o dólar caiu 0,54%, a R$ 5,7503, mas subiu 0,74% na semana. O Ibovespa recuou 0,24%, a 165.174 pontos, acumulou perda de 3% na semana e de 7,39% em dezembro, com a Petrobras caindo cerca de 4% após o Brent despencar perto de 6%, a US$ 84,77.",
    "importa": "Com a inflação fora da meta e a Selic em 13,75%, analistas veem pouco espaço para cortes de juros no curto prazo, o que mantém caros o crédito e as prestações. A queda do petróleo, ligada à expectativa de menos tensão no Oriente Médio, pode aliviar combustíveis mais adiante.",
-   "observar": "A ata do Copom, na terça (15), e se a alta dos alimentos perde força em dezembro.",
+   "observar": "A ata do Copom, na terça (15), a reação do petróleo às alegações iranianas sobre Ormuz e a votação do Orçamento de 2027 no Congresso.",
    "fontes": [
     {
      "nome": "Agência IBGE",
@@ -286,66 +265,47 @@
    ]
   },
   {
-   "id": "iemen-presidio",
+   "id": "cuba-trump",
    "nivel": "media",
-   "regiao": "Conflitos e geopolítica",
-   "paises": [],
-   "titulo": "Iêmen: ataque aéreo a presídio houthi mata 57; rebeldes culpam a Arábia Saudita",
-   "aconteceu": "Um ataque aéreo atingiu na sexta (11) um presídio do serviço de segurança dos houthis em Saada, no norte do Iêmen, e o número de mortos subiu de 32 para 57, segundo as autoridades de saúde dos rebeldes, com mais de duas dezenas de feridos. Os houthis, apoiados pelo Irã, atribuem o ataque à Arábia Saudita, que não comentou; a AP não conseguiu confirmar a autoria. Outros bombardeios atingiram um complexo do governo e uma escola na província de Bayda e a capital, Sanaa.",
-   "importa": "A escalada no Iêmen se soma à tensão no Golfo depois da guerra de EUA e Israel contra o Irã. Em Aden, sede do governo reconhecido internacionalmente, o Exército disse que drones houthis atingiram a sede da guarda costeira, deixando mortos, feridos e desaparecidos.",
-   "observar": "Novas atualizações do número de vítimas e se Riad confirma ou nega os ataques.",
-   "fontes": [
-    {
-     "nome": "ClickOnDetroit (AP)",
-     "url": "https://clickondetroit.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news"
-    },
-    {
-     "nome": "Infobae (EFE)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/12/temas-del-dia-de-internacional-del-sabado-12-de-diciembre-de-2026-1200-gmt/"
-    }
-   ]
-  },
-  {
-   "id": "puigdemont-volta",
-   "nivel": "baixa",
-   "regiao": "EUA e Europa",
-   "paises": [
-    "eu"
-   ],
-   "titulo": "Puigdemont volta à Catalunha após nove anos, beneficiado pela Lei de Anistia",
-   "aconteceu": "O ex-presidente catalão Carles Puigdemont desembarcou em Barcelona na manhã deste sábado (12), vindo de Bruxelas, e foi recebido no Parlamento da Catalunha pelo presidente da casa, Josep Rull. Ele vivia na Bélgica desde 2017, quando liderou o referendo e a declaração de independência que a Justiça espanhola considerou ilegais. Segundo a polícia catalã, cerca de 7.800 pessoas o receberam no Parque da Ciutadella, onde ele pediu ao independentismo que reconstrua as maiorias perdidas.",
-   "importa": "O retorno foi possível depois que o Tribunal de Justiça da UE e o Tribunal Constitucional validaram a Lei de Anistia e o Supremo arquivou o caso dele em novembro. A anistia divide a Espanha: o PP diz que vai revogá-la se governar e o Vox criticou os atos, enquanto a ERC comemorou; o governo catalão, do socialista Salvador Illa, não participou.",
-   "observar": "A volta dele ao plenário no dia 16 e a proposta de independência que promete apresentar no dia 17.",
-   "fontes": [
-    {
-     "nome": "Estrella Digital",
-     "url": "https://www.estrelladigital.es/espana/tribunales/puigdemont-vuelve-parlament-nueve-anos-amnistia-supremo-constitucional/20261212161300455055.html"
-    },
-    {
-     "nome": "Infobae",
-     "url": "https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/"
-    }
-   ]
-  },
-  {
-   "id": "eua-shutdown-evitado",
-   "nivel": "baixa",
-   "regiao": "EUA e Europa",
+   "regiao": "América Latina e economia",
    "paises": [
     "us"
    ],
-   "titulo": "Trump sanciona lei que evita paralisação do governo americano até março",
-   "aconteceu": "Trump assinou a lei provisória de financiamento aprovada pelo Congresso na sexta (11) com ampla maioria dos dois partidos, poucas horas antes do prazo, evitando a paralisação parcial do governo federal na época do Natal. O texto mantém o governo funcionando até março de 2027 e inclui o orçamento do ano fiscal de 2027 para Veteranos, obras militares e o Legislativo.",
-   "importa": "Ficaram de fora, para votação separada, a lei de defesa (NDAA), a lei agrícola de cinco anos e a renovação da lei de vigilância FISA, e o líder republicano John Thune lamentou não fazer mais. Também não entrou uma emenda democrata que cortaria verba para operações ofensivas na guerra contra o Irã.",
-   "observar": "A votação das leis que ficaram pendentes antes da posse do novo Congresso, em janeiro.",
+   "titulo": "Trump diz que Cuba está em situação crítica, mas que ação militar não está nos planos ainda",
+   "aconteceu": "Trump disse no sábado (12), em West Palm Beach, que os EUA ainda não estão pensando em ação militar contra Cuba, mas que a ilha está em situação crítica e que algo deve acontecer num futuro não muito distante, sem dar detalhes. Ele citou a crise de energia cubana, agravada por um embargo de combustível imposto na prática pelos EUA. Segundo o New York Times, o governo americano ofereceu exílio na Turquia a pelo menos três autoridades cubanas, entre elas Miguel Díaz-Canel e Raúl Castro.",
+   "importa": "O governo Trump já sinalizou que poderia derrubar o regime cubano, e a revista The Atlantic relatou planos de uma incursão militar que dependeriam da aprovação de Trump e do secretário de Estado, Marco Rubio. Segundo o NYT, a inteligência americana avalia que os líderes cubanos não acreditam que Washington tenha vontade ou apoio político para uma campanha militar.",
+   "observar": "Novas declarações de Trump e Rubio, a resposta de Havana e a reação dos governos da região, entre eles o brasileiro.",
    "fontes": [
     {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
+     "nome": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/13/trump-says-not-considering-military-action-on-cuba-quite-yet"
     },
     {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+     "nome": "The Hans India",
+     "url": "https://thehansindia.com/news/international/trump-says-cuba-is-in-dire-trouble-1151155"
+    }
+   ]
+  },
+  {
+   "id": "pl-bolsonaros",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br",
+    "us"
+   ],
+   "titulo": "Valdemar se reúne nos EUA com Flávio e Eduardo, que pedem mais espaço no PL",
+   "aconteceu": "O presidente do PL, Valdemar Costa Neto, se reuniu no sábado (12) nos Estados Unidos com o senador Flávio Bolsonaro e o ex-deputado Eduardo Bolsonaro para discutir a reorganização do partido depois da eleição. Os irmãos pediram mais participação de lideranças bolsonaristas nas instâncias de decisão, mudanças na hierarquia da sigla e o comando da fundação do partido, que cuida da formação de militantes e da preparação de candidatos. Não foram divulgadas decisões.",
+   "importa": "O PL perdeu a disputa presidencial, mas terá as maiores bancadas da Câmara e do Senado a partir de 2027. Ao mesmo tempo, a ala mais próxima do Centrão já negocia com o governo apoio às pautas no Congresso em troca de mais espaço nas emendas, o que alimenta a disputa interna.",
+   "observar": "Se Valdemar atende aos pedidos e como a bancada do PL vota nas sessões de fim de ano.",
+   "fontes": [
+    {
+     "nome": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4374053/dos-eua-flavio-e-eduardo-bolsonaro-buscam-mais-espaco-para-o-bolsonarismo-no-pl"
+    },
+    {
+     "nome": "Jornal Ogoiás",
+     "url": "https://jornalogoias.com.br/politica/valdemar-se-reune-com-filhos-de-bolsonaro-nos-eua-para-discutir-mudancas-no-pl/"
     }
    ]
   },
@@ -372,117 +332,131 @@
    ]
   },
   {
-   "id": "argentina-acordo-eua",
+   "id": "pec-ajuste-promulgada",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "PEC do ajuste em vigor: Lula agradece ao Congresso; taxa sobre big techs aguarda sanção",
+   "aconteceu": "Promulgada na noite de sexta (11), depois de passar na Câmara por 362 votos a 121 no segundo turno, a emenda do ajuste fiscal já está em vigor. Lula, que não foi à cerimônia de promulgação, agradeceu na live deste sábado a Hugo Motta e Davi Alcolumbre pelo apoio e disse que as medidas reorganizam as contas públicas e ampliam a capacidade de investimento, sem cortar benefícios sociais. Como os deputados só retiraram trechos, entre eles a trava aos repasses do FPE, do FPM e do Fundeb, o texto não voltou ao Senado.",
+   "importa": "A emenda cria gatilhos automáticos de contenção de gastos quando a dívida cresce em relação ao PIB, limita a alta das despesas do arcabouço a 1,8% acima da inflação, corta 30% do custeio administrativo, 10% das emendas parlamentares e 20% das renúncias fiscais, com exceções como o Simples e a Zona Franca. Moretti calcula que as mudanças do Congresso reduziram em cerca de R$ 8 bilhões a economia prevista para 2027, que era de R$ 78,4 bilhões. O projeto que taxa big techs e bancos, aprovado na véspera, aguarda a sanção de Lula.",
+   "observar": "A sanção ou os vetos de Lula ao projeto que taxa big techs e bancos e a regulamentação das novas regras no Orçamento de 2027, que o Congresso quer votar no dia 17.",
+   "fontes": [
+    {
+     "nome": "Brasil de Fato",
+     "url": "https://www.brasildefato.com.br/2026/12/11/camara-aprova-em-segundo-turno-pec-do-ajuste-fiscal/"
+    },
+    {
+     "nome": "Revista Oeste",
+     "url": "https://revistaoeste.com/politica/sem-lula-alcolumbre-promulga-a-pec-do-ajuste-fiscal-do-governo/"
+    },
+    {
+     "nome": "ISTOÉ",
+     "url": "https://istoe.com.br/lula-live-janones-ministerios-novo-governo-2027"
+    }
+   ]
+  },
+  {
+   "id": "supersalarios-ministerio",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula promete enviar hoje projeto contra supersalários e adia ministros para depois do G20",
+   "aconteceu": "Antes de viajar a Miami, Lula disse que enviaria ao Congresso nesta segunda um projeto para limitar os supersalários no serviço público, isto é, pagamentos acima do teto constitucional por meio de verbas extras. Ele também adiou para depois do G20 a definição dos ministros do quarto mandato, segundo o Jornal GGN.",
+   "importa": "Tentativas anteriores de conter os penduricalhos travaram no Congresso, sob pressão de categorias do Judiciário e do Ministério Público. O texto ainda não foi divulgado.",
+   "observar": "O conteúdo do projeto, quais carreiras alcança e se a Câmara o trata ainda antes do recesso.",
+   "fontes": [
+    {
+     "nome": "Jornal GGN",
+     "url": "https://jornalggn.com.br/politica/lula-anuncia-projeto-contra-supersalarios-e-adia-definicao-de-ministros-para-depois-do-g20/"
+    },
+    {
+     "nome": "Jornal Passaporte",
+     "url": "https://www.jornalpassaporte.com.br/2026/12/13/lula-diz-que-enviara-projeto-sobre-supersalarios-amanha/"
+    }
+   ]
+  },
+  {
+   "id": "argentina-chile-malvinas",
    "nivel": "baixa",
    "regiao": "América Latina e economia",
    "paises": [
     "ar",
-    "us"
+    "cl",
+    "gb"
    ],
-   "titulo": "Argentina: Milei lança campanha contra Kicillof e espera votações decisivas na semana",
-   "aconteceu": "No dia em que completou três anos de governo, Javier Milei lançou em Pilar a campanha do La Libertad Avanza ao governo da província de Buenos Aires em 2027, com duras críticas à segurança pública na gestão de Axel Kicillof. Segundo o Infobae, a Câmara dos Deputados faz sessão na quarta (16) com a reforma eleitoral que suspende as primárias PASO, e o Senado deve votar na quinta (17) o Orçamento de 2027 e o Súper RIGI, podendo votar também o acordo comercial com os EUA, que ainda não reúne o apoio de todos os aliados.",
-   "importa": "Pelo acordo, a Argentina zera tarifas de 221 itens americanos e os EUA dão tratamento preferencial a 1.675 produtos argentinos; o Brasil diz que acordos bilaterais de sócios atrapalham a coordenação do Mercosul. O Orçamento mexe na verba das universidades, um dos pontos de maior atrito com a oposição.",
-   "observar": "As sessões de 16 e 17 de dezembro e a greve geral da CGT, marcada para o dia 21.",
+   "titulo": "Argentina troca embaixador no Chile em meio a disputa sobre navio para as Malvinas",
+   "aconteceu": "O governo Milei afastou Jorge Faurie da embaixada em Santiago em meio à disputa sobre o Danstar, cargueiro chileno que planeja ligar Punta Arenas às Malvinas, rota parada há 15 anos: Buenos Aires exige autorização prévia, e o chanceler chileno, Francisco Pérez Mackenna, diz que a empresa não precisa pedir permissão. A Chancelaria argentina nega ligação entre a troca e a crise, e a viagem do navio foi adiada para o fim de dezembro ou o início de janeiro, por manutenção. Segundo o Telegraph, citado pelo MercoPress, o Reino Unido prepara retaliação às sanções argentinas contra empresas ligadas à exploração de petróleo no campo Sea Lion, nas ilhas.",
+   "importa": "A disputa envolve dois governos de direita próximos, o de Milei e o de José Antonio Kast, e se soma à ofensiva argentina contra o petróleo nas Malvinas. Neste domingo, Milei disse que vai disputar a reeleição em 2027 e que a mesa política do partido definirá o vice.",
+   "observar": "O protocolo que os dois governos discutem para o navio, a reação britânica e as votações desta semana no Congresso argentino, como o Orçamento de 2027 e o acordo comercial com os EUA.",
    "fontes": [
     {
-     "nome": "Infobae",
-     "url": "https://www.infobae.com/politica/2026/12/11/el-gobierno-encarara-una-semana-con-varias-victorias-al-alcance-de-la-mano/"
+     "nome": "MercoPress",
+     "url": "https://es.mercopress.com/2026/12/13/argentina-releva-a-su-embajador-en-chile-en-plena-tension-por-el-buque-a-las-falklands"
+    },
+    {
+     "nome": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/el-buque-danstar-posterga-su-viaje-a-malvinas-y-el-gobierno-de-chile-ratifica-que-no-tiene-que-pedir-nid12122026/"
     },
     {
      "nome": "Prensa Mercosur",
-     "url": "https://prensamercosur.org/2026/12/12/argentina-milei-lanza-desde-pilar-la-campana-de-lla-por-la-gobernacion-bonaerense-y-apunta-contra-kicillof/"
+     "url": "https://prensamercosur.org/2026/12/13/argentina-milei-sostiene-que-buscara-la-reeleccion-y-que-la-mesa-politica-definira-su-formula/"
     }
    ]
   },
   {
-   "id": "venezuela",
-   "nivel": "baixa",
-   "regiao": "América Latina e economia",
-   "paises": [
-    "ve",
-    "us"
-   ],
-   "titulo": "Venezuela: Rubio adverte Machado sobre contratos de petróleo; negociação não marca eleição",
-   "aconteceu": "O secretário de Estado Marco Rubio disse que seria extremamente destrutivo se María Corina Machado revisasse os contratos de petróleo fechados com os EUA, depois de um assessor dela falar em rever o que foi assinado; o assessor depois disse que contratos legais seriam honrados. Começou a quinta rodada de conversas, apoiadas pelos EUA, entre o governo de Delcy Rodríguez e parte da oposição, sem Machado.",
-   "importa": "Rubio não apoia eleições em 2027 e diz que, só depois de renovar o tribunal supremo e o conselho eleitoral, a Presidência seria declarada vaga, abrindo seis meses de campanha; Machado e Edmundo González pedem votação até 2027.",
-   "observar": "O resultado da rodada de negociações, a definição de um calendário eleitoral e a visita a Caracas da deputada espanhola Cayetana Álvarez de Toledo (PP) ao lado de Machado.",
-   "fontes": [
-    {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
-    },
-    {
-     "nome": "Axios",
-     "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections"
-    },
-    {
-     "nome": "Infobae (EFE)",
-     "url": "https://www.infobae.com/america/agencias/2026/12/12/temas-del-dia-de-internacional-del-sabado-12-de-diciembre-de-2026-1200-gmt/"
-    }
-   ]
-  },
-  {
-   "id": "ormuz-petroleiro",
+   "id": "iemen-presidio",
    "nivel": "baixa",
    "regiao": "Conflitos e geopolítica",
-   "paises": [
-    "ir",
-    "il"
-   ],
-   "titulo": "Petroleiro é atingido perto de Ormuz; Irã fala em mina e mantém veto a navios de Israel",
-   "aconteceu": "Um petroleiro foi atingido por um projétil não identificado a cerca de 15 milhas náuticas a nordeste de Khasab, em Omã, ao sair do Estreito de Ormuz; segundo a agência britânica UKMTO, a tripulação está a salvo e não houve dano ambiental. A Guarda Revolucionária iraniana disse que um superpetroleiro bateu numa mina naval e foi abandonado; a AP não conseguiu confirmar a versão nem a ligação entre os dois casos. O Irã também anunciou que, a partir de 1º de janeiro, navios que passarem por portos de Israel ficarão até 24 meses proibidos de cruzar o estreito.",
-   "importa": "O estreito já levou cerca de um quinto do petróleo do mundo, e o tráfego segue bem abaixo do normal desde a guerra com EUA e Israel, que começou em fevereiro. Incidentes assim mexem no preço do petróleo, que caiu na semana com a expectativa de menos tensão.",
-   "observar": "A investigação sobre o ataque, a resposta de Washington e do novo governo israelense ao veto iraniano e o efeito no preço do petróleo.",
+   "paises": [],
+   "titulo": "Iêmen: ataque aéreo a presídio houthi mata 57; rebeldes culpam a Arábia Saudita",
+   "aconteceu": "Um ataque aéreo atingiu na sexta (11) um presídio do serviço de segurança dos houthis em Saada, no norte do Iêmen, e o número de mortos subiu de 32 para 57, segundo as autoridades de saúde dos rebeldes, com mais de duas dezenas de feridos. Os houthis, apoiados pelo Irã, atribuem o ataque à Arábia Saudita, que não comentou; a AP não conseguiu confirmar a autoria. Outros bombardeios atingiram um complexo do governo e uma escola na província de Bayda e a capital, Sanaa.",
+   "importa": "A escalada no Iêmen se soma à tensão no Golfo depois da guerra de EUA e Israel contra o Irã. Em Aden, sede do governo reconhecido internacionalmente, o Exército disse que drones houthis atingiram a sede da guarda costeira, deixando mortos, feridos e desaparecidos.",
+   "observar": "Novas atualizações do número de vítimas e se Riad confirma ou nega os ataques; o príncipe herdeiro saudita cancelou a ida ao G20 em meio aos confrontos com os houthis.",
    "fontes": [
     {
      "nome": "ClickOnDetroit (AP)",
      "url": "https://clickondetroit.com/news/world/2026/12/12/death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news"
     },
     {
-     "nome": "Iran International",
-     "url": "https://www.iranintl.com/en/202612127633"
-    },
-    {
-     "nome": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+     "nome": "Infobae (EFE)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/12/temas-del-dia-de-internacional-del-sabado-12-de-diciembre-de-2026-1200-gmt/"
     }
    ]
   }
  ],
  "agenda": [
   {
-   "data": "13 dez",
-   "item": "Lula viaja a Miami para o G20; líderes chegam à noite; começam três dias de luto nacional na Sérvia",
-   "regiao": "Brasil / EUA"
-  },
-  {
    "data": "14 dez",
-   "item": "STF retoma no virtual o julgamento das regras de transição da escala 6x1 e decide sobre delegados da PF em gabinetes; Lula diz que envia ao Congresso projetos de reforma política e contra supersalários",
-   "regiao": "Brasil"
+   "item": "Abertura da cúpula do G20 em Doral; STF retoma no plenário virtual o julgamento das regras de transição da escala 6x1; gabinete de Israel vota a comissão de inquérito sobre o 7 de outubro; Lula promete enviar ao Congresso o projeto contra os supersalários",
+   "regiao": "EUA / Brasil / Israel"
   },
   {
    "data": "14–15 dez",
-   "item": "Cúpula do G20 em Doral, na Flórida; jantar oficial em Mar-a-Lago na segunda e jantar bilateral Trump–Xi na terça",
+   "item": "Cúpula do G20 em Doral, na Flórida, com Putin por vídeo; jantar oficial em Mar-a-Lago na segunda e jantar Trump–Xi na terça",
    "regiao": "EUA"
   },
   {
    "data": "15 dez",
-   "item": "Fim dos julgamentos virtuais da escala 6x1 e da Lei da Dosimetria; prazo para acordos coletivos sobre a nova jornada; prazo para o Senado fixar a alíquota da CBS; ata do Copom; líderes da Câmara decidem se pautam a maioridade penal",
+   "item": "Sessão do Congresso vota a LDO de 2027 e 28 vetos, às 10h; fim dos julgamentos virtuais da escala 6x1 e da Lei da Dosimetria; ata do Copom; Hugo Motta decide com os líderes se pauta a maioridade penal; prazo para acordos coletivos sobre a nova jornada; prazo para o Senado fixar a alíquota da CBS",
    "regiao": "Brasil"
   },
   {
    "data": "15–16 dez",
-   "item": "Troca de 3.404 prisioneiros entre Rússia e Ucrânia, segundo o Kremlin",
+   "item": "Troca de 1.702 prisioneiros de cada lado entre Rússia e Ucrânia, segundo o Kremlin",
    "regiao": "Ucrânia / Rússia"
   },
   {
    "data": "16 dez",
-   "item": "Começa a valer o fim da escala 6x1: jornada máxima cai para 42 horas semanais, com duas folgas remuneradas; Lula volta do G20 e retoma a montagem do ministério; Câmara argentina vota a reforma eleitoral; Puigdemont volta ao plenário catalão",
+   "item": "Começa a valer o fim da escala 6x1: jornada máxima cai para 42 horas semanais, com duas folgas remuneradas; Comissão Mista de Orçamento vota a lei orçamentária de 2027; Lula volta do G20 e retoma a montagem do ministério; Câmara argentina vota a reforma eleitoral",
    "regiao": "Brasil / Argentina"
   },
   {
    "data": "17 dez",
-   "item": "Votação prevista do Orçamento de 2027 no Congresso; Senado argentino vota o Orçamento e pode votar o acordo com os EUA",
+   "item": "Plenário do Congresso vota o Orçamento de 2027; Senado argentino vota o Orçamento e pode votar o acordo com os EUA",
    "regiao": "Brasil / Argentina"
   },
   {
@@ -509,10 +483,50 @@
    "data": "21 dez",
    "item": "Greve geral da CGT contra Milei",
    "regiao": "Argentina"
+  },
+  {
+   "data": "22 e 30 dez",
+   "item": "Sessões extraordinárias previstas na Câmara argentina (orçamento e acordo com os EUA)",
+   "regiao": "Argentina"
+  },
+  {
+   "data": "30 dez",
+   "item": "Prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer",
+   "regiao": "Brasil / EUA"
+  },
+  {
+   "data": "31 dez–2 jan",
+   "item": "Trégua de Ano-Novo na Ucrânia anunciada por Trump e aceita por Putin e Zelensky",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "1º jan",
+   "item": "Começa a transição da reforma tributária: CBS substitui PIS e Cofins; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
+   "regiao": "Brasil / Irã"
+  },
+  {
+   "data": "5 jan",
+   "item": "Posse de Lula no quarto mandato",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "6–8 jan",
+   "item": "Trégua do Natal ortodoxo na Ucrânia",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "10 jan",
+   "item": "Fim do prazo atual da trégua comercial EUA–China, que Trump diz que vai prorrogar",
+   "regiao": "EUA / China"
+  },
+  {
+   "data": "Março",
+   "item": "Vence o financiamento provisório do governo americano sancionado por Trump",
+   "regiao": "EUA"
   }
  ],
  "goias": {
-  "resumo": "Daniel Vilela fecha nesta semana o secretariado do novo mandato, e os bastidores já especulam sobre cargos para aliados como o União Brasil. Em Goiânia, a Câmara vota na terça (15) os empréstimos de Sandro Mabel, e a prefeitura lançou a recuperação da Avenida T-63, no Setor Bueno, que terá faixas interditadas por cerca de quatro meses. O Ministério Público Eleitoral pede a cassação de quatro deputados estaduais eleitos.",
+  "resumo": "A semana decisiva começa hoje com o fim do prazo para emendas ao orçamento estadual na Alego, e amanhã a Câmara de Goiânia vota em definitivo os empréstimos de Sandro Mabel e o desconto no IPTU para quem pede nota fiscal. Daniel Vilela promete fechar o secretariado até o fim da semana, e a diplomação dos eleitos é na sexta (18). Há alerta de chuva forte e risco de temporais em Goiânia nesta segunda.",
   "historias": [
    {
     "id": "go-emprestimos-financas",
@@ -521,10 +535,11 @@
     "paises": [
      "go"
     ],
-    "titulo": "Empréstimos de Mabel vão à votação final na terça; prefeito fala em devolver R$ 200 mi",
+    "titulo": "Empréstimos de Mabel vão à votação final amanhã; prefeito fala em devolver R$ 200 mi",
     "aconteceu": "A autorização para a prefeitura tomar até R$ 590 milhões do BNDES e o remanejamento de parte do financiamento de R$ 710 milhões contratado com o Banco do Brasil em 2024 passaram na Comissão de Finanças da Câmara de Goiânia na sexta (11), depois da primeira votação no plenário. O prefeito Sandro Mabel (União Brasil) disse ao Jornal Opção que, se o remanejamento for barrado, a cidade terá de devolver cerca de R$ 200 milhões ao banco, e que a obra na Marginal Botafogo depende da aprovação dos financiamentos. A CCJ aprovou ainda outros oito projetos dele, entre eles um empréstimo de R$ 69,8 milhões da Caixa para drenagem.",
     "importa": "O dinheiro do BNDES e do remanejamento vai para obras contra alagamentos no Jardim Atlântico e na bacia do Córrego Botafogo, pontes e parques. A oposição questiona novos empréstimos enquanto o de 2024 ainda está em execução; a base do prefeito diz que parte das obras originais não avançou e por isso o dinheiro precisa mudar de destino.",
-    "observar": "Segundo O Hoje, os projetos que passaram pela Comissão de Finanças, incluindo o empréstimo do BNDES, vão à votação final no plenário na terça (15); os da CCJ, como o da Caixa, devem ter as duas votações entre terça e quarta (16).",
+    "observar": "Segundo O Hoje, os projetos que passaram pela Comissão de Finanças, incluindo o empréstimo do BNDES, vão à votação final no plenário nesta terça (15); os da CCJ, como o da Caixa, devem ter as duas votações entre terça e quarta (16).",
+    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume dívidas que serão pagas com o orçamento da cidade nos próximos anos.",
     "fontes": [
      {
       "nome": "Câmara Municipal de Goiânia",
@@ -538,8 +553,7 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
      }
-    ],
-    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume dívidas que serão pagas com o orçamento da cidade nos próximos anos."
+    ]
    },
    {
     "id": "go-inflacao-goiania",
@@ -552,6 +566,7 @@
     "aconteceu": "Segundo o IBGE, os preços em Goiânia subiram 0,97% em novembro, a maior taxa entre as 16 regiões pesquisadas; a média nacional foi de 0,36%. O tomate subiu 31,06% no mês, a cebola 22,87%, a energia elétrica residencial 6,68%, a terceira alta seguida, e as carnes 3,82%. Em 12 meses, a inflação na capital chega a 5,65%, de acordo com o Portal 6.",
     "importa": "Alimentos e luz pesam mais no orçamento de quem ganha menos. A conta de energia em Goiás teve reajuste da Equatorial em outubro, e o tomate já acumula alta de quase 150% no ano.",
     "observar": "Se os preços dos alimentos dão trégua em dezembro e a bandeira tarifária da conta de luz.",
+    "afeta": "Sua ida ao supermercado e a conta de luz ficaram mais caras em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia.",
     "fontes": [
      {
       "nome": "Agência IBGE",
@@ -565,8 +580,7 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/10/21/conta-de-luz-em-goias-tera-reajuste-de-ate-736-a-partir-desta-quinta-feira-22/"
      }
-    ],
-    "afeta": "Sua ida ao supermercado e a conta de luz ficaram mais caras em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia."
+    ]
    },
    {
     "id": "go-vilela-secretariado",
@@ -579,6 +593,7 @@
     "aconteceu": "O governador Daniel Vilela (MDB) disse que vai anunciar até o fim desta semana os secretários do mandato que começa em 6 de janeiro. Até agora, o único nome novo confirmado é Valentina Jungmann, na nova Secretaria de Enfrentamento à Violência contra a Mulher; José Frederico Lyra Netto deve substituir Fátima Gavioli na Educação, e Renato Brum (Segurança), Rasível Reis (Saúde) e Renata Noleto (Economia) devem continuar, segundo o Diário de Goiás. A coluna de bastidores do Jornal Opção diz que o União Brasil pode ficar com a Agehab e o Detran e que a deputada federal Flávia Morais (MDB) está entre os cotados para secretarias; nada disso foi confirmado pelo governo.",
     "importa": "A equipe vai executar a reforma administrativa aprovada pela Alego num momento de caixa apertado, com 2026 revisado para um déficit de R$ 2,94 bilhões; Vilela diz que as contas estão sob controle. O secretário de Comunicação, Bruno Rocha Lima, afirma que a nova marca busca unificar a comunicação dos órgãos; o custo da mudança não foi informado.",
     "observar": "Os nomes que faltam, sobretudo os dos partidos aliados, e a posse de 6 de janeiro.",
+    "afeta": "Os secretários de Saúde, Educação e Segurança comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; a permanência de nomes indica continuidade nesses serviços.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -592,8 +607,7 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/bastidores/flavia-morais-entra-no-rol-de-deputados-que-podem-virar-secretarios-de-daniel-vilela-904647/"
      }
-    ],
-    "afeta": "Os secretários de Saúde, Educação e Segurança comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; a permanência de nomes indica continuidade nesses serviços."
+    ]
    },
    {
     "id": "go-mp-cassacao-deputados",
@@ -606,6 +620,7 @@
     "aconteceu": "O Ministério Público Eleitoral pediu ao TRE-GO que impeça a diplomação, ou casse o diploma, dos deputados estaduais eleitos Coronel Edson Raiado (PSD), Jamil Calife (PP), Talles Barreto (União Brasil) e Wilde Cambão (União Brasil), segundo o portal Transmissão Política. A acusação diz que cerca de R$ 520 mil do Fundo Partidário, repassados pelo PP nacional à candidata Luana Raiado (PP) para a cota feminina, saíram por Pix em quatro minutos e acabaram nas campanhas dos quatro.",
     "importa": "Recursos reservados a candidaturas de mulheres não podem ser desviados para outras campanhas, e esse tipo de irregularidade já levou a cassações em outros estados. O PP estadual diz que os repasses seguiram uma estratégia eleitoral e não prejudicaram as cotas; os deputados não se manifestaram na reportagem. Não há decisão: o relator deu prazo ao MP para corrigir falhas na ação antes de ouvir as defesas.",
     "observar": "A diplomação de 18 de dezembro e os próximos passos no TRE-GO. Separadamente, 27 dos 41 eleitos têm ao menos um parecer contrário às contas de campanha, o que por si só não leva à cassação.",
+    "afeta": "Se houver cassação, mudam cadeiras na Alego que vota as leis e o orçamento estadual a partir de fevereiro, com a entrada de suplentes.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -615,8 +630,7 @@
       "nome": "Transmissão Política",
       "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/08/contas-eleitorais-deputados-goias-2026/"
      }
-    ],
-    "afeta": "Se houver cassação, mudam cadeiras na Alego que vota as leis e o orçamento estadual a partir de fevereiro, com a entrada de suplentes."
+    ]
    },
    {
     "id": "go-bancada-pec",
@@ -629,6 +643,7 @@
     "aconteceu": "No segundo turno da PEC do ajuste, nesta sexta (11), votaram sim Adriano do Baldy (PP), Célio Silveira (MDB), Adriana Accorsi (PT), Flávia Morais (MDB), Glaustin da Fokus (Podemos), Jeferson Rodrigues (PSDB), José Nelto (União), Lêda Borges (Republicanos), Magda Mofatto (PL), Marussa Boldrin (Republicanos), Professor Alcides (PSDB) e Rubens Otoni (PT), que não tinha votado no primeiro turno. Votaram não Daniel Agrobom (PSD), Gustavo Gayer (PL) e Silvye Alves (União); Ismael Alexandrino (PSD) e Zacharias Calil (MDB) não votaram. No Senado, na quinta, Vanderlan Cardoso (PSD) e Jorge Kajuru (PSB) votaram sim e Wilder Morais (PL) votou não.",
     "importa": "A maioria da bancada goiana acompanhou o governo, inclusive deputados de partidos de oposição, como Magda Mofatto (PL). Gayer, que votou contra, assume uma vaga no Senado em fevereiro. A PEC corta 10% das emendas parlamentares, que bancam obras e equipamentos no estado.",
     "observar": "Como a bancada vota o Orçamento de 2027, previsto para o dia 17.",
+    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027.",
     "fontes": [
      {
       "nome": "Gazeta do Povo",
@@ -638,27 +653,7 @@
       "nome": "Revista Fórum",
       "url": "https://revistaforum.com.br/politica/como-cada-senador-votou-ajuste-fiscal"
      }
-    ],
-    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027."
-   },
-   {
-    "id": "go-escolas-integral",
-    "nivel": "media",
-    "regiao": "Goiânia",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Goiânia terá 10 novas escolas em tempo integral e reforma de 25 unidades em 2027",
-    "aconteceu": "O prefeito Sandro Mabel anunciou na sexta (11) que a rede municipal vai passar de 50 para 60 escolas em tempo integral em 2027, com cerca de 3 mil novas vagas; o número de alunos nesse regime deve subir de 10,5 mil para 13,5 mil. Três das novas unidades vão atender do 6º ao 9º ano. A prefeitura também anunciou mais de R$ 25 milhões para reformar 25 escolas, com até R$ 1 milhão por unidade, podendo chegar a R$ 1,2 milhão.",
-    "importa": "O tempo integral aumenta o tempo dos alunos na escola e é uma das metas da educação básica. A prefeitura ainda não divulgou a lista completa das escolas nem a data de início.",
-    "observar": "A lista das unidades e o calendário de matrículas de 2027.",
-    "fontes": [
-     {
-      "nome": "Transmissão Política",
-      "url": "https://transmissaopolitica.com.br/cidades/2026/12/11/mabel-escolas-tempo-integral-reformas-goiania-2027/"
-     }
-    ],
-    "afeta": "Pais com filhos na rede municipal podem ter mais opções de período integral em 2027; vale acompanhar a lista de escolas e o período de matrícula."
+    ]
    },
    {
     "id": "go-t63-obra",
@@ -671,13 +666,13 @@
     "aconteceu": "O prefeito Sandro Mabel lançou neste sábado (12) a recuperação de cerca de 2 km da Avenida T-63, no Setor Bueno, entre a Rua C-162, perto do Córrego Cascavel, e a Praça Wilson Sales. A obra, de R$ 5,2 milhões com recursos federais, deve levar cerca de 120 dias e prevê a troca do asfalto desgastado, tratamento de trincas, dez paradas de ônibus em concreto e semáforos sincronizados (Onda Verde), segundo o Portal 6.",
     "importa": "A T-63 é uma das vias mais movimentadas da Região Sul, com trincas, buracos e afundamentos concentrados nos pontos de ônibus. Duas das três faixas de um dos sentidos serão fechadas durante os serviços, e a Secretaria de Trânsito vai usar faixa reversível nos horários de pico.",
     "observar": "O início efetivo das interdições e os ajustes no esquema de trânsito ao longo da obra.",
+    "afeta": "Quem passa pela T-63 deve esperar lentidão até abril; segundo a prefeitura, motoristas poderão usar a faixa exclusiva de ônibus no trecho sem levar multa.",
     "fontes": [
      {
       "nome": "Portal 6",
       "url": "https://portal6.com.br/2026/12/12/avenida-t-63-tera-obras-de-r-52-milhoes-e-interdicoes-no-transito-em-goiania/"
      }
-    ],
-    "afeta": "Quem passa pela T-63 deve esperar lentidão até abril; segundo a prefeitura, motoristas poderão usar a faixa exclusiva de ônibus no trecho sem levar multa."
+    ]
    },
    {
     "id": "go-loa-goiania",
@@ -690,6 +685,7 @@
     "aconteceu": "Aprovada por unanimidade dos 37 vereadores em primeira votação na terça (8), a Lei Orçamentária de 2027 ainda precisa da segunda votação, que, segundo O Hoje, deve acontecer na próxima semana. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo. As 929 emendas impositivas dos vereadores somam cerca de R$ 198,7 milhões.",
     "importa": "É a principal votação do ano na Câmara e define quanto a prefeitura pode gastar em cada área. A Câmara manteve em 23% o limite para a prefeitura remanejar verbas sem nova autorização, e 52,4% das emendas foram para a saúde.",
     "observar": "A votação final e a sanção de Sandro Mabel; depois, se as emendas dos vereadores serão de fato pagas.",
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -703,8 +699,7 @@
       "nome": "O Hoje (pauta)",
       "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
      }
-    ],
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
+    ]
    },
    {
     "id": "go-loa-estado",
@@ -713,10 +708,11 @@
     "paises": [
      "go"
     ],
-    "titulo": "Orçamento estadual de R$ 54,3 bi: emendas até o dia 14 e votação final no dia 17",
-    "aconteceu": "O prazo para os deputados apresentarem emendas à proposta de orçamento de 2027, que prevê R$ 54,31 bilhões e tem relatoria de Wagner Camargo Neto (Solidariedade), vai até segunda (14), e a votação final no plenário está prevista para quinta (17). A sessão de terça (15) e as reuniões das comissões serão em formato híbrido, a pedido de Talles Barreto (União Brasil).",
+    "titulo": "Orçamento estadual de R$ 54,3 bi: prazo de emendas acaba hoje e votação final é dia 17",
+    "aconteceu": "O prazo para os deputados apresentarem emendas à proposta de orçamento de 2027, que prevê R$ 54,31 bilhões e tem relatoria de Wagner Camargo Neto (Solidariedade), termina nesta segunda (14), e a votação final no plenário está prevista para quinta (17). A sessão de terça (15) e as reuniões das comissões serão em formato híbrido, a pedido de Talles Barreto (União Brasil).",
     "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega logo depois da revisão que leva 2026 a um déficit de quase R$ 3 bilhões. Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e a contribuição de 14,25% paga por aposentados.",
     "observar": "As emendas até o dia 14, a votação de 17 de dezembro e a disputa sobre a contribuição dos aposentados.",
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
     "fontes": [
      {
       "nome": "Alego (emendas)",
@@ -730,8 +726,7 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
      }
-    ],
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
+    ]
    },
    {
     "id": "go-sua-nota-iptu",
@@ -740,10 +735,11 @@
     "paises": [
      "go"
     ],
-    "titulo": "Desconto no IPTU com nota fiscal passa na Comissão e vai ao plenário na terça",
+    "titulo": "Desconto no IPTU com nota fiscal passa na Comissão e vai ao plenário amanhã",
     "aconteceu": "A Comissão de Finanças da Câmara de Goiânia aprovou na sexta (11) o programa Sua Nota, Nossa Cidade, com voto contrário de Aava Santiago (PSB), segundo o Jornal Opção. O programa dá créditos a quem pede nota fiscal eletrônica de serviços com CPF ou CNPJ, calculados sobre o ISS recolhido, com limite de 30% para pessoas físicas, 15% para condomínios e 10% para empresas, e eles podem abater até 10% do IPTU de um imóvel indicado; também há sorteios.",
     "importa": "A prefeitura quer combater a sonegação do ISS e aumentar a arrecadação. Na primeira votação, Aava Santiago (PSB), Igor Franco (Podemos), Kátia Maria (PT) e Professor Edward Madureira (PT) votaram contra; Kátia Maria criticou a falta de estimativa do quanto a cidade deixará de arrecadar.",
     "observar": "A votação definitiva no plenário, prevista para terça (15), e a data de início do programa, ainda não definida.",
+    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU.",
     "fontes": [
      {
       "nome": "Jornal Opção",
@@ -753,8 +749,7 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
      }
-    ],
-    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU."
+    ]
    },
    {
     "id": "go-taxa-lixo",
@@ -767,6 +762,7 @@
     "aconteceu": "Entre os oito projetos de Sandro Mabel aprovados pela CCJ da Câmara de Goiânia na sexta (11) está uma alteração no Código Tributário que mexe no IPTU Social, exigindo cadastro no CadÚnico para a isenção total e fixando limites de valor do imóvel, e também na Taxa de Limpeza Pública, segundo O Hoje. Em outubro, o Tribunal de Justiça declarou inconstitucional a fórmula de cálculo da taxa; a prefeitura recorreu e manteve por enquanto os descontos de até 75% e as isenções para baixa renda, com cobrança até dezembro de 2026.",
     "importa": "A taxa vem na conta de água desde julho de 2025 e paga a coleta e a limpeza urbana; segundo a CBN Goiânia, a prefeitura precisa de uma nova lei para seguir cobrando em 2027. O detalhamento de como ficará a cobrança no próximo ano ainda não foi divulgado.",
     "observar": "As duas votações em plenário, previstas para terça (15) e quarta (16), e o texto final sobre a taxa de 2027.",
+    "afeta": "Quem tem isenção do IPTU Social deve conferir se está com o CadÚnico em dia. A taxa do lixo vem na sua conta da Saneago.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -776,37 +772,51 @@
       "nome": "CBN Goiânia",
       "url": "https://cbngoiania.com.br/cbn-goiania/taxa-do-lixo-prefeitura-de-goiania-tera-de-aprovar-nova-lei-para-manter-a-cobranca-em-2027-1.3469613"
      }
-    ],
-    "afeta": "Quem tem isenção do IPTU Social deve conferir se está com o CadÚnico em dia. A taxa do lixo vem na sua conta da Saneago."
+    ]
    },
    {
-    "id": "go-ipva-2027",
+    "id": "go-gameleira-setor-oeste",
     "nivel": "baixa",
-    "regiao": "No seu bolso",
+    "regiao": "Goiânia",
     "paises": [
      "go"
     ],
-    "titulo": "IPVA: 8% de desconto à vista em 2027 e parcelamento de atrasado sem espera",
-    "aconteceu": "A Secretaria da Economia confirmou desconto de 8% no IPVA de 2027 para pagamento em cota única até 15 de janeiro. O Decreto 11.006, publicado em 1º de dezembro, permite parcelar o IPVA atrasado em até seis vezes logo no dia seguinte ao vencimento; antes era preciso esperar 90 dias. Multas e encargos continuam.",
-    "importa": "O IPVA é uma das principais receitas do estado e é dividido com os municípios. Facilitar o parcelamento e manter o desconto ajuda a antecipar arrecadação num momento de déficit.",
-    "observar": "O calendário de vencimentos por final de placa para quem preferir parcelar o imposto de 2027.",
+    "titulo": "Gameleira cai sobre padaria e parte de hospital durante poda no Setor Oeste",
+    "aconteceu": "Uma gameleira caiu na manhã de sábado (12), durante a poda feita pela prefeitura na Praça da Cirrose, no Setor Oeste, destruiu o teto e a fachada de uma padaria e atingiu parte do Hospital de Queimaduras. Segundo a Comurg, a Defesa Civil e a Amma, a área estava interditada e ninguém se feriu; os bombeiros foram chamados por suspeita de vazamento de gás, que não se confirmou.",
+    "importa": "A prefeitura diz que o risco de queda das gameleiras da praça já era conhecido, que laudos da Amma apontaram falhas estruturais e raízes comprometidas por pragas e que a operação foi planejada. A padaria, um bar e uma ala do hospital foram interditados até a retirada das árvores.",
+    "observar": "A conclusão da retirada das gameleiras e quem vai arcar com os prejuízos dos comerciantes atingidos.",
     "fontes": [
      {
-      "nome": "Diário de Goiás",
-      "url": "https://diariodegoias.com.br/pagamento-a-vista-do-ipva-2027-em-goias-tera-desconto-de-8-ate-dia-15-de-janeiro/556342/"
-     },
-     {
-      "nome": "Portal Notícias Goiás",
-      "url": "https://portalnoticiasgoias.com.br/goias-libera-parcelamento-de-ipva-atrasado-sem-prazo-de-espera"
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/gameleira-cai-em-cima-de-padaria-e-parte-de-hospital-no-setor-oeste-em-goiania-video-904569/"
      }
     ],
-    "afeta": "Se você tem carro ou moto em Goiás, economiza 8% pagando até 15 de janeiro; se está com o IPVA atrasado, já pode parcelar em até seis vezes pelo Portal Expresso."
+    "afeta": "Quem passa pela Praça da Cirrose e arredores deve encontrar interdições até a retirada das árvores."
+   },
+   {
+    "id": "go-transporte-universitarios",
+    "nivel": "baixa",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Alego aprova transporte intermunicipal gratuito para universitários de baixa renda",
+    "aconteceu": "A Assembleia aprovou em definitivo, com 22 votos, o projeto do deputado Lineu Olimpio (MDB) que cria o Programa Estadual de Transporte Intermunicipal Gratuito para Universitários, segundo o Jornal Opção. Têm direito estudantes da rede pública estadual ou federal com renda familiar de até 1,5 salário mínimo por pessoa, que morem em cidade sem câmpus da instituição e tenham pelo menos 75% de frequência; a seleção será por edital semestral.",
+    "importa": "O programa pode baratear a rotina de quem viaja todos os dias para estudar em outra cidade. O texto não informa o custo: as despesas sairiam dos orçamentos das secretarias de Educação e de Ensino Superior, com possíveis convênios com universidades, institutos federais e prefeituras.",
+    "observar": "A sanção ou o veto do governador e, se sancionado, a regulamentação, os editais e as rotas.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/deputados-aprovam-transporte-intermunicipal-gratuito-para-universitarios-de-baixa-renda-em-goias-veja-quem-tera-direito-904605/"
+     }
+    ],
+    "afeta": "Se sancionado, estudantes de baixa renda que moram em cidades sem câmpus, inclusive na região de Goiânia, e viajam para estudar poderão concorrer ao transporte gratuito por edital."
    }
   ],
   "agenda": [
    {
     "data": "14 dez",
-    "item": "Fim do prazo para emendas ao orçamento estadual de 2027 na Alego",
+    "item": "Termina hoje o prazo para emendas ao orçamento estadual de 2027 na Alego",
     "regiao": "Goiás"
    },
    {
@@ -863,6 +873,11 @@
     "data": "15 jan",
     "item": "Vence o IPVA 2027 em cota única, com 8% de desconto",
     "regiao": "No seu bolso"
+   },
+   {
+    "data": "1º fev",
+    "item": "Posse da nova bancada federal e dos novos deputados estaduais, com eleição da Mesa da Alego; sete suplentes assumem na Câmara de Goiânia",
+    "regiao": "Goiás"
    }
   ],
   "quem": [
