@@ -269,10 +269,6 @@
      "url": "https://forward.com/fast-forward/868530/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry/"
     },
     {
-     "nome": "Jerusalem Post",
-     "url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-918093"
-    },
-    {
      "nome": "KOMO (AP)",
      "url": "https://komonews.com/news/nation-world/trump-to-host-israels-gadi-eisenkot-at-mar-a-lago-next-week-after-g20-stop-in-doral-benjamin-netanyahu-new-prime-minister"
     }
@@ -390,10 +386,6 @@
    "observar": "O quórum de quarta na Câmara e a disputa com o Chile sobre o navio que pretende ligar Punta Arenas às Malvinas.",
    "fontes": [
     {
-     "nome": "El Destape",
-     "url": "http://www.eldestapeweb.com/politica/milei-lla-aceleran-extraordinarias-buscan-suspender-paso-diputados-aprobar-presupuesto-2027-senado-20261214000522"
-    },
-    {
      "nome": "Infobae",
      "url": "https://www.infobae.com/politica/2026/12/14/javier-milei-poso-cerca-de-donald-trump-en-la-foto-del-g20-en-un-nuevo-gesto-politico-de-la-relacion-entre-eeuu-y-argentina/"
     }
@@ -460,46 +452,6 @@
    "data": "24–26 dez",
    "item": "Trégua de Natal de 48 horas na Ucrânia anunciada pela Rússia",
    "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "30 dez",
-   "item": "Prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer",
-   "regiao": "Brasil / EUA"
-  },
-  {
-   "data": "31 dez–2 jan",
-   "item": "Trégua de Ano-Novo na Ucrânia",
-   "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "1º jan",
-   "item": "Começa a transição da reforma tributária: CBS substitui PIS e Cofins; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
-   "regiao": "Brasil / Irã"
-  },
-  {
-   "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "6–8 jan",
-   "item": "Trégua do Natal ortodoxo na Ucrânia",
-   "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "10 jan",
-   "item": "Fim do prazo atual da trégua comercial EUA–China, que Trump diz que vai prorrogar",
-   "regiao": "EUA / China"
-  },
-  {
-   "data": "14 jan",
-   "item": "Audiência nos EUA sobre a tarifa adicional sobre aviões, que atinge a Embraer",
-   "regiao": "Brasil / EUA"
-  },
-  {
-   "data": "Março",
-   "item": "Vence o financiamento provisório do governo americano sancionado por Trump",
-   "regiao": "EUA"
   }
  ],
  "goias": {
@@ -516,7 +468,6 @@
     "aconteceu": "A autorização para a prefeitura tomar até R$ 590 milhões do BNDES e o remanejamento de parte do financiamento de R$ 710 milhões contratado com o Banco do Brasil em 2024 passaram na Comissão de Finanças da Câmara de Goiânia na sexta (11), depois da primeira votação no plenário. O prefeito Sandro Mabel (União Brasil) disse ao Jornal Opção que, se o remanejamento for barrado, a cidade terá de devolver cerca de R$ 200 milhões ao banco, e que a obra na Marginal Botafogo depende da aprovação dos financiamentos. A CCJ aprovou ainda outros oito projetos dele, entre eles um empréstimo de R$ 69,8 milhões da Caixa para drenagem.",
     "importa": "O dinheiro do BNDES e do remanejamento vai para obras contra alagamentos no Jardim Atlântico e na bacia do Córrego Botafogo, pontes e parques. A oposição questiona novos empréstimos enquanto o de 2024 ainda está em execução; a base do prefeito diz que parte das obras originais não avançou e por isso o dinheiro precisa mudar de destino.",
     "observar": "A sessão de hoje (15), em que os projetos que passaram pela Comissão de Finanças, incluindo o empréstimo do BNDES e o remanejamento do Banco do Brasil, vão à votação final; os da CCJ, como o da Caixa, devem ter as duas votações entre hoje e amanhã (16). Mabel diz que a nota de crédito da cidade no Tesouro (Capag) subiu de C para A+, o que facilita empréstimos com juros menores.",
-    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume dívidas que serão pagas com o orçamento da cidade nos próximos anos.",
     "fontes": [
      {
       "nome": "Câmara Municipal de Goiânia",
@@ -530,7 +481,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
      }
-    ]
+    ],
+    "afeta": "Se as obras saírem, pontos que alagam na chuva podem melhorar; em troca, a prefeitura assume dívidas que serão pagas com o orçamento da cidade nos próximos anos."
    },
    {
     "id": "go-inflacao-goiania",
@@ -543,7 +495,6 @@
     "aconteceu": "Segundo o IBGE, os preços em Goiânia subiram 0,97% em novembro, a maior taxa entre as 16 regiões pesquisadas; a média nacional foi de 0,36%. O tomate subiu 31,06% no mês, a cebola 22,87%, a energia elétrica residencial 6,68%, a terceira alta seguida, e as carnes 3,82%. Em 12 meses, a inflação na capital chega a 5,65%, de acordo com o Portal 6.",
     "importa": "Alimentos e luz pesam mais no orçamento de quem ganha menos. A conta de energia em Goiás teve reajuste da Equatorial em outubro, e o tomate já acumula alta de quase 150% no ano.",
     "observar": "Se os preços dos alimentos dão trégua em dezembro e a bandeira tarifária da conta de luz.",
-    "afeta": "Sua ida ao supermercado e a conta de luz ficaram mais caras em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia.",
     "fontes": [
      {
       "nome": "Agência IBGE",
@@ -557,7 +508,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/10/21/conta-de-luz-em-goias-tera-reajuste-de-ate-736-a-partir-desta-quinta-feira-22/"
      }
-    ]
+    ],
+    "afeta": "Sua ida ao supermercado e a conta de luz ficaram mais caras em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia."
    },
    {
     "id": "go-mabel-balanco",
@@ -597,13 +549,13 @@
     "aconteceu": "Durante uma operação da prefeitura para manejo das gameleiras, uma das árvores caiu no sábado (12) sobre a Panificadora Sonho de Mel, na Praça da Cirrose, no Setor Oeste, e também atingiu o Hospital de Queimaduras; ninguém se feriu. A padaria, um bar e uma ala do hospital já estavam interditados pela Defesa Civil, e a praça seguia fechada na segunda, sem previsão de fim dos serviços. Segundo o Mais Goiás, a árvore que caiu não estava entre as duas com retirada recomendada; ela receberia apenas poda, e a prefeitura diz que tinha problemas de sustentação.",
     "importa": "O prefeito Sandro Mabel (União Brasil) responsabilizou o Ministério Público de Goiás, que questionou laudos divergentes da Amma e pediu na Justiça a suspensão temporária da retirada; o MP afirmou em outubro que isso não impedia intervenções emergenciais. O dono da padaria, que emprega 25 pessoas, diz ter avisado a equipe uma hora antes e chamou o caso de \"tragédia anunciada\".",
     "observar": "Se a prefeitura fecha acordo de indenização com o comerciante, o laudo sobre as demais gameleiras e a reabertura da praça.",
-    "afeta": "A Praça da Cirrose segue interditada; quem passa pelo Setor Oeste ou usa o Hospital de Queimaduras deve esperar desvios. O caso reabre a discussão sobre árvores antigas com risco de queda na cidade.",
     "fontes": [
      {
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/mabel-culpa-mp-por-impasse-das-gameleiras-e-fala-em-acordo-com-dono-de-padaria/"
      }
-    ]
+    ],
+    "afeta": "A Praça da Cirrose segue interditada; quem passa pelo Setor Oeste ou usa o Hospital de Queimaduras deve esperar desvios. O caso reabre a discussão sobre árvores antigas com risco de queda na cidade."
    },
    {
     "id": "go-vilela-secretariado",
@@ -616,7 +568,6 @@
     "aconteceu": "O governador Daniel Vilela (MDB) disse que vai anunciar até o fim desta semana os secretários do mandato que começa em 6 de janeiro. Até agora, o único nome novo confirmado é Valentina Jungmann, na nova Secretaria de Enfrentamento à Violência contra a Mulher; José Frederico Lyra Netto deve substituir Fátima Gavioli na Educação, e Renato Brum (Segurança), Rasível Reis (Saúde) e Renata Noleto (Economia) devem continuar, segundo o Diário de Goiás. A coluna de bastidores do Jornal Opção diz que o União Brasil pode ficar com a Agehab e o Detran e que a deputada federal Flávia Morais (MDB) está entre os cotados para secretarias; nada disso foi confirmado pelo governo.",
     "importa": "A equipe vai executar a reforma administrativa aprovada pela Alego num momento de caixa apertado, com 2026 revisado para um déficit de R$ 2,94 bilhões; Vilela diz que as contas estão sob controle. O secretário de Comunicação, Bruno Rocha Lima, afirma que a nova marca busca unificar a comunicação dos órgãos; o custo da mudança não foi informado.",
     "observar": "Os nomes que faltam, sobretudo os dos partidos aliados, e a posse de 6 de janeiro.",
-    "afeta": "Os secretários de Saúde, Educação e Segurança comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; a permanência de nomes indica continuidade nesses serviços.",
     "fontes": [
      {
       "nome": "Rádio Bandeirantes Goiânia",
@@ -630,7 +581,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/bastidores/uniao-brasil-pode-ficar-com-agehab-e-detran-904645/"
      }
-    ]
+    ],
+    "afeta": "Os secretários de Saúde, Educação e Segurança comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; a permanência de nomes indica continuidade nesses serviços."
    },
    {
     "id": "go-vilela-hugo",
@@ -666,7 +618,6 @@
     "aconteceu": "O Ministério Público Eleitoral pediu ao TRE-GO que impeça a diplomação, ou casse o diploma, dos deputados estaduais eleitos Coronel Edson Raiado (PSD), Jamil Calife (PP), Talles Barreto (União Brasil) e Wilde Cambão (União Brasil), segundo o portal Transmissão Política. A acusação diz que cerca de R$ 520 mil do Fundo Partidário, repassados pelo PP nacional à candidata Luana Raiado (PP) para a cota feminina, saíram por Pix em quatro minutos e acabaram nas campanhas dos quatro.",
     "importa": "Recursos reservados a candidaturas de mulheres não podem ser desviados para outras campanhas, e esse tipo de irregularidade já levou a cassações em outros estados. O PP estadual diz que os repasses seguiram uma estratégia eleitoral e não prejudicaram as cotas; os deputados não se manifestaram na reportagem. Não há decisão: o relator deu prazo ao MP para corrigir falhas na ação antes de ouvir as defesas.",
     "observar": "A diplomação de 18 de dezembro e os próximos passos no TRE-GO. Separadamente, 27 dos 41 eleitos têm ao menos um parecer contrário às contas de campanha, o que por si só não leva à cassação.",
-    "afeta": "Se houver cassação, mudam cadeiras na Alego que vota as leis e o orçamento estadual a partir de fevereiro, com a entrada de suplentes.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -676,7 +627,8 @@
       "nome": "Transmissão Política",
       "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/08/contas-eleitorais-deputados-goias-2026/"
      }
-    ]
+    ],
+    "afeta": "Se houver cassação, mudam cadeiras na Alego que vota as leis e o orçamento estadual a partir de fevereiro, com a entrada de suplentes."
    },
    {
     "id": "go-bancada-pec",
@@ -689,7 +641,6 @@
     "aconteceu": "No segundo turno da PEC do ajuste, nesta sexta (11), votaram sim Adriano do Baldy (PP), Célio Silveira (MDB), Adriana Accorsi (PT), Flávia Morais (MDB), Glaustin da Fokus (Podemos), Jeferson Rodrigues (PSDB), José Nelto (União), Lêda Borges (Republicanos), Magda Mofatto (PL), Marussa Boldrin (Republicanos), Professor Alcides (PSDB) e Rubens Otoni (PT), que não tinha votado no primeiro turno. Votaram não Daniel Agrobom (PSD), Gustavo Gayer (PL) e Silvye Alves (União); Ismael Alexandrino (PSD) e Zacharias Calil (MDB) não votaram. No Senado, na quinta, Vanderlan Cardoso (PSD) e Jorge Kajuru (PSB) votaram sim e Wilder Morais (PL) votou não.",
     "importa": "A maioria da bancada goiana acompanhou o governo, inclusive deputados de partidos de oposição, como Magda Mofatto (PL). Gayer, que votou contra, assume uma vaga no Senado em fevereiro. A PEC corta 10% das emendas parlamentares, que bancam obras e equipamentos no estado.",
     "observar": "Como a bancada vota o Orçamento de 2027, previsto para o dia 17.",
-    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027.",
     "fontes": [
      {
       "nome": "Gazeta do Povo",
@@ -699,7 +650,8 @@
       "nome": "Revista Fórum",
       "url": "https://revistaforum.com.br/politica/como-cada-senador-votou-ajuste-fiscal"
      }
-    ]
+    ],
+    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027."
    },
    {
     "id": "go-loa-goiania",
@@ -712,7 +664,6 @@
     "aconteceu": "Aprovada por unanimidade dos 37 vereadores em primeira votação na terça (8), a Lei Orçamentária de 2027 ainda precisa da segunda votação, que, segundo O Hoje, deve acontecer na próxima semana. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo. As 929 emendas impositivas dos vereadores somam cerca de R$ 198,7 milhões.",
     "importa": "É a principal votação do ano na Câmara e define quanto a prefeitura pode gastar em cada área. A Câmara manteve em 23% o limite para a prefeitura remanejar verbas sem nova autorização, e 52,4% das emendas foram para a saúde.",
     "observar": "A votação final e a sanção de Sandro Mabel; depois, se as emendas dos vereadores serão de fato pagas.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -726,7 +677,8 @@
       "nome": "O Hoje (pauta)",
       "url": "https://ohoje.com/2026/12/11/emprestimo-de-r-69-mi-e-outros-onze-projetos-do-paco-avancam-na-camara-de-goiania/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
    },
    {
     "id": "go-loa-estado",
@@ -739,7 +691,6 @@
     "aconteceu": "O prazo para os deputados apresentarem emendas à proposta de orçamento de 2027, que prevê R$ 54,31 bilhões e tem relatoria de Wagner Camargo Neto (Solidariedade), terminou na segunda (14), e a votação final no plenário está prevista para quinta (17). A sessão de hoje (15) e as reuniões das comissões serão em formato híbrido, a pedido de Talles Barreto (União Brasil).",
     "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega logo depois da revisão que leva 2026 a um déficit de quase R$ 3 bilhões. Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e a contribuição de 14,25% paga por aposentados.",
     "observar": "A sessão híbrida de hoje, o parecer do relator com as emendas, a votação de 17 de dezembro e a disputa sobre a contribuição dos aposentados.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
     "fontes": [
      {
       "nome": "Alego (emendas)",
@@ -753,7 +704,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
    },
    {
     "id": "go-sua-nota-iptu",
@@ -766,7 +718,6 @@
     "aconteceu": "A Comissão de Finanças da Câmara de Goiânia aprovou na sexta (11) o programa Sua Nota, Nossa Cidade, com voto contrário de Aava Santiago (PSB), segundo o Jornal Opção. O programa dá créditos a quem pede nota fiscal eletrônica de serviços com CPF ou CNPJ, calculados sobre o ISS recolhido, com limite de 30% para pessoas físicas, 15% para condomínios e 10% para empresas, e eles podem abater até 10% do IPTU de um imóvel indicado; também há sorteios.",
     "importa": "A prefeitura quer combater a sonegação do ISS e aumentar a arrecadação. Na primeira votação, Aava Santiago (PSB), Igor Franco (Podemos), Kátia Maria (PT) e Professor Edward Madureira (PT) votaram contra; Kátia Maria criticou a falta de estimativa do quanto a cidade deixará de arrecadar.",
     "observar": "A votação definitiva no plenário, prevista para hoje (15). Mesmo aprovado, o desconto só começa depois da regulamentação pela prefeitura e da criação do sistema de cadastro, sem data definida; o benefício não é automático.",
-    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -776,7 +727,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/goiania/goiania-avanca-na-camara-com-novo-emprestimo-de-r-590-milhoes-e-revisao-de-investimentos-financiados-pelo-banco-do-brasil-904253/"
      }
-    ]
+    ],
+    "afeta": "Se aprovado, pedir nota fiscal ao contratar serviços em Goiânia, como academia, salão ou oficina, pode render desconto de até 10% no seu IPTU."
    },
    {
     "id": "go-taxa-lixo",
@@ -789,7 +741,6 @@
     "aconteceu": "Entre os oito projetos de Sandro Mabel aprovados pela CCJ da Câmara de Goiânia na sexta (11) está uma alteração no Código Tributário que mexe no IPTU Social, exigindo cadastro no CadÚnico para a isenção total e fixando limites de valor do imóvel, e também na Taxa de Limpeza Pública, segundo O Hoje. Em outubro, o Tribunal de Justiça declarou inconstitucional a fórmula de cálculo da taxa; a prefeitura recorreu e manteve por enquanto os descontos de até 75% e as isenções para baixa renda, com cobrança até dezembro de 2026.",
     "importa": "A taxa vem na conta de água desde julho de 2025 e paga a coleta e a limpeza urbana; segundo a CBN Goiânia, a prefeitura precisa de uma nova lei para seguir cobrando em 2027. O detalhamento de como ficará a cobrança no próximo ano ainda não foi divulgado.",
     "observar": "As duas votações em plenário, previstas para hoje (15) e amanhã (16), e o texto final sobre a taxa de 2027.",
-    "afeta": "Quem tem isenção do IPTU Social deve conferir se está com o CadÚnico em dia. A taxa do lixo vem na sua conta da Saneago.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -799,7 +750,8 @@
       "nome": "CBN Goiânia",
       "url": "https://cbngoiania.com.br/cbn-goiania/taxa-do-lixo-prefeitura-de-goiania-tera-de-aprovar-nova-lei-para-manter-a-cobranca-em-2027-1.3469613"
      }
-    ]
+    ],
+    "afeta": "Quem tem isenção do IPTU Social deve conferir se está com o CadÚnico em dia. A taxa do lixo vem na sua conta da Saneago."
    }
   ],
   "agenda": [
