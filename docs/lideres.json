@@ -1,6 +1,6 @@
 {
- "atualizado": "11/12/2026",
- "nota": "Cúpula do G20 de 2026 nos EUA, prevista para 14 e 15 de dezembro, em Miami. Aprovação: a pesquisa mais recente encontrada de um instituto conhecido em cada país; institutos e perguntas diferem, então os números não são diretamente comparáveis entre países.",
+ "atualizado": "14/12/2026",
+ "nota": "Cúpula do G20 de 2026 nos EUA, em 14 e 15 de dezembro, em Miami. Aprovação: a pesquisa mais recente encontrada de um instituto conhecido em cada país; institutos e perguntas diferem, então os números não são diretamente comparáveis entre países.",
  "membros": [
   {
    "c": "ar",
@@ -294,15 +294,15 @@
    "partido": "Partido Democrático",
    "familia": "Centro-esquerda",
    "aprov": {
-    "v": 40,
-    "d": 50,
+    "v": 35,
+    "d": 54,
     "rotulo": "aprovam",
     "fonte": "Gallup Korea",
-    "data": "1 a 3/12/2026",
-    "url": "https://www.khan.co.kr/en/article/202612041102027"
+    "data": "8 a 10/12/2026",
+    "url": "https://www.koreajoongangdaily.com/korea/lees-approval-rating-hits-new-low-at-35/13018946"
    },
    "eleicao": "Legislativas em abril de 2028",
-   "jogo": "A aprovação patina perto de 40% há dois meses, com críticas à política imobiliária, e a oposição ganhou fôlego nas pesquisas.",
+   "jogo": "A aprovação caiu ao menor nível do mandato, em meio à polêmica do impeachment do presidente da Suprema Corte, Jo Hee-dae, e à indicação de Han Jun-ho para o Ministério do Interior.",
    "placa": "LEE"
   },
   {
