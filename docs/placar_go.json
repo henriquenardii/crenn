@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 00:32",
+ "atualizado": "16/12/2026 06:56",
  "fonte": "Câmara dos Deputados · Dados Abertos",
  "bancada": [
   {
@@ -106,6 +106,79 @@
   }
  ],
  "votacoes": [
+  {
+   "id": "2647154-30",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:42",
+   "proposicao": "MPV 1393/2026",
+   "turno": null,
+   "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de ",
+   "descricao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 365,
+    "Não": 105,
+    "Abstenção": 1,
+    "Obstrução": 0
+   },
+   "governo": "Sim",
+   "votos": {
+    "204412": "Não",
+    "220572": "Sim",
+    "178876": "Sim",
+    "160598": "Sim",
+    "166402": "Não",
+    "204391": "Sim",
+    "220568": "Não",
+    "74371": "Sim",
+    "204390": "Sim",
+    "220567": "Sim",
+    "220569": "Sim",
+    "220565": "Sim",
+    "220566": "Sim",
+    "204419": "Sim",
+    "121948": "Sim",
+    "220571": "Sim"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647154"
+  },
+  {
+   "id": "2660024-26",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:04",
+   "proposicao": "PLP 321/2026",
+   "turno": null,
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no ",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 361,
+    "Não": 105,
+    "Abstenção": 0,
+    "Obstrução": 0
+   },
+   "governo": "Sim",
+   "votos": {
+    "178876": "Sim",
+    "220565": "Sim",
+    "204391": "Sim",
+    "220570": "Sim",
+    "204390": "Sim",
+    "220569": "Sim",
+    "121948": "Sim",
+    "160598": "Sim",
+    "166402": "Não",
+    "220568": "Não",
+    "204419": "Sim",
+    "220566": "Sim",
+    "220567": "Sim",
+    "220571": "Sim",
+    "204412": "Sim"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660024"
+  },
   {
    "id": "2119881-454",
    "casa": "Câmara",
@@ -316,74 +389,6 @@
     "220566": "Sim"
    },
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481"
-  },
-  {
-   "id": "2341099-75",
-   "casa": "Câmara",
-   "data": "2026-12-02",
-   "hora": "20:18",
-   "proposicao": "PLP 150/2022",
-   "turno": null,
-   "ementa": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezem",
-   "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, ressalvado o destaque. Sim: 396; Não: 41; Total: 437.",
-   "aprovada": true,
-   "placar": {
-    "Sim": 396,
-    "Não": 41,
-    "Abstenção": 0,
-    "Obstrução": 0
-   },
-   "governo": "Sim",
-   "votos": {
-    "166402": "Sim",
-    "204419": "Sim",
-    "220570": "Sim",
-    "220572": "Sim",
-    "220569": "Sim",
-    "204412": "Sim",
-    "220568": "Não",
-    "220567": "Sim",
-    "220571": "Sim",
-    "204390": "Sim",
-    "121948": "Sim",
-    "178876": "Sim",
-    "204391": "Sim"
-   },
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341099"
-  },
-  {
-   "id": "2636164-37",
-   "casa": "Câmara",
-   "data": "2026-12-02",
-   "hora": "18:33",
-   "proposicao": "PL 3402/2026",
-   "turno": null,
-   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
-   "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: 1; Total: 410.",
-   "aprovada": true,
-   "placar": {
-    "Sim": 295,
-    "Não": 114,
-    "Abstenção": 1,
-    "Obstrução": 0
-   },
-   "governo": "Sim",
-   "votos": {
-    "166402": "Não",
-    "220571": "Não",
-    "178876": "Sim",
-    "220569": "Sim",
-    "220568": "Não",
-    "74371": "Sim",
-    "204412": "Não",
-    "204390": "Sim",
-    "204419": "Sim",
-    "204391": "Sim",
-    "220566": "Sim",
-    "121948": "Sim",
-    "220567": "Sim"
-   },
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636164"
   }
  ]
 }
