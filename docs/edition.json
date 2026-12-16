@@ -436,41 +436,6 @@
    "data": "30 dez",
    "item": "Prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer",
    "regiao": "Brasil / EUA"
-  },
-  {
-   "data": "31 dez–2 jan",
-   "item": "Trégua de Ano-Novo na Ucrânia",
-   "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "1º jan",
-   "item": "Começa a transição da reforma tributária: CBS substitui PIS e Cofins; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
-   "regiao": "Brasil / Irã"
-  },
-  {
-   "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "6–8 jan",
-   "item": "Trégua do Natal ortodoxo na Ucrânia",
-   "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "10 jan",
-   "item": "Fim do prazo atual da trégua comercial EUA–China, que Trump diz que vai prorrogar",
-   "regiao": "EUA / China"
-  },
-  {
-   "data": "14 jan",
-   "item": "Audiência nos EUA sobre a tarifa adicional sobre aviões, que atinge a Embraer",
-   "regiao": "Brasil / EUA"
-  },
-  {
-   "data": "Março",
-   "item": "Vence o financiamento provisório do governo americano sancionado por Trump",
-   "regiao": "EUA"
   }
  ],
  "goias": {
@@ -487,7 +452,6 @@
     "aconteceu": "Em sessão hoje (15), a Câmara de Goiânia aprovou em votação final, com nove votos contrários, a autorização para a prefeitura contratar R$ 590 milhões do BNDES, com garantia da União, para oito frentes de drenagem, mobilidade e recuperação ambiental, como o controle de cheias e a requalificação da Marginal Botafogo. Também passou em última votação o pedido para remanejar até 50% do empréstimo de R$ 710 milhões feito com o Banco do Brasil em 2024, na gestão Rogério Cruz. O programa Fomenta Goiânia, com convênio com a GoiásFomento, foi aprovado em primeira votação.",
     "importa": "Os projetos são a base do pacote de obras de Sandro Mabel (União Brasil) até 2028; o líder do prefeito, Wellington Bessa, disse que parte das obras originais do empréstimo antigo não será feita e que a Marginal Botafogo terá mais de R$ 400 milhões. A vereadora Kátia Maria (PT) acionou o Ministério Público e a Justiça, alegando que o financiamento é genérico e que recursos previstos para saúde e educação podem mudar de destino; Welton Lemos (Novo), presidente da Comissão de Finanças, defendeu a capacidade de pagamento da cidade.",
     "observar": "A sanção de Mabel, a resposta do MP e da Justiça à ação de Kátia Maria e o andamento do empréstimo de R$ 69 milhões da Caixa para drenagem.",
-    "afeta": "Se as obras saírem, pontos que alagam na chuva, como a região da Marginal Botafogo, podem melhorar; em troca, a cidade assume dívidas que serão pagas com o orçamento municipal nos próximos anos.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -501,7 +465,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/emprestimos-mudancas-tributarias-e-incentivos-camara-avanca-com-agenda-de-mabel-905272/"
      }
-    ]
+    ],
+    "afeta": "Se as obras saírem, pontos que alagam na chuva, como a região da Marginal Botafogo, podem melhorar; em troca, a cidade assume dívidas que serão pagas com o orçamento municipal nos próximos anos."
    },
    {
     "id": "go-codigo-tributario",
@@ -514,7 +479,6 @@
     "aconteceu": "A Câmara de Goiânia aprovou hoje em primeira votação, com 11 votos contrários, as mudanças de Sandro Mabel no Código Tributário Municipal. Pelo texto, a isenção total do IPTU Social passa a exigir cadastro no CadÚnico; quem não estiver cadastrado terá desconto de 50%, e o valor venal máximo para o benefício sobe de R$ 181,6 mil para R$ 185 mil. A taxa do lixo deixa de ser cobrada de quem não paga IPTU ou tem o desconto de 50%, a correção de débitos troca a Selic pelo IPCA a partir de 1º de janeiro e são criadas taxas para aprovação de projetos urbanísticos (de R$ 5,4 mil a R$ 61 mil) e para publicações no Diário Oficial.",
     "importa": "A prefeitura também passa a usar georreferenciamento e imagens de satélite para identificar mudanças nos imóveis, o que pode atualizar o IPTU de quem ampliou a casa. Lucas Kitão (Mobiliza) criticou a nova taxa de projetos e o fim do desconto de 50% no IPTU de imóveis em construção, que, segundo ele, encarece obras.",
     "observar": "A segunda votação, necessária para o texto valer, prevista antes do recesso.",
-    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou ou reformou o imóvel sem atualizar o cadastro pode ver o IPTU subir com a fiscalização por satélite.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -524,7 +488,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/emprestimos-mudancas-tributarias-e-incentivos-camara-avanca-com-agenda-de-mabel-905272/"
      }
-    ]
+    ],
+    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou ou reformou o imóvel sem atualizar o cadastro pode ver o IPTU subir com a fiscalização por satélite."
    },
    {
     "id": "go-sua-nota-iptu",
@@ -537,7 +502,6 @@
     "aconteceu": "A Câmara de Goiânia aprovou hoje em votação final o programa Sua Nota, Nossa Cidade, de autoria da prefeitura, que segue para sanção de Sandro Mabel. Quem pedir nota fiscal de serviços contratados na capital, com cadastro prévio, acumula créditos sobre o ISS recolhido: até 30% para pessoas físicas, 15% para condomínios e 10% para empresas. Os créditos podem abater até 10% do IPTU de um imóvel.",
     "importa": "A prefeitura quer reduzir a sonegação do ISS. A vereadora Kátia Maria (PT) apoia a ideia, mas criticou a falta de estudo sobre quanto a cidade deixará de arrecadar.",
     "observar": "A sanção e a regulamentação: o desconto só começa depois que a prefeitura criar o sistema de cadastro, ainda sem data.",
-    "afeta": "Pedir nota fiscal com CPF em academia, salão, oficina ou outros serviços em Goiânia pode render desconto no seu IPTU, mas é preciso se cadastrar quando o sistema abrir.",
     "fontes": [
      {
       "nome": "Câmara Municipal de Goiânia",
@@ -547,7 +511,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/emprestimos-mudancas-tributarias-e-incentivos-camara-avanca-com-agenda-de-mabel-905272/"
      }
-    ]
+    ],
+    "afeta": "Pedir nota fiscal com CPF em academia, salão, oficina ou outros serviços em Goiânia pode render desconto no seu IPTU, mas é preciso se cadastrar quando o sistema abrir."
    },
    {
     "id": "go-alego-pacote",
@@ -560,7 +525,6 @@
     "aconteceu": "A Governadoria enviou na segunda (14) nove matérias à Assembleia, lidas na sessão de hoje e encaminhadas à Comissão Mista, com previsão de análise ainda nesta semana. Entre elas estão alterações no Código Tributário do Estado, a incorporação de 11 convênios de ICMS do Confaz que prorrogam benefícios fiscais até 2027 ou 2028 (inclusive para medicamentos, agricultura familiar e alimentação escolar), mudanças na lei do Ipasgo Saúde, uma nova Política Estadual de Resíduos Sólidos e um veto a projeto sobre passe-livre e meio-passe no transporte intermunicipal. Na terça (15), a Comissão Mista da Alego validou projetos do Executivo, e o governo enviou mais um pacote para a última semana de votações antes do recesso.",
     "importa": "Segundo a Alego, parte das propostas adapta a legislação goiana à reforma tributária, que começa a valer em janeiro. A tramitação rápida repete o padrão das últimas semanas, em que a base aprovou pacotes do governo em poucos dias, sob críticas da oposição pela falta de debate.",
     "observar": "As votações na Comissão Mista e no plenário, junto com o orçamento estadual, previsto para quinta (17).",
-    "afeta": "Mudanças no Ipasgo mexem com o plano de saúde de servidores estaduais e dependentes, e os convênios de ICMS influenciam o preço de produtos como medicamentos.",
     "fontes": [
      {
       "nome": "Alego",
@@ -574,7 +538,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/opiniao/coluna-giro/daniel-envia-novo-pacote-de-projetos-para-a-ultima-semana-de-votac-es-da-alego-1.3491420"
      }
-    ]
+    ],
+    "afeta": "Mudanças no Ipasgo mexem com o plano de saúde de servidores estaduais e dependentes, e os convênios de ICMS influenciam o preço de produtos como medicamentos."
    },
    {
     "id": "go-bonus-professores",
@@ -587,13 +552,13 @@
     "aconteceu": "O prefeito Sandro Mabel anunciou na terça (15) um bônus para professores e servidores da rede municipal de ensino, pago em duas parcelas: metade em dezembro e metade em janeiro. Professores recebem R$ 5 mil (30 horas semanais), R$ 6,6 mil (40 horas) ou R$ 10 mil (60 horas); diretores, até R$ 12 mil; e servidores administrativos, até R$ 2,5 mil. O projeto (PL 776/2026) ainda está na Câmara, e o presidente da Casa, Anselmo Pereira, quer votá-lo em regime de urgência.",
     "importa": "O critério mistura assiduidade individual e resultados coletivos de aprendizagem e frequência escolar em 2026. É um gasto relevante num ano em que a prefeitura também negocia empréstimos e mudanças no IPTU.",
     "observar": "Se a Câmara aprova o projeto a tempo de a primeira parcela cair ainda em dezembro.",
-    "afeta": "Se você é professor ou servidor da rede municipal, pode receber a primeira parcela ainda este mês, caso a Câmara aprove o projeto nos próximos dias.",
     "fontes": [
      {
       "nome": "Portal 6",
       "url": "https://portal6.com.br/2026/12/15/mabel-garante-bonus-de-ate-r-10-mil-para-professores-de-goiania-e-preve-pagamento-da-primeira-parcela-ainda-em-dezembro/"
      }
-    ]
+    ],
+    "afeta": "Se você é professor ou servidor da rede municipal, pode receber a primeira parcela ainda este mês, caso a Câmara aprove o projeto nos próximos dias."
    },
    {
     "id": "go-inflacao-goiania",
@@ -606,7 +571,6 @@
     "aconteceu": "Segundo o IBGE, os preços em Goiânia subiram 0,97% em novembro, a maior taxa entre as 16 regiões pesquisadas; a média nacional foi de 0,36%. O tomate subiu 31,06% no mês, a cebola 22,87%, a energia elétrica residencial 6,68%, a terceira alta seguida, e as carnes 3,82%. Em 12 meses, a inflação na capital chega a 5,65%, de acordo com o Portal 6.",
     "importa": "Alimentos e luz pesam mais no orçamento de quem ganha menos. A ata do Copom divulgada hoje indica juros altos por mais tempo, o que mantém o crédito caro.",
     "observar": "Se os preços dos alimentos dão trégua em dezembro e a bandeira tarifária da conta de luz.",
-    "afeta": "O supermercado e a conta de luz ficaram mais caros em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia.",
     "fontes": [
      {
       "nome": "Agência IBGE",
@@ -616,7 +580,8 @@
       "nome": "Portal 6",
       "url": "https://portal6.com.br/2026/12/11/com-alta-nos-precos-dos-alimentos-e-da-energia-eletrica-inflacao-em-goiania-e-quase-tres-vezes-maior-que-a-media-nacional/"
      }
-    ]
+    ],
+    "afeta": "O supermercado e a conta de luz ficaram mais caros em Goiânia do que no resto do país; vale comparar preços de hortifrúti e acompanhar o consumo de energia."
    },
    {
     "id": "go-vilela-secretariado",
@@ -629,7 +594,6 @@
     "aconteceu": "O governador Daniel Vilela (MDB) prometeu anunciar na segunda (21) quase todos os secretários do mandato que começa em janeiro, com as atribuições de cada pasta; a Secretaria de Minas e Energia ainda está em negociação. Antes, ele falava em anunciar até o fim desta semana. Vilela também disse ver incertezas nos efeitos da reforma tributária sobre investimentos e citou como alternativas um distrito de inovação voltado à inteligência artificial e a ampliação da mineração, especialmente de terras raras.",
     "importa": "A nova equipe vai executar a reforma administrativa aprovada pela Alego num momento de caixa apertado. Com a reforma tributária, os incentivos fiscais que atraíram indústrias para Goiás perdem força ao longo dos próximos anos; Vilela diz acreditar que o estado não perderá investimentos, mas admite trabalhar com alternativas caso empresas se mudem.",
     "observar": "Os nomes de segunda, sobretudo os dos partidos aliados, e a posse de 6 de janeiro.",
-    "afeta": "Os secretários de Saúde, Educação e Segurança comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; a reforma tributária pode afetar empregos na indústria goiana.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -639,7 +603,8 @@
       "nome": "Rádio Bandeirantes Goiânia",
       "url": "https://radiobandeirantesgoiania.com.br/daniel-vilela-afirma-que-anunciara-maior-parte-dos-novos-secretarios-ate-o-fim-da-semana"
      }
-    ]
+    ],
+    "afeta": "Os secretários de Saúde, Educação e Segurança comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; a reforma tributária pode afetar empregos na indústria goiana."
    },
    {
     "id": "go-loa-estado",
@@ -652,7 +617,6 @@
     "aconteceu": "A proposta de orçamento de 2027, que prevê R$ 54,31 bilhões e tem relatoria de Wagner Camargo Neto (Solidariedade), teve o prazo de emendas encerrado na segunda (14), e a votação final no plenário está prevista para quinta (17).",
     "importa": "O orçamento precisa caber nas regras do Propag, o programa federal de renegociação das dívidas dos estados, e chega depois da revisão que leva 2026 a um déficit de quase R$ 3 bilhões. Na audiência pública, a oposição questionou os investimentos em saúde, educação e na UEG e a contribuição de 14,25% paga por aposentados.",
     "observar": "O parecer do relator com as emendas e a votação de quinta.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado.",
     "fontes": [
      {
       "nome": "Alego",
@@ -662,7 +626,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, segurança e rodovias, e mexe no bolso de aposentados do estado."
    },
    {
     "id": "go-mp-cassacao-deputados",
@@ -675,13 +640,13 @@
     "aconteceu": "O Ministério Público Eleitoral pediu ao TRE-GO que impeça a diplomação, ou casse o diploma, dos deputados estaduais eleitos Coronel Edson Raiado (PSD), Jamil Calife (PP), Talles Barreto (União Brasil) e Wilde Cambão (União Brasil), segundo o portal Transmissão Política. A acusação diz que cerca de R$ 520 mil do Fundo Partidário, repassados pelo PP nacional à candidata Luana Raiado (PP) para a cota feminina, saíram por Pix em quatro minutos e acabaram nas campanhas dos quatro.",
     "importa": "Recursos reservados a candidaturas de mulheres não podem ser desviados para outras campanhas. O PP estadual diz que os repasses seguiram uma estratégia eleitoral e não prejudicaram as cotas. Não há decisão: o relator deu prazo ao MP para corrigir falhas na ação antes de ouvir as defesas.",
     "observar": "A diplomação de sexta (18) e os próximos passos no TRE-GO.",
-    "afeta": "Se houver cassação, mudam cadeiras na Alego que vota as leis e o orçamento estadual a partir de fevereiro, com a entrada de suplentes.",
     "fontes": [
      {
       "nome": "Transmissão Política",
       "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/11/mp-pede-cassacao-deputados-estaduais-goias-2026/"
      }
-    ]
+    ],
+    "afeta": "Se houver cassação, mudam cadeiras na Alego que vota as leis e o orçamento estadual a partir de fevereiro, com a entrada de suplentes."
    },
    {
     "id": "go-bancada-pec",
@@ -694,7 +659,6 @@
     "aconteceu": "No segundo turno da PEC do ajuste, na sexta (11), votaram sim Adriano do Baldy (PP), Célio Silveira (MDB), Adriana Accorsi (PT), Flávia Morais (MDB), Glaustin da Fokus (Podemos), Jeferson Rodrigues (PSDB), José Nelto (União), Lêda Borges (Republicanos), Magda Mofatto (PL), Marussa Boldrin (Republicanos), Professor Alcides (PSDB) e Rubens Otoni (PT). Votaram não Daniel Agrobom (PSD), Gustavo Gayer (PL) e Silvye Alves (União); Ismael Alexandrino (PSD) e Zacharias Calil (MDB) não votaram. No Senado, Vanderlan Cardoso (PSD) e Jorge Kajuru (PSB) votaram sim e Wilder Morais (PL) votou não.",
     "importa": "A maioria da bancada goiana acompanhou o governo, inclusive deputados de partidos de oposição, como Magda Mofatto (PL). A PEC corta 10% das emendas parlamentares, que bancam obras e equipamentos no estado.",
     "observar": "Como a bancada vota a LDO e o Orçamento de 2027; a sessão do Congresso ficou para quinta (17).",
-    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027.",
     "fontes": [
      {
       "nome": "Gazeta do Povo",
@@ -704,7 +668,8 @@
       "nome": "Revista Fórum",
       "url": "https://revistaforum.com.br/politica/como-cada-senador-votou-ajuste-fiscal"
      }
-    ]
+    ],
+    "afeta": "O corte nas emendas reduz o dinheiro federal que chega a Goiás e Goiânia para obras e equipamentos em 2027."
    },
    {
     "id": "go-loa-goiania",
@@ -717,7 +682,6 @@
     "aconteceu": "Aprovada por unanimidade em primeira votação na terça (8), a Lei Orçamentária de 2027 ainda precisa da segunda votação, que, segundo O Hoje, deve acontecer na próxima semana. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo.",
     "importa": "É a principal votação do ano na Câmara e define quanto a prefeitura pode gastar em cada área. As 929 emendas impositivas dos vereadores somam cerca de R$ 198,7 milhões, 52,4% delas para a saúde.",
     "observar": "A votação final e a sanção de Sandro Mabel.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -727,7 +691,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-de-goiania-aprova-loa-de-2027-com-orcamento-superior-a-r-11-bilhoes-903428/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
    },
    {
     "id": "go-mabel-balanco",
@@ -740,7 +705,6 @@
     "aconteceu": "Em entrevista coletiva na segunda (14), o prefeito Sandro Mabel (União Brasil) apresentou investimentos de 2026 que o Jornal Opção registra em R$ 922 milhões e anunciou um pacote de cerca de 250 obras a serem licitadas a partir de 2027, com 1.400 km de recapeamento, piscinões contra alagamentos nos córregos Botafogo e Cascavel e 41 unidades de saúde, sendo 9 UPAs e 32 UBSs. Ele disse que pode disputar a reeleição em 2028 e que espera o apoio de Ronaldo Caiado.",
     "importa": "Os números são da própria prefeitura e ainda não foram auditados, e parte do pacote depende dos empréstimos aprovados hoje pela Câmara.",
     "observar": "As licitações dos piscinões e o calendário das novas unidades de saúde.",
-    "afeta": "Se sair do papel, o pacote promete menos buracos e alagamentos e postos de saúde mais perto de casa; por enquanto são promessas sem datas exatas.",
     "fontes": [
      {
       "nome": "Jornal Opção",
@@ -754,7 +718,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/mabel-deixa-a-disputa-da-reeleic-o-em-2028-em-aberto-1.3491789"
      }
-    ]
+    ],
+    "afeta": "Se sair do papel, o pacote promete menos buracos e alagamentos e postos de saúde mais perto de casa; por enquanto são promessas sem datas exatas."
    }
   ],
   "agenda": [
