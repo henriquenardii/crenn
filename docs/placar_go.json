@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026 06:56",
+ "atualizado": "17/12/2026 06:53",
  "fonte": "Câmara dos Deputados · Dados Abertos",
  "bancada": [
   {
@@ -106,6 +106,42 @@
   }
  ],
  "votacoes": [
+  {
+   "id": "2364109-60",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:38",
+   "proposicao": "PL 2720/2023",
+   "turno": null,
+   "ementa": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta.\n\n NOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra",
+   "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, exceto a parte em que suprime parcialmente o artigo primeiro do texto aprovado pela Câmara. Sim: 410; Não: 19; Abstenção: 7; Total: 436.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 410,
+    "Não": 19,
+    "Abstenção": 7,
+    "Obstrução": 16
+   },
+   "governo": "Sim",
+   "votos": {
+    "220571": "Sim",
+    "220565": "Sim",
+    "160598": "Sim",
+    "178876": "Sim",
+    "220567": "Sim",
+    "204419": "Sim",
+    "74371": "Sim",
+    "220568": "Sim",
+    "204391": "Sim",
+    "204412": "Sim",
+    "220570": "Sim",
+    "220569": "Não",
+    "204390": "Sim",
+    "121948": "Sim",
+    "220566": "Sim"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364109"
+  },
   {
    "id": "2647154-30",
    "casa": "Câmara",
@@ -353,42 +389,6 @@
     "220567": "Sim"
    },
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
-  },
-  {
-   "id": "2562481-46",
-   "casa": "Câmara",
-   "data": "2026-12-03",
-   "hora": "16:59",
-   "proposicao": "PL 4675/2025",
-   "turno": null,
-   "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
-   "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473.",
-   "aprovada": true,
-   "placar": {
-    "Sim": 311,
-    "Não": 160,
-    "Abstenção": 2,
-    "Obstrução": 0
-   },
-   "governo": "Sim",
-   "votos": {
-    "160598": "Sim",
-    "204391": "Sim",
-    "204419": "Sim",
-    "178876": "Sim",
-    "220571": "Não",
-    "166402": "Não",
-    "220572": "Não",
-    "204412": "Não",
-    "74371": "Sim",
-    "220568": "Não",
-    "220567": "Sim",
-    "204390": "Sim",
-    "220569": "Não",
-    "121948": "Sim",
-    "220566": "Sim"
-   },
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481"
   }
  ]
 }
