@@ -526,51 +526,6 @@
    "data": "31 dez–2 jan",
    "item": "Trégua de Ano-Novo na Ucrânia",
    "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "1º jan",
-   "item": "Novo salário mínimo passa a valer; data oficial da nova fase da reforma tributária, que pode passar para março se o STF homologar o acordo; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
-   "regiao": "Brasil / Irã"
-  },
-  {
-   "data": "3 jan",
-   "item": "Posse do novo Congresso dos EUA; antes disso termina o prazo de 15 dias para os parlamentares tentarem barrar as vendas de armas a Israel",
-   "regiao": "EUA / Israel"
-  },
-  {
-   "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "6–8 jan",
-   "item": "Trégua do Natal ortodoxo na Ucrânia",
-   "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "10 jan",
-   "item": "Fim do prazo atual da trégua comercial EUA–China, que Trump diz que vai prorrogar",
-   "regiao": "EUA / China"
-  },
-  {
-   "data": "14 jan",
-   "item": "Audiência nos EUA sobre a tarifa adicional sobre aviões, que atinge a Embraer",
-   "regiao": "Brasil / EUA"
-  },
-  {
-   "data": "Fevereiro",
-   "item": "STF retoma os trabalhos; julgamento do marco temporal deve ser remarcado no plenário presencial",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "1º mar",
-   "item": "Começa a cobrança da CBS, do IBS e do Imposto Seletivo, se o STF homologar o acordo; passa a valer o limite do Banco Central de R$ 7 mil para o uso de dinheiro recebido à noite, nos fins de semana e feriados",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Março",
-   "item": "Vence o financiamento provisório do governo americano sancionado por Trump",
-   "regiao": "EUA"
   }
  ],
  "goias": {
@@ -587,7 +542,6 @@
     "aconteceu": "A Assembleia Legislativa tem sessão extraordinária nesta segunda (21), às 15h, para concluir o orçamento estadual de 2027, estimado em R$ 54,3 bilhões. A votação parou na quinta, quando Antônio Gomide e Bia de Lima, do PT, pediram mais tempo na Comissão de Finanças; antes da sessão, eles têm reunião com a secretária da Economia, Renata Noleto. O relator, Wagner Camargo Neto (Solidariedade), rejeitou a emenda de Gomide que ampliava em cerca de R$ 80 milhões o dinheiro da UEG e acolheu só R$ 2 milhões de outra. Também falta a votação final do bônus dos servidores da educação estadual, cujo teto sobe para R$ 66 milhões: segundo O Popular, ele passou apenas em primeiro turno.",
     "importa": "A oposição e a universidade reclamam de menos dinheiro para custeio; o governo nega cortes e diz que o orçamento total da UEG sobe 1,47%, para R$ 566,7 milhões. O estado precisa caber nas regras do programa federal de renegociação de dívidas.",
     "observar": "Se há acordo na reunião com a Economia; se não der tempo, há sessão reservada na terça (22), também às 15h.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você é servidor da educação estadual, o bônus ligado ao Ideb ainda depende da votação de hoje.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -601,7 +555,8 @@
       "nome": "Alego",
       "url": "https://portal.al.go.leg.br/noticias/169429"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você é servidor da educação estadual, o bônus ligado ao Ideb ainda depende da votação de hoje."
    },
    {
     "id": "go-bonus-professores",
@@ -614,7 +569,6 @@
     "aconteceu": "O projeto que cria o bônus dos servidores da educação municipal entrou na pauta de uma reunião extraordinária da CCJ da Câmara de Goiânia na terça (22), às 8h, segundo o jornal O Hoje; antes, O Popular havia informado a data de segunda (21) e o Jornal Opção, a de quarta (23). A ideia é votar em primeiro turno no plenário no mesmo dia e sancionar até quinta (24). O valor vai até R$ 2,5 mil para administrativos, de R$ 5 mil a R$ 10 mil para professores e até R$ 12 mil para diretores, em duas parcelas, em dezembro e janeiro. A primeira tentativa, no dia 16, acabou sem votação, em meio a protestos.",
     "importa": "O impacto é de R$ 73 milhões. Quem tem duas faltas sem justificativa ou 21 dias de afastamento, inclusive por licença médica, perde tudo: dos 18.580 vínculos elegíveis, 15.176 cumprem as regras. A relatora, Kátia Maria (PT), pede para tirar as licenças de saúde da conta; a prefeitura manteve o texto e defende o critério de assiduidade.",
     "observar": "Se a CCJ vota na terça e se dá tempo de fazer as duas votações em plenário para pagar a primeira parcela ainda neste mês.",
-    "afeta": "Se você trabalha na rede municipal de ensino, a primeira parcela só sai em dezembro se tudo for aprovado nos próximos dias; faltas e licenças médicas podem zerar o valor.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -628,7 +582,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/camara-municipal/sessao-da-ccjr-e-encerrada-e-votacao-do-bonus-da-educacao-e-cancelada-905569/"
      }
-    ]
+    ],
+    "afeta": "Se você trabalha na rede municipal de ensino, a primeira parcela só sai em dezembro se tudo for aprovado nos próximos dias; faltas e licenças médicas podem zerar o valor."
    },
    {
     "id": "go-vilela-secretariado",
@@ -641,7 +596,6 @@
     "aconteceu": "O governador Daniel Vilela (MDB) adiou de segunda (21) para quarta (23) o anúncio oficial do novo secretariado, segundo O Popular, porque ainda negocia nomes. Dos 28 cargos do primeiro escalão na nova estrutura, 12 têm titular confirmado e 16 continuam sem definição divulgada, entre eles pastas consideradas estratégicas. Na sexta, na diplomação, ele havia prometido a lista para hoje. A cúpula da Segurança Pública será mantida, e Rafael Luz deve assumir o Ipasgo Saúde, segundo a CBN Goiânia.",
     "importa": "A equipe vai aplicar a reforma administrativa que passa a valer em 6 de janeiro, com caixa mais apertado. O adiamento mostra que a divisão de espaço entre os partidos aliados ainda não fechou; o governador fala em diálogo.",
     "observar": "Os nomes de quarta, sobretudo para a nova Secretaria de Minas e Energia e a InvestGO.",
-    "afeta": "Os secretários comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; por enquanto, os serviços seguem com as equipes atuais.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -651,7 +605,8 @@
       "nome": "CBN Goiânia",
       "url": "https://cbngoiania.com.br/cbn-goiania/daniel-vilela-deve-anunciar-novo-secretariado-1.3493615"
      }
-    ]
+    ],
+    "afeta": "Os secretários comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; por enquanto, os serviços seguem com as equipes atuais."
    },
    {
     "id": "go-shoppings-horario",
@@ -664,7 +619,6 @@
     "aconteceu": "O desembargador Marcelo Nogueira Pedra, do Tribunal Regional do Trabalho de Goiás, suspendeu em liminar a regra que faria lojas de shoppings e galerias funcionarem só das 11h às 21h a partir de 1º de janeiro. A mudança estava num acordo entre o sindicato dos lojistas (Sindilojas-GO) e o dos comerciários (Seceg) para adaptar o setor ao fim da escala 6x1. O pedido foi do Secovi-GO, que representa condomínios e imobiliárias e diz que os shoppings não foram ouvidos. As multas a quem mantivesse o horário antigo também foram suspensas.",
     "importa": "A decisão não mexe na escala 5x2: continuam valendo as duas folgas por semana e o limite de 42 horas, sem corte de salário, com turnos divididos entre equipes. Os dois sindicatos dizem que vão cumprir a liminar, mas estudam medidas para defender o acordo.",
     "observar": "Se haverá recurso antes de 1º de janeiro, já que a decisão é provisória.",
-    "afeta": "Para as compras, nada muda em janeiro: as lojas de shopping podem abrir das 10h às 22h. Se você trabalha nelas, as duas folgas semanais continuam garantidas.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -678,7 +632,8 @@
       "nome": "CBN Goiânia",
       "url": "https://cbngoiania.com.br/tarde-cbn/justica-do-trabalho-suspende-acordo-que-restringia-horario-de-shoppings-em-goias-1.3493755"
      }
-    ]
+    ],
+    "afeta": "Para as compras, nada muda em janeiro: as lojas de shopping podem abrir das 10h às 22h. Se você trabalha nelas, as duas folgas semanais continuam garantidas."
    },
    {
     "id": "go-codigo-tributario",
@@ -691,7 +646,6 @@
     "aconteceu": "A Câmara de Goiânia aprovou na terça (15) em primeira votação, com 11 votos contrários, as mudanças de Sandro Mabel no Código Tributário Municipal. Pelo texto, a isenção total do IPTU Social passa a exigir cadastro no CadÚnico; quem não estiver cadastrado terá desconto de 50%, e o valor venal máximo para o benefício sobe de R$ 181,6 mil para R$ 185 mil. A taxa do lixo deixa de ser cobrada de quem não paga IPTU ou tem o desconto de 50%, a correção de débitos troca a Selic pelo IPCA a partir de 1º de janeiro e são criadas taxas para aprovação de projetos urbanísticos (de R$ 5,4 mil a R$ 61 mil) e para publicações no Diário Oficial.",
     "importa": "A prefeitura também passa a usar georreferenciamento e imagens de satélite para identificar mudanças nos imóveis, o que pode atualizar o IPTU de quem ampliou a casa. Lucas Kitão (Mobiliza) criticou a nova taxa de projetos e o fim do desconto de 50% no IPTU de imóveis em construção, que, segundo ele, encarece obras.",
     "observar": "A segunda votação, necessária para o texto valer, prevista antes do recesso.",
-    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou ou reformou o imóvel sem atualizar o cadastro pode ver o IPTU subir com a fiscalização por satélite.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -701,7 +655,8 @@
       "nome": "Câmara de Goiânia",
       "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/comissao-aprova-alteracoes-no-codigo-tributario-3"
      }
-    ]
+    ],
+    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou ou reformou o imóvel sem atualizar o cadastro pode ver o IPTU subir com a fiscalização por satélite."
    },
    {
     "id": "go-camara-cargos",
@@ -714,7 +669,6 @@
     "aconteceu": "A Mesa Diretora da Câmara apresentou na quinta (17) um projeto de lei complementar que cria 120 cargos de assessor especial, de livre nomeação, com salários de R$ 3.181,15 a R$ 12.212,64, a um custo estimado de R$ 692,3 mil por mês, segundo levantamento do O Popular confirmado pela Câmara. O texto também reajusta em 12,38% os salários dos servidores efetivos da Casa e mantém o vale-alimentação em R$ 511,28, ao desvincular o benefício do salário. Na sexta (18), o presidente Romário Policarpo (Cidadania) disse que a proposta foi feita em comum acordo com o sucessor, Thialu Guiotti (Avante), e que fortalece a independência do Legislativo.",
     "importa": "A justificativa do projeto não informa quantos cargos serão criados nem o percentual do reajuste, números que só apareceram na comparação das tabelas. A diretoria financeira estima impacto de 3,4% do duodécimo, o dinheiro que a prefeitura repassa à Câmara; críticos apontam o momento, no fim do ano e da gestão, e o histórico de alta dos comissionados na Casa.",
     "observar": "Quando o projeto vai a votação, se antes ou depois do recesso, e a reação dos vereadores de oposição.",
-    "afeta": "O dinheiro sai do orçamento da Câmara, que é parte do orçamento da cidade: mais gasto com pessoal no Legislativo é menos margem para outras despesas do município.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -724,7 +678,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/ampliac-o-do-numero-comissionados-fortalece-independencia-do-legislativo-diz-policarpo-1.3493372"
      }
-    ]
+    ],
+    "afeta": "O dinheiro sai do orçamento da Câmara, que é parte do orçamento da cidade: mais gasto com pessoal no Legislativo é menos margem para outras despesas do município."
    },
    {
     "id": "go-loa-goiania",
@@ -737,7 +692,6 @@
     "aconteceu": "Aprovada por unanimidade em primeira votação no dia 8, a Lei Orçamentária de 2027 ainda precisa da segunda votação, sem data divulgada até o fechamento desta edição. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo.",
     "importa": "É a principal votação do ano na Câmara e define quanto a prefeitura pode gastar em cada área. Segundo levantamento da Tribuna do Planalto publicado no sábado (19), as emendas impositivas dos vereadores somam R$ 198,79 milhões, com cerca de R$ 5,3 milhões por vereador e mais da metade do valor destinada à saúde.",
     "observar": "A votação final e a sanção de Sandro Mabel.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -751,7 +705,8 @@
       "nome": "Tribuna do Planalto",
       "url": "https://tribunadoplanalto.com.br/para-onde-vao-os-r-1988-milhoes-em-emendas-dos-vereadores-de-goiania/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
    },
    {
     "id": "go-39-vereadores",
@@ -764,7 +719,6 @@
     "aconteceu": "Vereadores discutem aumentar de 37 para 39 o número de cadeiras da Câmara na próxima legislatura, segundo O Hoje. A base é a estimativa do IBGE para 2026, de 1.511.709 moradores: a Lei Orgânica prevê 39 vereadores quando a cidade passa de 1,5 milhão de habitantes. Um suplente, Leandro Sena, chegou a pedir em novembro um estudo sobre criar as vagas já neste mandato.",
     "importa": "Pelas contas do O Popular, cada mandato custa hoje R$ 2,26 milhões por ano, e as duas vagas somariam cerca de R$ 4,5 milhões anuais a partir de 2029. Quem defende o aumento diz que ele só cumpre a regra ligada ao crescimento da cidade.",
     "observar": "A estimativa oficial de população que valer na época das convenções de 2028, que é a que define o número.",
-    "afeta": "Nada muda agora. Se for confirmado, você elegeria 39 vereadores em 2028, com um custo maior para o orçamento da cidade.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -778,7 +732,8 @@
       "nome": "Tribuna do Planalto",
       "url": "https://tribunadoplanalto.com.br/leandro-sena-pede-analise-sobre-aumento-de-cadeiras-na-camara-de-goiania/"
      }
-    ]
+    ],
+    "afeta": "Nada muda agora. Se for confirmado, você elegeria 39 vereadores em 2028, com um custo maior para o orçamento da cidade."
    },
    {
     "id": "go-policia-penal",
@@ -791,7 +746,6 @@
     "aconteceu": "O governo de Goiás convocou mais 800 aprovados no concurso da Polícia Penal, em edital publicado no Diário Oficial de quinta (17). Eles farão a terceira turma do curso de formação; a perícia médica vai de 4 a 26 de janeiro, e a posse está prevista para 11 de fevereiro. Na quarta (23), o coronel Carlos Alberto Cardoso Faleiro assume o comando do Corpo de Bombeiros no lugar do coronel Washington Luiz Vaz Júnior, no cargo desde 2022.",
     "importa": "O concurso, de 2024, abriu 1,6 mil vagas para os presídios do estado. As trocas fazem parte da montagem do novo mandato de Daniel Vilela, que também prevê mudanças nos comandos regionais da PM no início de 2027.",
     "observar": "Os exames dos convocados em janeiro e os novos comandos da PM.",
-    "afeta": "Se você foi aprovado no concurso, confira o edital e os prazos de janeiro. Para os demais, o atendimento dos Bombeiros pelo 193 não muda.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -805,7 +759,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/daniel-vilela-confirma-troca-do-comando-do-corpo-de-bombeiros-de-goias-906277/"
      }
-    ]
+    ],
+    "afeta": "Se você foi aprovado no concurso, confira o edital e os prazos de janeiro. Para os demais, o atendimento dos Bombeiros pelo 193 não muda."
    },
    {
     "id": "go-emprestimos-aprovados",
@@ -818,7 +773,6 @@
     "aconteceu": "Na sessão de quinta (17), os vereadores aprovaram em definitivo, a pedido da base, dois projetos da prefeitura que não estavam na pauta: o programa Fomenta Goiânia, de apoio a pequenos empreendedores, e a autorização para um empréstimo de até R$ 69,8 milhões na Caixa para piscinões na Marginal Botafogo; ambos vão à sanção de Sandro Mabel. Na quarta, o prefeito já havia sancionado a Lei 11.769/2026, que autoriza até R$ 590 milhões do BNDES, com garantia da União, para drenagem e mobilidade; a liminar pedida pela vereadora Kátia Maria (PT) saiu depois da sanção e, segundo o Jornal Opção, não suspende a contratação.",
     "importa": "Os empréstimos financiam o pacote de obras de Mabel até 2028; segundo a própria prefeitura, a operação com o BNDES pode somar R$ 1,129 bilhão em pagamentos até 2052. A oposição diz que o financiamento é genérico e foi votado sem a estimativa de impacto exigida; a base defende a capacidade de pagamento da cidade, que tem nota A+ no Tesouro.",
     "observar": "A resposta da Justiça à manifestação da prefeitura e a assinatura dos contratos com o BNDES e a Caixa.",
-    "afeta": "Se as obras saírem, pontos que alagam na chuva, como a região da Marginal Botafogo, podem melhorar; em troca, a cidade assume dívidas que serão pagas com o orçamento municipal por muitos anos.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -832,7 +786,8 @@
       "nome": "Câmara de Goiânia",
       "url": "https://www.goiania.go.leg.br/sala-de-imprensa/noticias-dos-gabinetes/Noticias-dos-Gabinetes_noticias/atendendo-a-pedido-da-vereadora-katia-justica-concede-liminar-e-impede-envio-de-emprestimo-de-r-590-milhoes-para-sancao-do-prefeito"
      }
-    ]
+    ],
+    "afeta": "Se as obras saírem, pontos que alagam na chuva, como a região da Marginal Botafogo, podem melhorar; em troca, a cidade assume dívidas que serão pagas com o orçamento municipal por muitos anos."
    },
    {
     "id": "go-camara-hormonios",
@@ -845,7 +800,6 @@
     "aconteceu": "Os vereadores de Goiânia aprovaram em definitivo na quinta (17) o projeto do vereador Coronel Urzêda (PL) que proíbe, na capital, tratamentos hormonais, bloqueadores de puberdade e cirurgias para mudança de gênero em menores de 18 anos. Segundo O Popular, o texto deixa de fora tratamentos para condições biológicas comprovadas, como anomalias cromossômicas e distúrbios endócrinos, e a votação dividiu o plenário num debate de mais de uma hora. O projeto segue para sanção ou veto de Sandro Mabel.",
     "importa": "O autor apresenta o projeto como proteção à integridade física e emocional de crianças e adolescentes; críticos questionam a competência do município. Mabel já vetou outro projeto do mesmo autor, o que restringia pessoas trans no esporte, com base em parecer da Procuradoria que apontava invasão de competência da União, argumento que pode voltar a pesar agora.",
     "observar": "Se Mabel sanciona ou veta e, em caso de lei, se ela será contestada na Justiça.",
-    "afeta": "Por ora nada muda: a regra só passa a valer se o prefeito sancionar, ou se a Câmara derrubar um eventual veto, e ainda pode ser questionada na Justiça.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -855,7 +809,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/direitos-humanos/mabel-veta-projeto-que-restringia-participacao-de-pessoas-trans-no-esporte-em-goiania-848060/"
      }
-    ]
+    ],
+    "afeta": "Por ora nada muda: a regra só passa a valer se o prefeito sancionar, ou se a Câmara derrubar um eventual veto, e ainda pode ser questionada na Justiça."
    },
    {
     "id": "go-rpv-teto",
@@ -868,13 +823,13 @@
     "aconteceu": "A prefeitura enviou à Câmara um projeto que reduz de 30 para 10 salários mínimos o valor máximo das Requisições de Pequeno Valor (RPVs), as dívidas judiciais de menor valor que o município paga mais rápido. Com o salário mínimo atual, o teto cairia de R$ 48.630 para R$ 16.210; com o mínimo de 2027, de R$ 1.743, ficaria em R$ 17.430. O Paço estima economia de R$ 38,2 milhões por ano.",
     "importa": "Quem ganhar na Justiça uma ação contra o município acima do novo limite passará a receber por precatório, que entra numa fila e costuma demorar anos. A prefeitura argumenta que precisa conter despesas.",
     "observar": "Se o projeto é votado antes do recesso e se haverá reação de advogados e servidores com ações contra a prefeitura.",
-    "afeta": "Se você tem ou pretende abrir uma ação contra a Prefeitura de Goiânia, valores acima de cerca de R$ 16 mil a R$ 17 mil podem demorar muito mais para cair na conta.",
     "fontes": [
      {
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/prefeitura-envia-projeto-que-reduz-em-dois-tercos-o-teto-para-pagamento-de-rpvs-em-goiania-905905/"
      }
-    ]
+    ],
+    "afeta": "Se você tem ou pretende abrir uma ação contra a Prefeitura de Goiânia, valores acima de cerca de R$ 16 mil a R$ 17 mil podem demorar muito mais para cair na conta."
    }
   ],
   "agenda": [
