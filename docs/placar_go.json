@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12/2026 06:53",
+ "atualizado": "22/12/2026 06:55",
  "fonte": "Câmara dos Deputados · Dados Abertos",
  "bancada": [
   {
@@ -106,6 +106,41 @@
   }
  ],
  "votacoes": [
+  {
+   "id": "2579088-28",
+   "casa": "Câmara",
+   "data": "2026-12-21",
+   "hora": "13:56",
+   "proposicao": "PLP 226/2025",
+   "turno": null,
+   "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+   "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 226, de 2025, adotado pelo relator da Comissão de Saúde, ressalvado o destaque. Sim: 385; Não: 6; Abstenção: 1; Total: 392.",
+   "aprovada": true,
+   "placar": {
+    "Sim": 385,
+    "Não": 6,
+    "Abstenção": 1,
+    "Obstrução": 0
+   },
+   "governo": "",
+   "votos": {
+    "204419": "Sim",
+    "160598": "Sim",
+    "220565": "Sim",
+    "220566": "Sim",
+    "204412": "Sim",
+    "220568": "Sim",
+    "204391": "Sim",
+    "178876": "Sim",
+    "220571": "Sim",
+    "220569": "Sim",
+    "74371": "Sim",
+    "220572": "Sim",
+    "121948": "Sim",
+    "220567": "Sim"
+   },
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579088"
+  },
   {
    "id": "2364109-60",
    "casa": "Câmara",
@@ -353,40 +388,6 @@
     "220567": "Sim",
     "178876": "Sim",
     "220569": "Sim"
-   },
-   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
-  },
-  {
-   "id": "2458742-130",
-   "casa": "Câmara",
-   "data": "2026-12-04",
-   "hora": "11:55",
-   "proposicao": "PEC 34/2024",
-   "turno": "primeiro",
-   "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
-   "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
-   "aprovada": true,
-   "placar": {
-    "Sim": 448,
-    "Não": 3,
-    "Abstenção": 0,
-    "Obstrução": 0
-   },
-   "governo": "",
-   "votos": {
-    "204419": "Sim",
-    "160598": "Sim",
-    "220571": "Sim",
-    "220568": "Sim",
-    "204391": "Sim",
-    "166402": "Sim",
-    "220566": "Sim",
-    "204390": "Sim",
-    "178876": "Sim",
-    "74371": "Sim",
-    "220569": "Sim",
-    "121948": "Sim",
-    "220567": "Sim"
    },
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742"
   }
