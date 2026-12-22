@@ -1,0 +1,963 @@
+{
+ "saudacao": "Bom dia",
+ "edicao": "Terça-feira, 22 de dezembro de 2026",
+ "atualizado": "22 dez 2026, 06h15 (Brasília)",
+ "numero": 32,
+ "resumo": "A noite trouxe uma reviravolta no STF: Flávio Dino levou ao plenário físico o acordo que adia a reforma tributária, mas a cobrança da CBS e do IBS continua marcada para 1º de março. No Golfo, a Guarda Revolucionária do Irã disse ter atacado um sistema Patriot americano no Kuweit, e hoje o premiê israelense Gadi Eisenkot se reúne com Trump na Flórida, com o Irã no centro da conversa.",
+ "historias": [
+  {
+   "id": "reforma-tributaria-adiada",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Dino leva adiamento da reforma ao plenário físico do STF; cobrança segue para março",
+   "aconteceu": "Cerca de duas horas depois de aberto o julgamento virtual que confirmaria o acordo homologado por Dias Toffoli, o ministro Flávio Dino pediu destaque na noite desta segunda (21), o que leva o caso ao plenário presencial, em data a ser marcada pelo presidente Edson Fachin. Até a interrupção, Toffoli, Luiz Fux e André Mendonça haviam votado a favor do adiamento. O destaque não derruba a decisão de Toffoli: segue valendo o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo em 1º de março de 2027, e não em 1º de janeiro. O Correio Braziliense informa que a retomada deve ficar para fevereiro, depois do recesso.",
+   "importa": "Empresas ganham dois meses para ajustar sistemas, mas convivem com insegurança jurídica até o plenário decidir. Na sexta (18), o STF havia mantido por 7 a 3 o início em janeiro, com Dino entre os que rejeitaram adiar. O governo estima impacto fiscal de R$ 8,8 bilhões a R$ 11,3 bilhões em 2027 com o adiamento.",
+   "observar": "A data que Fachin marcar para o julgamento presencial e as normas da Receita e do Comitê Gestor do IBS para o período de transição.",
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/politica/2026/12/21/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico.html"
+    },
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://correiobraziliense.com.br/economia/2026/12/7558126-entenda-como-fica-julgamento-da-reforma-tributaria-apos-destaque-de-dino.html"
+    },
+    {
+     "nome": "ND Mais",
+     "url": "https://ndmais.com.br/justica/dino-interrompe-votacao-virtual-no-stf-e-pede-para-plenario-fisico-julgar-adiamento-da-reforma-tributaria/"
+    }
+   ]
+  },
+  {
+   "id": "lula-ministros-mdb",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula chega a 11 ministros com Itamaraty e MDB; lista completa sai no sábado",
+   "aconteceu": "Em live no domingo (20), Lula anunciou o embaixador Audo Faleiro para as Relações Exteriores, no lugar de Mauro Vieira, e confirmou Esther Dweck (Gestão), Luiz Marinho (Trabalho) e Margareth Menezes (Cultura). Na segunda (21), depois de reunião no Alvorada, o presidente do MDB, Baleia Rossi, disse ao O Globo que o partido terá três pastas: Renan Filho nos Transportes, Jader Filho nas Comunicações e o deputado Isnaldo Bulhões na Secretaria de Relações Institucionais; o senador Marcelo Castro será líder do governo no Congresso. Antes, já estavam confirmados Geraldo Alckmin (Segurança Pública), Luiz Trabuco (Fazenda), Márcio Elias Rosa (Defesa) e Alexandre Padilha (Saúde).",
+   "importa": "O MDB fica com a pasta que negocia votos com um Congresso em que o PL terá a maior bancada da Câmara. PSD, PP, União Brasil e Republicanos ainda negociam espaço, e seguem em aberto pastas como Casa Civil, Justiça e Meio Ambiente; o PCdoB condiciona a ida ao Meio Ambiente ao comando do Ibama, segundo o Brasil 247.",
+   "observar": "A lista completa que Lula promete apresentar na live do sábado (26), antes da posse de 5 de janeiro.",
+   "fontes": [
+    {
+     "nome": "Rádio Gov (EBC)",
+     "url": "https://radiogov.ebc.com.br/programas/e-noticia/lula-anuncia-mais-quatro-ministros"
+    },
+    {
+     "nome": "Poder News",
+     "url": "https://podernews.com.br/2026/12/21/lula-confirma-mais-quatro-ministros-para-o-novo-governo/"
+    },
+    {
+     "nome": "GPS Brasília",
+     "url": "https://gpsbrasilia.com.br/mdb-3-ministerios-lideranca-congresso-lula/"
+    }
+   ]
+  },
+  {
+   "id": "golfo-kuweit-patriot",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ir",
+    "us"
+   ],
+   "titulo": "Irã diz ter atingido sistema Patriot dos EUA no Kuweit; cientista morto agita Teerã",
+   "aconteceu": "Na madrugada desta terça (22), o Exército do Kuweit disse que suas defesas aéreas enfrentavam ataques de mísseis e drones e atribuiu as explosões a interceptações. A Guarda Revolucionária iraniana afirmou ter mirado um sistema Patriot americano na base aérea de Ali Al Salem, em resposta, segundo ela, a uma violação do espaço aéreo iraniano perto de Jask. A coalizão saudita disse ter derrubado um drone houthi lançado contra o oeste do país. Em paralelo, o site Axios informou, citando três fontes, que o cientista Reza Shahrabi Farahani, morto num carro-bomba perto de Teerã no domingo, comandava o programa iraniano de armas químicas; ninguém assumiu o ataque, e o chefe de segurança do Irã promete vingança.",
+   "importa": "A escalada ocorre horas antes do encontro de Trump com o premiê de Israel. O Brent passou a madrugada perto de US$ 90,40, com os ataques a navios em Ormuz compensados pelo aumento das exportações sauditas, e o barril caro pressiona combustíveis também no Brasil.",
+   "observar": "A reação americana ao ataque no Kuweit e a resposta prometida pelos sauditas aos Houthis depois do ataque ao porto de Jazan.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+     "nome": "The National",
+     "url": "https://www.thenationalnews.com/news/2026/12/22/kuwait-attack-iran-drones/"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons"
+    }
+   ]
+  },
+  {
+   "id": "israel-eisenkot-trump",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "il",
+    "us",
+    "ir"
+   ],
+   "titulo": "Eisenkot encontra Trump hoje em Mar-a-Lago; Irã domina a pauta",
+   "aconteceu": "O primeiro-ministro de Israel, Gadi Eisenkot, embarcou nesta terça (22) para o encontro com Donald Trump, marcado para as 17h em Washington (19h em Brasília), em Mar-a-Lago, na Flórida. Segundo o gabinete dele, a conversa vai tratar do programa nuclear iraniano e das opções de ação, mas o regime não pode ser derrubado só pelo ar; o secretário Marco Rubio disse que Líbano, Síria e Gaza também estarão na mesa. Antes de partir, Eisenkot disse que Netanyahu não o informou, na transição, de um plano de atacar o Irã, e o ex-ministro da Defesa Israel Katz o acusou de barrar uma ofensiva conjunta por depender de partidos árabes.",
+   "importa": "É o primeiro encontro dos dois desde que Eisenkot tirou Netanyahu do poder, e Trump disse que a conversa vai pesar em sua decisão sobre o Irã. Em Gaza, a agência turca Anadolu contabiliza 55 palestinos mortos nos primeiros dez dias do novo governo, apesar do compromisso com o plano de paz de Trump.",
+   "observar": "O que os dois anunciam sobre Irã e Gaza, e o novo ato convocado por Netanyahu para sábado.",
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-22-2026"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    },
+    {
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    }
+   ]
+  },
+  {
+   "id": "marco-ia-adiado",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Câmara adia marco da inteligência artificial para fevereiro, após pressão de empresas",
+   "aconteceu": "O presidente da Câmara, Hugo Motta (Republicanos-PB), anunciou nesta segunda (21) que a votação do marco legal da IA (PL 2.338/2023) fica para a primeira semana de fevereiro de 2027, já na nova legislatura. A decisão saiu de uma reunião de líderes com representantes do setor produtivo, que alegaram que o texto do relator Aguinaldo Ribeiro (PP-PB) mudou muito e não foi debatido na comissão especial; 52 entidades haviam pedido mais tempo, e a oposição apoiou o adiamento. Motta disse atender a um apelo das lideranças e dos setores econômicos.",
+   "importa": "A regulamentação era prioridade de Lula para fechar o ano, e o governo agora terá de negociá-la com um Congresso mais adverso a partir de fevereiro. Entre os pontos em disputa estão a remuneração de autores por obras usadas no treino de sistemas, a multa de até 2% do faturamento global e a coordenação do tema por um conselho ligado à Casa Civil.",
+   "observar": "As mudanças que o relator negociar no recesso e se o texto, ao passar na Câmara, ainda terá de voltar ao Senado.",
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/apos-acordo-com-lideres-camara-adia-analise-do-projeto-da-ia/"
+    },
+    {
+     "nome": "Focus Poder",
+     "url": "https://focuspoder.com.br/camara-adia-votacao-do-marco-legal-da-inteligencia-artificial-para-fevereiro-de-2027/"
+    },
+    {
+     "nome": "TODODIA",
+     "url": "https://tododia.com.br/brasil-mundo/camara-adia-votacao-do-marco-legal-da-inteligencia-artificial/"
+    }
+   ]
+  },
+  {
+   "id": "congresso-ultimo-dia",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "No último dia de votações, Congresso aprova direito ao reparo e custas trabalhistas",
+   "aconteceu": "Na sessão final antes do recesso, a Câmara aprovou em votação simbólica o projeto do senador Ciro Nogueira (PP-PI) contra a obsolescência programada, que garante o conserto de eletrônicos fora da rede autorizada e vai à sanção. Os deputados também aprovaram, por 385 a 6, a divisão de emendas de bancada para assistência social entre vários municípios, que segue ao Senado, e a criação de 48 cargos de desembargador nos tribunais regionais federais. O Senado aprovou o reajuste de cerca de 13% nas custas da Justiça do Trabalho, congeladas desde 2002, que também vai à sanção. Ficaram para 2027 os projetos sobre misoginia e sobre o limite de faturamento do MEI.",
+   "importa": "O direito ao reparo mexe com fabricantes e consumidores de celulares e computadores; o aumento das custas encarece recursos e documentos na Justiça do Trabalho para empresas e trabalhadores, e o TST diz que os valores estavam defasados.",
+   "observar": "As sanções presidenciais e a comissão representativa que funciona no recesso, de 23 de dezembro a 1º de fevereiro.",
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-para-impedir-reducao-proposital-da-vida-util-de-eletronicos/"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/senado-aprova-aumento-de-13-nas-custas-da-justica-do-trabalho"
+    },
+    {
+     "nome": "Focus Poder",
+     "url": "https://focuspoder.com.br/camara-adia-votacao-do-marco-legal-da-inteligencia-artificial-para-fevereiro-de-2027/"
+    }
+   ]
+  },
+  {
+   "id": "mercado-focus",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Focus vê inflação maior e juros menores em 2027; Ibovespa sobe 1,5%",
+   "aconteceu": "O Boletim Focus desta segunda (21) elevou de 5,32% para 5,38% a inflação esperada para 2027, acima do teto da meta, e manteve 5,20% para 2026. Ao mesmo tempo, o mercado reduziu de 13% para 12,75% a Selic projetada para o fim de 2027 e cortou de 0,70% para 0,60% o crescimento previsto do PIB. Na bolsa, o Ibovespa subiu cerca de 1,5%, para 167,5 mil pontos, puxado pela Petrobras e pelo exterior, e o dólar fechou praticamente estável, perto de R$ 5,66.",
+   "importa": "Os juros básicos estão em 13,75% ao ano, e a combinação de inflação teimosa com economia fraca complica a vida do Banco Central e do novo ministro da Fazenda. O adiamento da reforma tributária e o petróleo caro entram nessa conta.",
+   "observar": "Hoje sai a confiança do consumidor da FGV, às 8h; na quarta (23), o IPCA-15 de dezembro. A B3 não abre na quinta e na sexta.",
+   "fontes": [
+    {
+     "nome": "Metrópoles",
+     "url": "https://metropoles.com/brasil/ibovespa-opera-em-alta-apos-focus-impulsionado-por-acoes-da-petrobras"
+    },
+    {
+     "nome": "GPS Brasília",
+     "url": "https://gpsbrasilia.com.br/ibovespa-sobe-149-aos-167-529-pontos-e-dolar-cai-a-r-565-com-fraqueza-externa/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "ucrania-ponte-crimeia",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ua",
+    "ru"
+   ],
+   "titulo": "Kiev diz ter parado todo o trânsito na ponte da Crimeia; trégua começa na quinta",
+   "aconteceu": "O Exército ucraniano confirmou que o ataque de domingo (20) à ponte da Crimeia teve mais de 20 impactos e paralisou completamente o transporte pela travessia, segundo a Rádio Europa Livre; a administração instalada por Moscou admitia dano no trecho ferroviário. O ministro da Defesa ucraniano, Yevhen Hmara, disse que o lugar da ponte é o fundo do mar Negro. A Rússia, por sua vez, intensificou os ataques à rede elétrica, que deixaram cerca de 40 mil casas sem luz em Zaporíjia.",
+   "importa": "A escalada acontece às vésperas das três pausas de 48 horas mediadas pelos EUA, a primeira de 24 a 26 de dezembro. Zelensky propôs um cessar-fogo contínuo até 8 de janeiro, e o enviado americano Steve Witkoff prometeu levar a ideia ao Kremlin, que não respondeu publicamente.",
+   "observar": "Se a pausa de quinta (24) será cumprida pelos dois lados, inclusive no mar Negro.",
+   "fontes": [
+    {
+     "nome": "OilPrice / RFE/RL",
+     "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html"
+    },
+    {
+     "nome": "SBS (Coreia)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902672"
+    },
+    {
+     "nome": "World Today News",
+     "url": "https://www.world-today-news.com/ukraine-strikes-crimea-bridge-as-holiday-ceasefires-set-to-begin/"
+    }
+   ]
+  },
+  {
+   "id": "libano-macron",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "lb",
+    "fr",
+    "il"
+   ],
+   "titulo": "No Líbano, Macron pede saída de tropas israelenses e nova missão após a da ONU",
+   "aconteceu": "Emmanuel Macron chegou nesta segunda (21) ao Líbano para a tradicional visita de Natal aos soldados franceses, a última de seu mandato, na base de Deir Kifa. Diante dos capacetes azuis, ele pediu a retirada do Exército israelense do território libanês e defendeu uma nova missão multinacional depois da Finul, a força da ONU que prepara sua saída após 48 anos. A visita ocorre um dia depois de tiros perto de um ato do Hezbollah em Beirute; a Reuters fala em dois mortos, e a Al Jazeera, em um. O Exército prendeu um suspeito, e o premiê Nawaf Salam pediu investigação rápida.",
+   "importa": "A França tenta manter influência num país dividido sobre o desarmamento do Hezbollah, que faz protestos diários contra o governo desde 1º de dezembro. O grupo diz que não será arrastado a um conflito interno; Salam desafiou o líder Naim Qassem a propor um referendo sobre as armas.",
+   "observar": "O fim do mandato da Finul em 31 de dezembro e a decisão da ONU, até março, sobre um apoio multinacional.",
+   "fontes": [
+    {
+     "nome": "Franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html"
+    },
+    {
+     "nome": "Boursorama / Reuters",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/emmanuel-macron-au-liban-aupres-des-forces-francaises-de-la-finul-95551d833bb9ae34153273d270bfa1c0"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm"
+    }
+   ]
+  },
+  {
+   "id": "onu-pollard",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "us"
+   ],
+   "titulo": "Conselho de Segurança indica por unanimidade Catherine Pollard como chefe interina da ONU",
+   "aconteceu": "O Conselho de Segurança recomendou por unanimidade nesta segunda (21) que a guianense Catherine Pollard, subsecretária-geral de gestão, assuma como secretária-geral interina da ONU por dois meses, segundo a AP. Pelo rascunho divulgado antes da votação, o mandato iria de 1º de janeiro a 28 de fevereiro, e ela não poderia concorrer ao cargo definitivo. A solução veio depois de 11 votações sem acordo desde julho para suceder António Guterres, que sai em 31 de dezembro. A nomeação ainda depende da Assembleia Geral, com 193 países.",
+   "importa": "É a primeira vez desde 1961 que o Conselho não escolhe um novo secretário-geral a tempo, reflexo do impasse entre as potências com veto. Pollard, há 37 anos na ONU, deve cuidar da administração de uma organização em grave aperto financeiro, sem poder para grandes reformas.",
+   "observar": "A votação na Assembleia Geral e se as potências chegam a um nome definitivo até o fim de fevereiro.",
+   "fontes": [
+    {
+     "nome": "Seattle Times / AP",
+     "url": "https://www.seattletimes.com/nation-world/nation/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"
+    },
+    {
+     "nome": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322566"
+    }
+   ]
+  },
+  {
+   "id": "argentina-cgt-paro",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ar"
+   ],
+   "titulo": "Greve de 4 horas contra Milei tem efeito limitado; CGT promete seguir em 2027",
+   "aconteceu": "A CGT fez nesta segunda (21), das 10h às 14h, uma paralisação nacional contra a política econômica de Javier Milei, com assembleias nos locais de trabalho. A direção sindical disse ter ficado satisfeita, mas a imprensa argentina descreve impacto limitado na atividade, porque parte do transporte, como os motoristas de ônibus, não aderiu; houve bloqueios nos aeroportos, e o governo pediu conciliação obrigatória no setor aéreo. A central acusa o governo de destruir 386 mil empregos formais em três anos.",
+   "importa": "O protesto expôs divisões no sindicalismo sobre como enfrentar Milei, que aposta na inflação menor e no equilíbrio fiscal para tentar a reeleição em 2027. A CGT já fala em levar o conflito para o ano eleitoral.",
+   "observar": "Na terça (22), a Câmara deve votar o Orçamento de 2027, e Milei faz pronunciamento em rede nacional às 20h30.",
+   "fontes": [
+    {
+     "nome": "Diario Huarpe",
+     "url": "https://www.diariohuarpe.com/nota/la-cgt-defendio-el-paro-y-dejo-un-mensaje-politico-para-2027-20261221174600"
+    },
+    {
+     "nome": "El Destape",
+     "url": "https://eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-lunes-21-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261221064304"
+    },
+    {
+     "nome": "El Cronista",
+     "url": "https://www.cronista.com/economia-politica/hoy-para-la-cgt-a-que-hora-comienza-la-medida-de-fuerza-y-que-servicios-se-veran-afectados/"
+    }
+   ]
+  },
+  {
+   "id": "colombia-ajuste-aprovado",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "co"
+   ],
+   "titulo": "Congresso da Colômbia aprova lei de ajuste fiscal de De la Espriella",
+   "aconteceu": "Na madrugada desta segunda (21), as plenárias do Senado (55 a 36) e da Câmara (111 a 42) aprovaram o texto conciliado da Lei de Resgate Econômico, que vai à sanção do presidente Abelardo de la Espriella. A lei, com 166 artigos, combina mudanças no imposto de renda e no IVA, cortes de gastos e poderes extraordinários para o presidente reorganizar o Executivo; o imposto sobre grandes fortunas ficou de fora. De la Espriella chamou a aprovação de histórica e disse que ela saiu sem troca de cargos ou contratos.",
+   "importa": "O governo diz que o pacote é essencial para conter a deterioração fiscal; a oposição critica o aumento da carga e a concentração de poder no Executivo. A votação ocorre em meio a uma onda de violência, como o ataque que matou oito pessoas em Risaralda no domingo.",
+   "observar": "A sanção presidencial e o uso dos poderes extraordinários de seis meses para reestruturar o Estado.",
+   "fontes": [
+    {
+     "nome": "Infobae",
+     "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-y-ahora-pasa-a-sancion-presidencial-estos-son-los-cambios-que-contempla/"
+    },
+    {
+     "nome": "El Colombiano",
+     "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+    }
+   ]
+  },
+  {
+   "id": "cuba-eua-pressao",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "us"
+   ],
+   "titulo": "Cuba diz que quer diálogo, mas promete resistir a qualquer ataque dos EUA",
+   "aconteceu": "O embaixador de Cuba na ONU, Ernesto Soberón Guzmán, disse no domingo (20) que Havana segue aberta a conversar com Washington e não busca confronto militar. Na véspera, o presidente Miguel Díaz-Canel afirmou que um invasor encontraria na ilha o “inferno na Terra”. Foi uma resposta a Trump, que previu que algo dramático e positivo, nas palavras dele, acontecerá em Cuba nos próximos dois anos; segundo a NBC, o governo americano estuda opções para forçar uma mudança de regime.",
+   "importa": "A pressão cresceu depois da captura de Nicolás Maduro pelos EUA, em janeiro, e inclui sanções e bloqueio a petroleiros. No Congresso americano, parlamentares discutem se Trump precisaria de autorização para agir; Havana sustenta que não ameaça ninguém.",
+   "observar": "Qualquer movimento militar na região e sinais de negociação.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+    },
+    {
+     "nome": "France 24 / AFP",
+     "url": "https://france24.com/en/live-news/20261219-cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments"
+    }
+   ]
+  },
+  {
+   "id": "eua-chips-china",
+   "nivel": "baixa",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us",
+    "cn"
+   ],
+   "titulo": "Congresso dos EUA aprova restrição a exportação de chips avançados para a China",
+   "aconteceu": "A Câmara dos Representantes aprovou por unanimidade um projeto que endurece o controle sobre a exportação de semicondutores avançados, e o texto segue para a sanção de Donald Trump, segundo a Anadolu. As bolsas da Ásia recuaram nesta terça (22) com a notícia, enquanto Wall Street emendou a quarta alta seguida.",
+   "importa": "A medida pode reacender a tensão comercial com Pequim às vésperas do fim da trégua tarifária, que vence em 10 de janeiro e que Trump diz que vai prorrogar. A China é mercado importante para fabricantes de chips do mundo todo.",
+   "observar": "A sanção de Trump e a reação do governo chinês.",
+   "fontes": [
+    {
+     "nome": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+    },
+    {
+     "nome": "Share Talk",
+     "url": "https://www.share-talk.com/what-happened-overnight-tuesday-22nd-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "eua-lei-defesa",
+   "nivel": "baixa",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us",
+    "ir"
+   ],
+   "titulo": "Senado dos EUA barra a lei anual de defesa pela primeira vez em 65 anos",
+   "aconteceu": "Na madrugada de domingo (20), o Senado americano votou 56 a 42 para avançar a lei de política de defesa de 2027, de US$ 1,15 trilhão, mas eram necessários 60 votos, e o texto deve morrer neste Congresso. Os democratas bloquearam a votação porque a proposta não limitava novas operações militares ofensivas contra o Irã. Na mesma sessão, os senadores prorrogaram a lei de vigilância de estrangeiros (Seção 702) e confirmaram 103 indicados de Trump.",
+   "importa": "A lei era aprovada todo ano havia 65 anos, e a derrota atinge Trump e o secretário Pete Hegseth com os EUA em guerra. O dinheiro das Forças Armadas não para, porque o financiamento provisório vai até março.",
+   "observar": "A retomada do debate depois de 3 de janeiro, com os democratas no comando do Senado.",
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+    }
+   ]
+  },
+  {
+   "id": "indulto-natal-2026",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Indulto de Natal deve sair na quarta e excluir condenados do 8 de janeiro",
+   "aconteceu": "O decreto do indulto de Natal ainda não havia sido publicado nesta segunda (21), e a expectativa é que Lula o anuncie na quarta (23). A minuta aprovada pelo conselho de política penitenciária repete quase todo o texto de 2025: deixa de fora condenados por crimes contra a democracia, o que inclui Jair Bolsonaro, e acrescenta restrições a integrantes de facções. O foco são gestantes, mães presas, pessoas com deficiência e outros presos vulneráveis.",
+   "importa": "O indulto perdoa a pena de quem cumpre certos requisitos, mas cada caso passa pela Justiça. Aliados de Bolsonaro defendem anistia, e o Planalto diz que crimes contra a democracia não podem ser perdoados.",
+   "observar": "A publicação no Diário Oficial; o texto ainda pode mudar.",
+   "fontes": [
+    {
+     "nome": "Ric",
+     "url": "https://ric.com.br/politica/bolsonaro-ficara-de-fora-do-indulto-de-natal-de-lula-veja-quem-podera-receber-o-beneficio/"
+    },
+    {
+     "nome": "BNews",
+     "url": "https://www.bnews.com.br/noticias/politica/bolsonaro-e-condenados-pelos-atos-de-8-de-janeiro-devem-ficar-fora-do-indulto-natalino-de-lula.html"
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-revisoes",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Moraes segue revisando penas do 8 de janeiro; caso de Bolsonaro deve ficar por último",
+   "aconteceu": "O ministro Alexandre de Moraes já recalculou mais de cem condenações do 8 de janeiro com base na Lei da Dosimetria; numa delas, a de Aécio Lúcio Costa Pereira, o primeiro condenado, aplicou de imediato as novas regras de progressão e de remição. Segundo a CNN Brasil, aliados avisaram Jair Bolsonaro de que a revisão da pena dele, de 27 anos e 3 meses, pode demorar. Bolsonaro cumpre prisão domiciliar em Brasília e foi autorizado a receber nove familiares na ceia de quinta (24).",
+   "importa": "O STF validou a lei na semana passada, abrindo caminho para reduzir penas de centenas de condenados. Aliados de Bolsonaro dizem que ela corrige excessos e seguem cobrando anistia; críticos veem alívio a quem atacou a democracia.",
+   "observar": "Se Moraes decide sobre o pedido do ex-presidente antes de fevereiro.",
+   "fontes": [
+    {
+     "nome": "Debate Jurídico",
+     "url": "https://debatejuridico.com.br/moraes-reduz-pena-do-primeiro-condenado-pelo-8-de-janeiro-e-abre-caminho-para-progressao/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/aliados-avisam-bolsonaro-que-diminuicao-da-pena-pode-demorar/"
+    },
+    {
+     "nome": "Midiamax",
+     "url": "https://midiamax.com.br/brasil/2026/moraes-autoriza-bolsonaro-receber-visitas-vespera-natal/"
+    }
+   ]
+  },
+  {
+   "id": "salario-minimo-2027",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Salário mínimo vai a R$ 1.743 em janeiro; decreto deve sair nesta semana",
+   "aconteceu": "O Ministério do Planejamento confirmou que o salário mínimo passa de R$ 1.621 para R$ 1.743 em 1º de janeiro, aumento de R$ 122, ou 7,52%. A conta soma a inflação pelo INPC, de 4,89%, a um ganho real pela regra de valorização. O valor será oficializado por decreto, previsto para antes do Natal, e o primeiro pagamento com o novo piso cai em fevereiro.",
+   "importa": "O mínimo serve de base para aposentadorias do piso do INSS, BPC, seguro-desemprego e abono, por isso pesa nas contas públicas. O governo fala em ganho de renda para os mais pobres; economistas lembram a pressão sobre a despesa obrigatória.",
+   "observar": "A publicação do decreto no Diário Oficial.",
+   "fontes": [
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-1-743-em-2027-com-reajuste-de-752"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/brasil/salario-minimo-de-2027-mpo-confirma-valor-confira/"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "data": "22 dez",
+   "item": "Eisenkot se reúne com Trump em Mar-a-Lago às 19h (Brasília); confiança do consumidor (FGV); Câmara argentina deve votar o Orçamento de 2027, e Milei fala em rede nacional às 20h30",
+   "regiao": "EUA / Israel / Brasil / Argentina"
+  },
+  {
+   "data": "23 dez",
+   "item": "Começa o recesso do Congresso; IPCA-15 de dezembro; anúncio previsto do indulto de Natal; constituição das novas Cortes na Espanha",
+   "regiao": "Brasil / Espanha"
+  },
+  {
+   "data": "Até 23 dez",
+   "item": "Decreto do salário mínimo de R$ 1.743 deve ser publicado (previsão)",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "24 dez",
+   "item": "Pronunciamento de Natal de Lula (previsão); ceia de Bolsonaro com nove familiares, autorizada por Moraes; B3 fechada na quinta e na sexta",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "24–26 dez",
+   "item": "Trégua de Natal na Ucrânia",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "26 dez",
+   "item": "Lula anuncia em live a lista completa de ministros; Netanyahu convoca novo ato contra o governo em Israel",
+   "regiao": "Brasil / Israel"
+  },
+  {
+   "data": "30 dez",
+   "item": "Prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer; sessão extraordinária prevista na Câmara argentina",
+   "regiao": "Brasil / EUA / Argentina"
+  },
+  {
+   "data": "31 dez",
+   "item": "Termina o mandato de António Guterres na ONU e o da missão de paz no Líbano",
+   "regiao": "ONU / Líbano"
+  },
+  {
+   "data": "Até 31 dez",
+   "item": "Terceira etapa da troca de prisioneiros, com cerca de 700 de cada lado (acordo preliminar)",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "31 dez–2 jan",
+   "item": "Trégua de Ano-Novo na Ucrânia",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "1º jan",
+   "item": "Novo salário mínimo passa a valer; Catherine Pollard assume interinamente a ONU, se a Assembleia Geral aprovar; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
+   "regiao": "Brasil / ONU / Irã"
+  },
+  {
+   "data": "3 jan",
+   "item": "Posse do novo Congresso dos EUA",
+   "regiao": "EUA"
+  }
+ ],
+ "goias": {
+  "resumo": "A Alego aprovou em definitivo, na noite de segunda (21), o orçamento estadual de 2027 de R$ 54,3 bilhões, sem as emendas extras que reforçavam a UEG, e encerrou o ano legislativo. Em Goiânia, o bônus de até R$ 12 mil da educação e os 120 cargos comissionados da Câmara passaram na CCJ e ainda dependem do plenário, assim como a votação final do orçamento municipal.",
+  "historias": [
+   {
+    "id": "go-loa-estado",
+    "nivel": "alta",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Alego aprova orçamento de R$ 54,3 bi sem reforço à UEG e encerra o ano",
+    "aconteceu": "A Assembleia aprovou em definitivo, na noite desta segunda (21), em sessão extraordinária e com quebra de interstício, o orçamento estadual de 2027, de R$ 54,3 bilhões. Na votação final foram 29 votos a favor e 1 contra, do deputado Antônio Gomide (PT). Prevaleceu a orientação do governo de manter o texto original: caíram as emendas não obrigatórias do relator Wagner Camargo Neto (SD), que somavam cerca de R$ 8 milhões e incluíam reforço à UEG, e ficaram mantidas as emendas impositivas dos deputados. Na mesma noite, a Casa aprovou um bônus de até R$ 3 mil para servidores da educação estadual, ligado ao Ideb, segundo O Popular e O Hoje.",
+    "importa": "A oposição e a universidade reclamam de menos dinheiro para custeio; o governo nega cortes, diz que o orçamento total da UEG sobe 1,47% e promete suplementação ao longo do ano. Foi a última sessão do presidente Bruno Peixoto, que vai para a Câmara dos Deputados.",
+    "observar": "A sanção do governador Daniel Vilela e a negociação sobre as bolsas de estudantes da UEG.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/alego-aprova-orcamento-de-2027-sem-emendas-1.3494254"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-orcamento-de-r-543-bilhoes-para-2027-em-sessao-extraordinaria-e-mantem-texto-original-do-governo-907069/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/"
+     }
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus."
+   },
+   {
+    "id": "go-bonus-professores",
+    "nivel": "alta",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "CCJ aprova bônus de até R$ 12 mil da educação de Goiânia; falta o plenário",
+    "aconteceu": "A CCJ da Câmara de Goiânia aprovou nesta segunda (21), em reunião extraordinária, o projeto que cria o bônus dos servidores da educação municipal. As fontes divergem sobre o texto: O Popular informa que ele passou sem emendas, mantendo a punição por faltas justificadas por motivo de saúde, enquanto o Jornal Opção registra aprovação com as emendas apresentadas; a relatora, Kátia Maria (PT), havia proposto três mudanças para que todos recebessem. Segundo O Popular, o líder do prefeito, Wellington Bessa, disse que os critérios ainda podem ser revistos na comissão temática. O valor vai até R$ 2,5 mil para administrativos, de R$ 5 mil a R$ 10 mil para professores e até R$ 12 mil para diretores.",
+    "importa": "O impacto é de R$ 73 milhões. Pelo texto da prefeitura, duas faltas sem justificativa ou 21 dias de afastamento, inclusive por licença médica, zeram o bônus: dos 18.580 vínculos elegíveis, 15.176 cumprem as regras. A prefeitura defende o critério de assiduidade; a oposição diz que ele pune quem adoece.",
+    "observar": "As duas votações em plenário, ainda sem data divulgada, necessárias para pagar a primeira metade na folha de dezembro e a segunda em janeiro.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/ccj-aprova-projeto-de-bonus-na-educac-o-de-goiania-sem-mudancas-1.3494067"
+     },
+     {
+      "nome": "Câmara de Goiânia",
+      "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/projeto-que-beneficia-trabalhadores-da-educacao-e-aprovado-na-ccj-1"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/21/bonus-de-ate-r-12-mil-para-servidores-da-educacao-de-goiania-e-aprovado-na-ccjr/"
+     }
+    ],
+    "afeta": "Se você trabalha na rede municipal de ensino, a primeira parcela só sai em dezembro se o plenário aprovar nos próximos dias; faltas e licenças médicas podem zerar o valor."
+   },
+   {
+    "id": "go-vilela-secretariado",
+    "nivel": "alta",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Vilela deixa para quarta o resto do secretariado e admite dar uma pasta ao PL",
+    "aconteceu": "O governador Daniel Vilela (MDB) não apresentou nesta segunda (21) a lista completa do secretariado, como havia prometido, e a previsão agora é anunciá-la até quarta (23), segundo O Hoje, enquanto as negociações continuam. Dos 28 cargos do primeiro escalão, 12 têm nome anunciado, entre eles Bruno D'Abadia na Ciência e Tecnologia, Rafael Luz no Ipasgo, Fernando de Oliveira Jorge na Goiás Turismo e Bruno da Rocha Lima na Comunicação. Vilela admitiu a possibilidade de entregar uma secretaria ao PL.",
+    "importa": "A equipe vai aplicar a reforma administrativa que passa a valer em 6 de janeiro, com caixa mais apertado. Um eventual espaço para o PL, partido do senador eleito Gustavo Gayer, ampliaria a base do governador na Assembleia.",
+    "observar": "Os nomes de quarta, sobretudo para a nova Secretaria de Minas e Energia, para a qual Vilela fala em buscar alguém de fora.",
+    "fontes": [
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/21/daniel-vilela-adia-anuncio-completo-do-secretariado-e-deve-concluir-definicoes-ate-quarta-feira/"
+     },
+     {
+      "nome": "Liras da Liberdade",
+      "url": "https://www.lirasdaliberdade.com.br/com-16-cargos-ainda-em-aberto-daniel-vilela-adia-anuncio-do-secretariado/"
+     },
+     {
+      "nome": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/daniel-vilela-define-mais-tres-nomes-para-a-equipe-de-governo-em-goias"
+     }
+    ],
+    "afeta": "Os secretários comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; por enquanto, os serviços seguem com as equipes atuais."
+   },
+   {
+    "id": "go-camara-cargos",
+    "nivel": "media",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "CCJ aprova sem votos contrários os 120 cargos comissionados da Câmara de Goiânia",
+    "aconteceu": "A CCJ da Câmara de Goiânia aprovou nesta segunda (21), em sessão extraordinária e sem votos contrários, o projeto da Mesa Diretora que cria 120 cargos de assessor especial, de livre nomeação, com salários de R$ 3.181,15 a R$ 12.212,64. O texto também reajusta em 12,38% os salários dos servidores efetivos e muda o vale-alimentação e o bônus natalino. Segundo levantamento do O Popular, os novos cargos custam cerca de R$ 692,3 mil por mês; o presidente Romário Policarpo (Cidadania) diz que a proposta foi combinada com o sucessor, Thialu Guiotti (Avante), e fortalece a independência do Legislativo.",
+    "importa": "A justificativa do projeto não informava quantos cargos seriam criados nem o percentual do reajuste, números que só apareceram na comparação das tabelas. Críticos apontam o momento, no fim do ano e da gestão; segundo O Popular, o cronograma de chamada dos aprovados em concurso da Câmara deve sair no início da nova gestão.",
+    "observar": "A votação em plenário, antes ou depois do recesso.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/camara-avanca-com-projeto-que-cria-120-cargos-comissionados-e-muda-beneficios-e-salarios-de-servidores-1.3494163"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/tarde-cbn/na-trilha-da-politica/alego-pauta-loa-de-2027-com-pendencia-na-ueg-1.3494164"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/camara-de-goiania-cria-120-cargos-comissionados-e-concede-reajuste-1.3493121"
+     }
+    ],
+    "afeta": "O dinheiro sai do orçamento da Câmara, que é parte do orçamento da cidade: mais gasto com pessoal no Legislativo é menos margem para outras despesas do município."
+   },
+   {
+    "id": "go-shoppings-horario",
+    "nivel": "media",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Justiça suspende horário menor, e shoppings de Goiás seguem abertos das 10h às 22h",
+    "aconteceu": "O desembargador Marcelo Nogueira Pedra, do Tribunal Regional do Trabalho de Goiás, suspendeu em liminar a regra que faria lojas de shoppings e galerias funcionarem só das 11h às 21h a partir de 1º de janeiro. A mudança estava num acordo entre o sindicato dos lojistas (Sindilojas-GO) e o dos comerciários (Seceg) para adaptar o setor ao fim da escala 6x1. O pedido foi do Secovi-GO, que diz que os shoppings não foram ouvidos.",
+    "importa": "A decisão não mexe na escala 5x2: continuam valendo as duas folgas por semana e o limite de 42 horas, sem corte de salário. Os dois sindicatos dizem que vão cumprir a liminar, mas estudam medidas para defender o acordo.",
+    "observar": "Se haverá recurso antes de 1º de janeiro, já que a decisão é provisória.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/economia/liminar-suspende-reduc-o-de-horario-em-shoppings-de-goias-1.3493750"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/tarde-cbn/justica-do-trabalho-suspende-acordo-que-restringia-horario-de-shoppings-em-goias-1.3493755"
+     }
+    ],
+    "afeta": "Para as compras, nada muda em janeiro: as lojas de shopping podem abrir das 10h às 22h. Se você trabalha nelas, as duas folgas semanais continuam garantidas."
+   },
+   {
+    "id": "go-codigo-tributario",
+    "nivel": "media",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "IPTU Social vai exigir CadÚnico; mudança ainda depende da 2ª votação na Câmara",
+    "aconteceu": "A Câmara de Goiânia aprovou em primeira votação, com 11 votos contrários, as mudanças de Sandro Mabel no Código Tributário Municipal. Pelo texto, a isenção total do IPTU Social passa a exigir cadastro no CadÚnico; quem não estiver cadastrado terá desconto de 50%, e o valor venal máximo para o benefício sobe para R$ 185 mil. A taxa do lixo deixa de ser cobrada de quem não paga IPTU ou tem o desconto de 50%, a correção de débitos troca a Selic pelo IPCA e são criadas taxas para aprovação de projetos urbanísticos e para publicações no Diário Oficial.",
+    "importa": "A prefeitura também passa a usar georreferenciamento e imagens de satélite para identificar mudanças nos imóveis, o que pode atualizar o IPTU de quem ampliou a casa. Vereadores de oposição criticam a nova taxa de projetos e o fim do desconto no IPTU de imóveis em construção.",
+    "observar": "A segunda votação, necessária para o texto valer, prevista antes do recesso.",
+    "fontes": [
+     {
+      "nome": "Diário de Goiás",
+      "url": "https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/"
+     },
+     {
+      "nome": "Câmara de Goiânia",
+      "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/comissao-aprova-alteracoes-no-codigo-tributario-3"
+     }
+    ],
+    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou o imóvel sem atualizar o cadastro pode ver o IPTU subir."
+   },
+   {
+    "id": "go-loa-goiania",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Orçamento de Goiânia de R$ 11,7 bi ainda aguarda a votação final na Câmara",
+    "aconteceu": "Aprovada por unanimidade em primeira votação no dia 8, a Lei Orçamentária de 2027 ainda precisa da segunda votação, sem data divulgada até o fechamento desta edição. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo.",
+    "importa": "É a principal votação do ano na Câmara, que só pode entrar em recesso depois dela. As emendas impositivas dos vereadores somam R$ 198,79 milhões, cerca de R$ 5,3 milhões por vereador, segundo a Tribuna do Planalto.",
+    "observar": "A votação final e a sanção de Sandro Mabel.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/camara-de-goiania-aprova-loa-de-2027-com-orcamento-superior-a-r-11-bilhoes-903428/"
+     },
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/para-onde-vao-os-r-1988-milhoes-em-emendas-dos-vereadores-de-goiania/"
+     }
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
+   },
+   {
+    "id": "go-mabel-atlas",
+    "nivel": "baixa",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "AtlasIntel dá 45% de aprovação a Mabel, que sobe para 12º entre prefeitos de capitais",
+    "aconteceu": "Pesquisa da AtlasIntel com as 26 capitais, divulgada nesta segunda (21), aponta 45% de aprovação e 39% de desaprovação para o prefeito Sandro Mabel (União Brasil). Em 2025, os números eram 38% e 47%. Com isso, ele passou do 22º para o 12º lugar no ranking e tem a maior aprovação entre os prefeitos do Centro-Oeste, segundo O Hoje. Outro levantamento, do Paraná Pesquisas, divulgado em 8 de dezembro, trouxe índices diferentes.",
+    "importa": "Mabel chega à metade do mandato de olho na reeleição de 2028 e em disputa com Ronaldo Caiado pela coordenação da base na capital. A prefeitura promete R$ 1,65 bilhão em investimentos em 2027, ano que deve testar a gestão.",
+    "observar": "A reforma no secretariado que Mabel disse que avaliaria depois de 20 de dezembro.",
+    "fontes": [
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/21/sandro-mabel-sobe-10-posicoes-em-ranking-de-prefeitos-e-supera-media-nacional/"
+     },
+     {
+      "nome": "Transmissão Política",
+      "url": "https://transmissaopolitica.com.br/cidades/2026/12/21/sandro-mabel-atlasintel-aprovacao-goiania-2026/"
+     },
+     {
+      "nome": "Jornal O Goiás",
+      "url": "https://jornalogoias.com.br/politica/sandro-mabel-chega-a-metade-do-mandato-com-45-de-aprovacao-aponta-atlasintel/"
+     }
+    ],
+    "afeta": "Nada muda no dia a dia; a pesquisa mede como os moradores avaliam serviços como saúde, asfalto e coleta de lixo."
+   },
+   {
+    "id": "go-rpv-teto",
+    "nivel": "baixa",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Mabel propõe cortar em dois terços o teto das dívidas judiciais pagas por RPV",
+    "aconteceu": "A prefeitura enviou à Câmara um projeto que reduz de 30 para 10 salários mínimos o valor máximo das Requisições de Pequeno Valor (RPVs), as dívidas judiciais menores que o município paga mais rápido. Com o salário mínimo atual, o teto cairia de R$ 48.630 para R$ 16.210; com o mínimo de 2027, ficaria em R$ 17.430. O Paço estima economia de R$ 38,2 milhões por ano.",
+    "importa": "Quem ganhar na Justiça uma ação contra o município acima do novo limite passará a receber por precatório, que entra numa fila e costuma demorar anos. A prefeitura argumenta que precisa conter despesas.",
+    "observar": "Se o projeto é votado antes do recesso.",
+    "fontes": [
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/politica/prefeitura-envia-projeto-que-reduz-em-dois-tercos-o-teto-para-pagamento-de-rpvs-em-goiania-905905/"
+     }
+    ],
+    "afeta": "Se você tem ou pretende abrir uma ação contra a Prefeitura de Goiânia, valores acima de cerca de R$ 16 mil a R$ 17 mil podem demorar muito mais para cair na conta."
+   },
+   {
+    "id": "go-policia-penal",
+    "nivel": "baixa",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Goiás chama mais 800 aprovados da Polícia Penal; Bombeiros trocam de comando quarta",
+    "aconteceu": "O governo de Goiás convocou mais 800 aprovados no concurso da Polícia Penal, em edital publicado no dia 17. Eles farão a terceira turma do curso de formação; a perícia médica vai de 4 a 26 de janeiro, e a posse está prevista para 11 de fevereiro. Na quarta (23), o coronel Carlos Alberto Cardoso Faleiro assume o comando do Corpo de Bombeiros no lugar do coronel Washington Luiz Vaz Júnior.",
+    "importa": "O concurso, de 2024, abriu 1,6 mil vagas para os presídios do estado. As trocas fazem parte da montagem do novo mandato de Daniel Vilela.",
+    "observar": "Os exames dos convocados em janeiro e os novos comandos da PM.",
+    "fontes": [
+     {
+      "nome": "Transmissão Política",
+      "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/18/daniel-vilela-convoca-800-aprovados-policia-penal-goias/"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/politica/daniel-vilela-confirma-troca-do-comando-do-corpo-de-bombeiros-de-goias-906277/"
+     }
+    ],
+    "afeta": "Se você foi aprovado no concurso, confira o edital e os prazos de janeiro. O atendimento dos Bombeiros pelo 193 não muda."
+   },
+   {
+    "id": "go-emprestimos-aprovados",
+    "nivel": "baixa",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Fomenta Goiânia e crédito de R$ 69,8 mi para piscinões vão à sanção de Mabel",
+    "aconteceu": "Os vereadores aprovaram em definitivo na quinta (17) o programa Fomenta Goiânia, de apoio a pequenos empreendedores, e a autorização para um empréstimo de até R$ 69,8 milhões na Caixa para piscinões na Marginal Botafogo; ambos aguardam sanção. O prefeito já havia sancionado a lei que autoriza até R$ 590 milhões do BNDES para drenagem e mobilidade; segundo o Jornal Opção, a liminar pedida pela vereadora Kátia Maria (PT) não suspende a contratação.",
+    "importa": "Os empréstimos financiam o pacote de obras de Mabel até 2028; a operação com o BNDES pode somar R$ 1,129 bilhão em pagamentos até 2052. A oposição critica a falta de detalhamento; a base defende a capacidade de pagamento da cidade.",
+    "observar": "A assinatura dos contratos com o BNDES e a Caixa.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/projetos-prioritarios-da-prefeitura-avancam-no-legislativo-1.3493124"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/liminar-nao-suspende-contratacao-de-emprestimo-de-r-590-milhoes-por-mabel-e-prefeitura-deve-se-manifestar-nesta-quinta-feira-17-905848/"
+     }
+    ],
+    "afeta": "Se as obras saírem, pontos que alagam na chuva, como a Marginal Botafogo, podem melhorar; em troca, a cidade assume dívidas por muitos anos."
+   },
+   {
+    "id": "go-camara-hormonios",
+    "nivel": "baixa",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Proibição de tratamento hormonal e cirurgia de gênero a menores espera Mabel",
+    "aconteceu": "Os vereadores de Goiânia aprovaram em definitivo na quinta (17) o projeto do vereador Coronel Urzêda (PL) que proíbe, na capital, tratamentos hormonais, bloqueadores de puberdade e cirurgias para mudança de gênero em menores de 18 anos, com exceção de condições biológicas comprovadas. A votação dividiu o plenário, e o texto segue para sanção ou veto de Sandro Mabel.",
+    "importa": "O autor fala em proteção a crianças e adolescentes; críticos questionam a competência do município. Mabel já vetou outro projeto do mesmo autor por invasão de competência da União, argumento que pode voltar a pesar.",
+    "observar": "Se Mabel sanciona ou veta e se uma eventual lei será contestada na Justiça.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/vereadores-aprovam-proibic-o-de-tratamento-hormonal-e-cirurgia-para-mudanca-de-genero-em-menores-de-18-anos-1.3492986"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/direitos-humanos/mabel-veta-projeto-que-restringia-participacao-de-pessoas-trans-no-esporte-em-goiania-848060/"
+     }
+    ],
+    "afeta": "Por ora nada muda: a regra só vale se o prefeito sancionar, ou se a Câmara derrubar um eventual veto."
+   }
+  ],
+  "agenda": [
+   {
+    "data": "23 dez",
+    "item": "Daniel Vilela anuncia o restante do secretariado (previsão); troca de comando do Corpo de Bombeiros",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "Até o recesso",
+    "item": "Na Câmara de Goiânia: votações em plenário do bônus da educação e dos 120 cargos comissionados, e segundas votações do orçamento de 2027 e das mudanças no Código Tributário (IPTU Social, taxa do lixo), sem datas divulgadas",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "1º jan",
+    "item": "Thialu Guiotti assume a presidência da Câmara de Goiânia",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "4–26 jan",
+    "item": "Perícia médica dos 800 convocados da Polícia Penal",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "6 jan",
+    "item": "Começa o novo mandato de Daniel Vilela, com sessão solene na Alego, e passa a valer a reforma administrativa",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "Janeiro",
+    "item": "Edital do concurso da Polícia Municipal de Goiânia (500 vagas)",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "15 jan",
+    "item": "Vence o IPVA 2027 em cota única, com 8% de desconto",
+    "regiao": "No seu bolso"
+   },
+   {
+    "data": "1º fev",
+    "item": "Posse da nova bancada federal, dos senadores eleitos e dos novos deputados estaduais, com eleição da Mesa da Alego; sete suplentes assumem na Câmara de Goiânia",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "11 fev",
+    "item": "Posse prevista dos 800 novos convocados da Polícia Penal",
+    "regiao": "Goiás"
+   }
+  ],
+  "quem": [
+   {
+    "cargo": "Prefeito de Goiânia",
+    "nome": "Sandro Mabel (União Brasil)",
+    "nota": "Mandato até dezembro de 2028. Eleito em 2024 no segundo turno contra Fred Rodrigues (PL)."
+   },
+   {
+    "cargo": "Governador de Goiás",
+    "nome": "Daniel Vilela (MDB)",
+    "nota": "Assumiu em março de 2026 com a saída de Ronaldo Caiado e foi eleito em outubro no 1º turno, com 59,17% dos votos válidos. Novo mandato a partir de 6/1/2027; vice: Luiz do Carmo (PSD)."
+   },
+   {
+    "cargo": "Senadores eleitos em 2026 (posse em fevereiro)",
+    "nome": "Gustavo Gayer (PL) e Gracinha Caiado (União Brasil)"
+   },
+   {
+    "cargo": "Assembleia Legislativa (Alego)",
+    "nome": "Presidente: Bruno Peixoto (União Brasil)",
+    "nota": "Ele vai para a Câmara dos Deputados em 2027 e se despediu na última sessão do ano, em 21/12; a Alego terá novo presidente."
+   },
+   {
+    "cargo": "Câmara Municipal de Goiânia",
+    "nome": "37 vereadores · Presidente: Romário Policarpo",
+    "nota": "A partir de 1º/1/2027, a presidência passa a Thialu Guiotti (Avante), eleito por unanimidade para 2027–2028. Líder do prefeito: Wellington Bessa. Policarpo e Bessa foram eleitos deputados estaduais e deixam a Câmara em 1º de fevereiro de 2027."
+   },
+   {
+    "cargo": "Bancada federal de Goiás a partir de 2027 (17 deputados)",
+    "nome": "PL é a maior bancada, com 4 cadeiras",
+    "lista": [
+     {
+      "nome": "Bruno Peixoto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "José Nelto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Silvye Alves",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Fred Rodrigues",
+      "partido": "PL"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL"
+     },
+     {
+      "nome": "Major Vitor Hugo",
+      "partido": "PL"
+     },
+     {
+      "nome": "Fábio Sousa",
+      "partido": "PL"
+     },
+     {
+      "nome": "Adriana Accorsi",
+      "partido": "PT"
+     },
+     {
+      "nome": "Rubens Otoni",
+      "partido": "PT"
+     },
+     {
+      "nome": "Flávia Morais",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Célio Silveira",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Lucas do Vale",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Daniel Agrobom",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Adriano do Baldy",
+      "partido": "PP"
+     },
+     {
+      "nome": "Lucas Calil",
+      "partido": "PRD"
+     },
+     {
+      "nome": "Glaustin da Fokus",
+      "partido": "PODE"
+     },
+     {
+      "nome": "Marussa Boldrin",
+      "partido": "REP"
+     }
+    ]
+   }
+  ]
+ }
+}
