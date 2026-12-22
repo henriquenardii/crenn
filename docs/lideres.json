@@ -1,6 +1,6 @@
 {
- "atualizado": "14/12/2026",
- "nota": "Cúpula do G20 de 2026 nos EUA, em 14 e 15 de dezembro, em Miami. Aprovação: a pesquisa mais recente encontrada de um instituto conhecido em cada país; institutos e perguntas diferem, então os números não são diretamente comparáveis entre países.",
+ "atualizado": "21/12/2026",
+ "nota": "A cúpula do G20 de 2026 foi em 14 e 15 de dezembro, em Miami; em 2027, a presidência é do Reino Unido. Aprovação: a pesquisa mais recente encontrada de um instituto conhecido em cada país; institutos e perguntas diferem, então os números não são diretamente comparáveis entre países.",
  "membros": [
   {
    "c": "ar",
@@ -50,12 +50,12 @@
    "partido": "PT",
    "familia": "Centro-esquerda",
    "aprov": {
-    "v": 48,
-    "d": 49.2,
+    "v": 46.8,
+    "d": 50.5,
     "rotulo": "aprovam",
     "fonte": "AtlasIntel/Bloomberg",
-    "data": "02/12/2026",
-    "url": "https://www.oliberal.com/politica/lula-e-desaprovado-por-49-2-e-aprovado-por-48-aponta-pesquisa-atlas-bloomberg-1.1200387"
+    "data": "11 a 14/12/2026",
+    "url": "https://www.oliberal.com/politica/desaprovacao-a-lula-e-de-50-5-e-aprovacao-46-8-aponta-pesquisa-atlasintel-bloomberg-1.1204991"
    },
    "eleicao": "Reeleito em 25/10/2026; o 4º mandato começa em 5/1/2027. Próxima eleição: 2030",
    "jogo": "Toma posse do quarto mandato em janeiro, depois de virar a eleição no segundo turno contra Flávio Bolsonaro, com o país dividido ao meio na avaliação do governo.",
@@ -294,15 +294,15 @@
    "partido": "Partido Democrático",
    "familia": "Centro-esquerda",
    "aprov": {
-    "v": 35,
-    "d": 54,
+    "v": 31,
+    "d": 61,
     "rotulo": "aprovam",
     "fonte": "Gallup Korea",
-    "data": "8 a 10/12/2026",
-    "url": "https://www.koreajoongangdaily.com/korea/lees-approval-rating-hits-new-low-at-35/13018946"
+    "data": "15 a 17/12/2026",
+    "url": "https://mbiz.heraldcorp.com/article/10973798"
    },
    "eleicao": "Legislativas em abril de 2028",
-   "jogo": "A aprovação caiu ao menor nível do mandato, em meio à polêmica do impeachment do presidente da Suprema Corte, Jo Hee-dae, e à indicação de Han Jun-ho para o Ministério do Interior.",
+   "jogo": "A aprovação caiu de novo ao menor nível do mandato, em meio à crise pelo impeachment do presidente da Suprema Corte; pela primeira vez no governo Lee, o PPP, de oposição, passou o Partido Democrata na preferência.",
    "placa": "LEE"
   },
   {
@@ -359,8 +359,8 @@
     "d": null,
     "rotulo": "aprovam",
     "fonte": "Reuters/Ipsos",
-    "data": "2 a 7/12/2026",
-    "url": "https://www.ipsos.com/en-us/node/1089371"
+    "data": "10 a 13/12/2026",
+    "url": "https://gvwire.com/2026/12/14/trump-approval-holds-near-career-low-americans-see-a-divided-nation-reuters-ipsos-poll-finds/"
    },
    "eleicao": "Presidencial em novembro de 2028 (Trump não pode concorrer)",
    "jogo": "Democratas assumem Câmara e Senado em janeiro após vencerem as eleições de novembro; a guerra com o Irã e o custo de vida pesam na avaliação."
