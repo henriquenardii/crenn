@@ -506,31 +506,6 @@
    "data": "6–8 jan",
    "item": "Trégua do Natal ortodoxo na Ucrânia",
    "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "10 jan",
-   "item": "Fim do prazo atual da trégua comercial EUA–China, que Trump diz que vai prorrogar",
-   "regiao": "EUA / China"
-  },
-  {
-   "data": "14 jan",
-   "item": "Audiência nos EUA sobre a tarifa adicional sobre aviões, que atinge a Embraer",
-   "regiao": "Brasil / EUA"
-  },
-  {
-   "data": "Fevereiro",
-   "item": "STF retoma os trabalhos e deve marcar o julgamento presencial do adiamento da reforma tributária; Câmara promete votar o marco da inteligência artificial na primeira semana; julgamento do marco temporal deve ser remarcado",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "1º mar",
-   "item": "Começa a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, conforme o acordo homologado por Toffoli; passa a valer o limite do Banco Central de R$ 7 mil para o uso de dinheiro recebido à noite, nos fins de semana e feriados",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Março",
-   "item": "Vence o financiamento provisório do governo americano",
-   "regiao": "EUA"
   }
  ],
  "goias": {
@@ -570,7 +545,6 @@
     "aconteceu": "O governador Daniel Vilela (MDB) adiou de segunda (21) para esta quarta (23) o anúncio dos nomes que faltam no primeiro escalão, segundo a CBN Goiânia. Dos 28 cargos, 12 já têm nome, entre eles Bruno D'Abadia (Ciência e Tecnologia), Rafael Luz (Ipasgo), Fernando de Oliveira Jorge (Goiás Turismo), José Frederico Neto (Educação) e Bruno da Rocha Lima (Comunicação). Vilela admitiu entregar uma pasta ao PL.",
     "importa": "A equipe vai aplicar a reforma administrativa que passa a valer em 6 de janeiro, com caixa mais apertado. Um eventual espaço para o PL, partido do senador eleito Gustavo Gayer, ampliaria a base do governador na Assembleia.",
     "observar": "O anúncio desta quarta, sobretudo a nova Secretaria de Minas e Energia e a Casa Civil, para a qual Gean Carlo Carvalho é apontado.",
-    "afeta": "Os secretários comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; por enquanto, os serviços seguem com as equipes atuais.",
     "fontes": [
      {
       "nome": "CBN Goiânia",
@@ -580,7 +554,8 @@
       "nome": "Liras da Liberdade",
       "url": "https://www.lirasdaliberdade.com.br/com-16-cargos-ainda-em-aberto-daniel-vilela-adia-anuncio-do-secretariado/"
      }
-    ]
+    ],
+    "afeta": "Os secretários comandam hospitais estaduais, escolas e polícias que atendem quem mora em Goiânia; por enquanto, os serviços seguem com as equipes atuais."
    },
    {
     "id": "go-vilela-quaest",
@@ -620,7 +595,6 @@
     "aconteceu": "A Assembleia aprovou em definitivo, na noite desta segunda (21), em sessão extraordinária e com quebra de interstício, o orçamento estadual de 2027, de R$ 54,3 bilhões. Na votação final foram 29 votos a favor e 1 contra, do deputado Antônio Gomide (PT). Prevaleceu a orientação do governo de manter o texto original: caíram as emendas não obrigatórias do relator Wagner Camargo Neto (SD), que somavam cerca de R$ 8 milhões e incluíam reforço à UEG, e ficaram mantidas as emendas impositivas dos deputados. Na mesma noite, a Casa aprovou um bônus de até R$ 3 mil para servidores da educação estadual, ligado ao Ideb, segundo O Popular e O Hoje.",
     "importa": "A oposição e a universidade reclamam de menos dinheiro para custeio; o governo nega cortes, diz que o orçamento total da UEG sobe 1,47% e promete suplementação ao longo do ano. Foi a última sessão do presidente Bruno Peixoto, que vai para a Câmara dos Deputados.",
     "observar": "A sanção do governador Daniel Vilela e a negociação sobre as bolsas de estudantes da UEG.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -634,7 +608,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus."
    },
    {
     "id": "go-camara-cargos",
@@ -647,7 +622,6 @@
     "aconteceu": "A CCJ da Câmara de Goiânia aprovou na segunda (21), sem votos contrários, o projeto da Mesa Diretora que cria 120 cargos de assessor especial, de livre nomeação, com salários de R$ 3.181,15 a R$ 12.212,64, além de reajustar em 12,38% os salários dos servidores efetivos e mudar o vale-alimentação e o bônus natalino. O relator, Thialu Guiotti (Avante), que assume a presidência da Casa em 1º de janeiro, disse não prever votação em plenário neste ano. Segundo levantamento do O Popular, os novos cargos custam cerca de R$ 692,3 mil por mês. Na mesma reunião, a CCJ manteve o veto parcial de Sandro Mabel às emendas que ampliavam incentivos fiscais do programa Morar no Centro; a palavra final é do plenário.",
     "importa": "A proposta chega pouco mais de um mês depois da homologação do concurso da Câmara, com 62 vagas imediatas, cujo cronograma de convocação ainda não saiu. O presidente Romário Policarpo diz que o projeto fortalece a independência do Legislativo.",
     "observar": "A votação em plenário em 2027 e o cronograma de posse dos aprovados no concurso.",
-    "afeta": "Se aprovada, a medida aumenta a folha da Câmara, paga com dinheiro do orçamento municipal; não há efeito imediato, porque a votação final deve ficar para o ano que vem.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -661,7 +635,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/aava-e-anselmo-protagonizam-confus-o-na-camara-apos-vereadora-ser-ignorada-para-discuss-o-nunca-mais-repita-isso-1.3494399"
      }
-    ]
+    ],
+    "afeta": "Se aprovada, a medida aumenta a folha da Câmara, paga com dinheiro do orçamento municipal; não há efeito imediato, porque a votação final deve ficar para o ano que vem."
    },
    {
     "id": "go-codigo-tributario",
@@ -674,7 +649,6 @@
     "aconteceu": "A Câmara de Goiânia aprovou em primeira votação, com 11 votos contrários, as mudanças de Sandro Mabel no Código Tributário Municipal. Pelo texto, a isenção total do IPTU Social passa a exigir cadastro no CadÚnico; quem não estiver cadastrado terá desconto de 50%, e o valor venal máximo para o benefício sobe para R$ 185 mil. A taxa do lixo deixa de ser cobrada de quem não paga IPTU ou tem o desconto de 50%, a correção de débitos troca a Selic pelo IPCA e são criadas taxas para aprovação de projetos urbanísticos e para publicações no Diário Oficial. Na terça (22), o projeto recebeu aval da Comissão Mista, com emenda do vereador Thialu Guiotti que isenta moradores de taxas para eventos em parques, segundo O Hoje; falta a segunda votação em plenário.",
     "importa": "A prefeitura também passa a usar georreferenciamento e imagens de satélite para identificar mudanças nos imóveis, o que pode atualizar o IPTU de quem ampliou a casa. Vereadores de oposição criticam a nova taxa de projetos e o fim do desconto no IPTU de imóveis em construção.",
     "observar": "A segunda votação, que a Câmara tenta fazer antes de encerrar o ano legislativo, previsto para quarta (23).",
-    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou o imóvel sem atualizar o cadastro pode ver o IPTU subir.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -688,7 +662,8 @@
       "nome": "Câmara de Goiânia",
       "url": "https://www.goiania.go.leg.br/sala-de-imprensa/TV-Camara/Direto-da-Camara/Direto-da-Camara_noticias/comissao-aprova-alteracoes-no-codigo-tributario-3"
      }
-    ]
+    ],
+    "afeta": "Se você tem isenção do IPTU Social, confira se está no CadÚnico; sem ele, a isenção vira desconto de 50%. Quem ampliou o imóvel sem atualizar o cadastro pode ver o IPTU subir."
    },
    {
     "id": "go-loa-goiania",
@@ -701,7 +676,6 @@
     "aconteceu": "Aprovada por unanimidade em primeira votação no dia 8, a Lei Orçamentária de 2027 ainda precisa da segunda votação, sem data divulgada até o fechamento desta edição. O texto estima R$ 11,7 bilhões, com R$ 2,4 bilhões para a saúde, R$ 2,4 bilhões para a educação, R$ 500 milhões para drenagem e asfalto e R$ 317 milhões de subsídio ao transporte coletivo.",
     "importa": "É a principal votação do ano na Câmara, que só pode entrar em recesso depois dela. As emendas impositivas dos vereadores somam R$ 198,79 milhões, cerca de R$ 5,3 milhões por vereador, segundo a Tribuna do Planalto.",
     "observar": "A votação final, que precisa ocorrer antes do recesso, e a sanção de Sandro Mabel.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus.",
     "fontes": [
      {
       "nome": "Jornal Opção",
@@ -711,7 +685,8 @@
       "nome": "Tribuna do Planalto",
       "url": "https://tribunadoplanalto.com.br/para-onde-vao-os-r-1988-milhoes-em-emendas-dos-vereadores-de-goiania/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus."
    },
    {
     "id": "go-shoppings-horario",
@@ -724,7 +699,6 @@
     "aconteceu": "O desembargador Marcelo Nogueira Pedra, do Tribunal Regional do Trabalho de Goiás, suspendeu em liminar a regra que faria lojas de shoppings e galerias funcionarem só das 11h às 21h a partir de 1º de janeiro. A mudança estava num acordo entre o sindicato dos lojistas (Sindilojas-GO) e o dos comerciários (Seceg) para adaptar o setor ao fim da escala 6x1. O pedido foi do Secovi-GO, que diz que os shoppings não foram ouvidos.",
     "importa": "A decisão não mexe na escala 5x2: continuam valendo as duas folgas por semana e o limite de 42 horas, sem corte de salário. Os dois sindicatos dizem que vão cumprir a liminar, mas estudam medidas para defender o acordo.",
     "observar": "Se haverá recurso antes de 1º de janeiro, já que a decisão é provisória.",
-    "afeta": "Para as compras, nada muda em janeiro: as lojas de shopping podem abrir das 10h às 22h. Se você trabalha nelas, as duas folgas semanais continuam garantidas.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -734,7 +708,8 @@
       "nome": "CBN Goiânia",
       "url": "https://cbngoiania.com.br/tarde-cbn/justica-do-trabalho-suspende-acordo-que-restringia-horario-de-shoppings-em-goias-1.3493755"
      }
-    ]
+    ],
+    "afeta": "Para as compras, nada muda em janeiro: as lojas de shopping podem abrir das 10h às 22h. Se você trabalha nelas, as duas folgas semanais continuam garantidas."
    },
    {
     "id": "go-ipva-2027",
@@ -774,7 +749,6 @@
     "aconteceu": "A Prefeitura de Goiânia informou nesta terça (22) que o programa Asfalto Novo já reconstruiu 550 quilômetros de vias em 120 setores desde 2025, com meta de 1,2 mil quilômetros até dezembro de 2028, além de mais de 470 mil reparos de tapa-buracos. O balanço vem um dia depois da pesquisa da AtlasIntel com as 26 capitais, que deu 45% de aprovação e 39% de desaprovação ao prefeito Sandro Mabel (União Brasil), ante 38% e 47% em 2025; com isso, ele passou do 22º para o 12º lugar no ranking. Considerando só quem opinou, a prefeitura calcula aprovação de 53,6%.",
     "importa": "Mabel chega à metade do mandato de olho na reeleição de 2028 e em disputa com Ronaldo Caiado pela coordenação da base na capital. A prefeitura promete R$ 1,65 bilhão em investimentos em 2027, ano que deve testar a gestão.",
     "observar": "A reforma no secretariado que Mabel disse que avaliaria depois de 20 de dezembro.",
-    "afeta": "Os números de asfalto são da própria prefeitura; o morador pode conferir se o próprio bairro está entre os 120 setores atendidos.",
     "fontes": [
      {
       "nome": "Prefeitura de Goiânia",
@@ -788,7 +762,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/21/sandro-mabel-sobe-10-posicoes-em-ranking-de-prefeitos-e-supera-media-nacional/"
      }
-    ]
+    ],
+    "afeta": "Os números de asfalto são da própria prefeitura; o morador pode conferir se o próprio bairro está entre os 120 setores atendidos."
    },
    {
     "id": "go-camara-hormonios",
@@ -801,7 +776,6 @@
     "aconteceu": "Os vereadores de Goiânia aprovaram em definitivo na quinta (17) o projeto do vereador Coronel Urzêda (PL) que proíbe, na capital, tratamentos hormonais, bloqueadores de puberdade e cirurgias para mudança de gênero em menores de 18 anos, com exceção de condições biológicas comprovadas. A votação dividiu o plenário, e o texto segue para sanção ou veto de Sandro Mabel.",
     "importa": "O autor fala em proteção a crianças e adolescentes; críticos questionam a competência do município. Mabel já vetou outro projeto do mesmo autor por invasão de competência da União, argumento que pode voltar a pesar.",
     "observar": "Se Mabel sanciona ou veta e se uma eventual lei será contestada na Justiça.",
-    "afeta": "Por ora nada muda: a regra só vale se o prefeito sancionar, ou se a Câmara derrubar um eventual veto.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -811,7 +785,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/direitos-humanos/mabel-veta-projeto-que-restringia-participacao-de-pessoas-trans-no-esporte-em-goiania-848060/"
      }
-    ]
+    ],
+    "afeta": "Por ora nada muda: a regra só vale se o prefeito sancionar, ou se a Câmara derrubar um eventual veto."
    },
    {
     "id": "go-policia-penal",
@@ -824,7 +799,6 @@
     "aconteceu": "O governo de Goiás convocou mais 800 aprovados no concurso da Polícia Penal, em edital publicado no dia 17. Eles farão a terceira turma do curso de formação; a perícia médica vai de 4 a 26 de janeiro, e a posse está prevista para 11 de fevereiro. Na quarta (23), o coronel Carlos Alberto Cardoso Faleiro assume o comando do Corpo de Bombeiros no lugar do coronel Washington Luiz Vaz Júnior.",
     "importa": "O concurso, de 2024, abriu 1,6 mil vagas para os presídios do estado. As trocas fazem parte da montagem do novo mandato de Daniel Vilela.",
     "observar": "Os exames dos convocados em janeiro e os novos comandos da PM.",
-    "afeta": "Se você foi aprovado no concurso, confira o edital e os prazos de janeiro. O atendimento dos Bombeiros pelo 193 não muda.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -834,7 +808,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/politica/daniel-vilela-confirma-troca-do-comando-do-corpo-de-bombeiros-de-goias-906277/"
      }
-    ]
+    ],
+    "afeta": "Se você foi aprovado no concurso, confira o edital e os prazos de janeiro. O atendimento dos Bombeiros pelo 193 não muda."
    }
   ],
   "agenda": [
