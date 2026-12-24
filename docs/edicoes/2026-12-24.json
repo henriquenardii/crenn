@@ -1,0 +1,916 @@
+{
+ "saudacao": "Bom dia",
+ "edicao": "Quinta-feira, 24 de dezembro de 2026",
+ "atualizado": "24 dez 2026, 06h20 (Brasília)",
+ "numero": 36,
+ "resumo": "Na véspera de Natal, Lula fecha o ano com Wellington Dias confirmado como líder do governo no Senado, o salário mínimo de R$ 1.743 oficializado e um pronunciamento em rede nacional marcado para as 20h30. Lá fora, a trégua de Natal na Ucrânia passou a primeira noite em vigor depois de ataques russos que mataram ao menos 20 pessoas, EUA e China prorrogaram a trégua comercial até julho e os houthis dizem ter atacado instalações de energia na Arábia Saudita.",
+ "historias": [
+  {
+   "id": "lula-ministros",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Wellington Dias será líder no Senado; Lula fala ao país às 20h30",
+   "aconteceu": "O ministro do Desenvolvimento Social, Wellington Dias (PT-PI), confirmou nesta quarta (23) que aceitou o convite de Lula para ser o líder do governo no Senado a partir de fevereiro, posto hoje ocupado por Teresa Leitão (PT-PE), segundo a CNN Brasil e o Metrópoles. A troca abre espaço para Gleisi Hoffmann no Desenvolvimento Social, um dos dez nomes anunciados na quarta, ao lado de Camilo Santana na Casa Civil e Rui Costa em Minas e Energia. Lula viajou a São Paulo para passar o Natal e faz nesta quinta (24), às 20h30, o tradicional pronunciamento de Natal em rede nacional de rádio e TV, com cerca de seis minutos e meio, segundo a convocação da EBC.",
+   "importa": "Com cerca de 18 ministros definidos, quase todos do PT, Lula escolhe um ex-governador experiente para conduzir a articulação num Senado considerado mais difícil no quarto mandato. Ainda faltam as pastas reservadas a partidos de centro e centro-direita, como PSD, Republicanos e Podemos.",
+   "observar": "O tom do pronunciamento desta noite e o anúncio dos ministérios dos partidos aliados antes da posse de 5 de janeiro.",
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/wellington-dias-deixara-ministerio-do-desenvolvimento-e-sera-lider-do-governo-no-senado/"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/lula-fara-pronunciamento-de-natal-na-tv-nesta-quinta-feira-24-12"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/23/lula-passa-natal-em-sao-paulo-e-faz-pronunciamento-no-dia-24-12"
+    }
+   ]
+  },
+  {
+   "id": "ipca15-dezembro",
+   "nivel": "alta",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%",
+   "aconteceu": "O IPCA-15 subiu 0,67% em dezembro, ante 0,22% em novembro, informou o IBGE nesta quarta (23). Com isso, o índice acumulou 5,08% em 2026, acima do teto de 4,5% da meta de inflação. Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da alta do mês, e só Artigos de residência ficou mais barato; os alimentos acumulam 8,13% no ano. No mercado, a bolsa subia cerca de 0,5% à tarde, chegando a 167.098 pontos, e o dólar recuou para R$ 5,64, ajudados pelo anúncio da equipe de Luiz Trabuco na Fazenda.",
+   "importa": "A inflação acima do teto aperta o espaço do Banco Central para cortar juros em 2027 e pesa mais no orçamento das famílias de menor renda, que gastam mais com comida. Os juros futuros subiram pela manhã depois do dado, segundo o Times Brasil.",
+   "observar": "O IPCA fechado de dezembro, em janeiro, e a primeira reunião do Copom de 2027. A B3 fica fechada na quinta e na sexta e reabre na segunda (28).",
+   "fontes": [
+    {
+     "nome": "IBGE",
+     "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+    },
+    {
+     "nome": "Reuters (via Livraria RT)",
+     "url": "https://blog.livrariart.com.br/noticias/alimentos-dezembro-e-ipca-15/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-23-dezembro-2026/"
+    }
+   ]
+  },
+  {
+   "id": "ucrania-tregua-natal",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ua",
+    "ru"
+   ],
+   "titulo": "Trégua de Natal entra em vigor na Ucrânia após ataques que mataram ao menos 20",
+   "aconteceu": "A pausa de 48 horas mediada pelos EUA começou às 23h01 de Kiev de quarta (23), 18h01 de Brasília, e vale até a mesma hora de sexta (25), cobrindo todo o território ucraniano e o Mar Negro, segundo o Estado-Maior da Ucrânia, que disse que suas forças vão respeitá-la. Antes do início, quase 24 horas de ataques russos com mísseis e drones mataram ao menos 20 pessoas no país, segundo a Al Jazeera e a AFP; em Kiev, um jardim de infância foi atingido. Os ucranianos passam o primeiro dia da trégua com grandes cortes de energia causados pelos ataques anteriores, informou a EFE.",
+   "importa": "É o teste mais concreto de cessar-fogo em meses e a primeira de três pausas de fim de ano. Moscou prometeu resposta imediata se Kiev violar a trégua, e Zelensky disse que também vai reagir a qualquer violação russa.",
+   "observar": "Relatos de violações até a noite de sexta (25) e as próximas pausas, de 30 de dezembro a 1º de janeiro e no Natal ortodoxo, em janeiro.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "nome": "ArmyInform",
+     "url": "https://armyinform.com.ua/en/2026/12/24/general-staff-defence-forces-will-observe-the-christmas-and-new-year-ceasefire/"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    }
+   ]
+  },
+  {
+   "id": "golfo-ormuz-minas",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ir",
+    "us"
+   ],
+   "titulo": "Irã relata mais petroleiros em chamas em Ormuz; houthis miram energia saudita",
+   "aconteceu": "O Exército iraniano disse nesta quinta (24) que 11 petroleiros e outros navios bateram em minas e pegaram fogo no leste de Ormuz e no Golfo de Omã nos últimos dois dias, e a Guarda Revolucionária afirmou ter destruído um barco não tripulado americano no estreito, segundo a Iran International e a Al Jazeera. Na Arábia Saudita, a coalizão liderada por Riad disse ter derrubado um míssil balístico e quatro drones lançados pelos houthis, sem feridos; o grupo iemenita, aliado do Irã, afirma ter atingido uma usina de energia e uma refinaria em Riad e uma refinaria em Yanbu. Na véspera, Trump havia dito não ter plano imediato de nova ação contra o Irã.",
+   "importa": "As alegações iranianas e houthis não foram confirmadas de forma independente, mas mantêm o risco à navegação e ao abastecimento de petróleo. O Brent caiu cerca de 3,5% em 24 horas, para perto de US$ 90, depois das falas de Trump, segundo o boletim Straits.",
+   "observar": "A resposta saudita aos houthis, a confirmação dos danos aos navios e a decisão americana sobre o Irã, que Trump diz tomar em janeiro.",
+   "fontes": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "nome": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612223424"
+    },
+    {
+     "nome": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026"
+    }
+   ]
+  },
+  {
+   "id": "salario-minimo-decreto",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Decreto oficializa salário mínimo de R$ 1.743 a partir de 1º de janeiro",
+   "aconteceu": "O Decreto 13.219, publicado em edição extra do Diário Oficial na quarta (23), fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027, alta de R$ 122, ou cerca de 7,5%, sobre os atuais R$ 1.621. O valor diário passa a R$ 58,10. O reajuste segue a regra que soma o INPC de 12 meses ao crescimento do PIB, com limite, e havia sido confirmado pelo Ministério do Planejamento no dia 18.",
+   "importa": "O piso corrige aposentadorias e pensões de um salário mínimo do INSS, o BPC, o abono salarial e o seguro-desemprego mínimo, e pesa nas contas públicas. Para quem ganha o mínimo, o novo valor aparece no contracheque pago em fevereiro.",
+   "observar": "O impacto nas despesas da Previdência no Orçamento de 2027 e o efeito sobre o limite de faturamento do MEI, que ficou para 2027 no Congresso.",
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/noticias/decreto-fixa-salario-minimo-em-rs-1-743-a-partir-de-1-de-114808"
+    },
+    {
+     "nome": "DGABC",
+     "url": "https://www.dgabc.com.br/Noticia/4375156/salario-minimo-de-rs-1-743-e-confirmado-e-decreto-deve-sair-antes-do-natal"
+    }
+   ]
+  },
+  {
+   "id": "fazenda-trabuco-equipe",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Trabuco fecha equipe da Fazenda: Salto no Tesouro, Pessôa na Política Econômica",
+   "aconteceu": "Depois de reunião com Lula no Palácio da Alvorada, o futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta (23) o primeiro escalão da pasta, segundo a Agência Brasil. George Santoro, atual ministro dos Transportes, será o secretário-executivo; Felipe Salto comandará o Tesouro Nacional; Samuel Pessôa, a Secretaria de Política Econômica, com Bráulio Borges como adjunto; e Laura Carvalho, a Secretaria de Reformas Econômicas. Rodrigo Toneto será chefe de gabinete, e continuam Robinson Barreirinhas na Receita Federal e Anelize Almeida na PGFN.",
+   "importa": "A equipe mistura economistas de linhas diferentes, de Pessôa, mais liberal, a Laura Carvalho, ligada à esquerda, e o mercado reagiu bem: a bolsa passou a subir e o dólar a cair depois do anúncio. Caberá ao grupo conduzir o ajuste fiscal e a transição da reforma tributária.",
+   "observar": "As primeiras sinalizações de Salto sobre a meta fiscal de 2027 e a posse da equipe em janeiro.",
+   "fontes": [
+    {
+     "nome": "Agência Brasil (via Gazeta de Dourados)",
+     "url": "https://www.agazetadedourados.com.br/noticias/politica/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/23/12/2026/"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/12/23/fazenda-trabuco-define-equipe-economica-confira-os-nomes.html"
+    },
+    {
+     "nome": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/economia/macroeconomia/equipe-economica-trabuco-ibovespa-dolar/"
+    }
+   ]
+  },
+  {
+   "id": "indulto-natal",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula publica indulto de Natal e deixa de fora condenados por golpe e facções",
+   "aconteceu": "O Decreto 13.218/2026, do indulto natalino, saiu em edição extra do Diário Oficial nesta quarta (23). Ele exclui condenados por crimes contra o Estado Democrático de Direito, o que mantém fora Jair Bolsonaro e os condenados pelo 8 de janeiro, além de integrantes de facções e milícias, condenados com base na Lei Antifacção, por crimes hediondos, tortura, estupro, feminicídio e violência contra a mulher. Pode receber o perdão quem foi condenado a até oito anos por crime sem violência e cumpriu o tempo mínimo exigido, com regras especiais para mulheres com filhos pequenos, idosos e pessoas com deficiência, segundo a InfoMoney e a Agência Brasil.",
+   "importa": "A novidade deste ano é a inclusão da Lei Antifacção, sancionada em março, entre as vedações. A exclusão dos crimes contra a democracia repete a decisão dos últimos anos e era cobrada por aliados do governo; a oposição defende anistia ou indulto aos condenados.",
+   "observar": "A aplicação do decreto pelos juízes de execução. Nesta quinta à noite, Bolsonaro, em prisão domiciliar, recebe nove familiares na ceia autorizada por Moraes.",
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/lula-publica-indulto-de-natal-e-mantem-jair-bolsonaro-fora-do-beneficio/"
+    },
+    {
+     "nome": "Agência Brasil (via SOT)",
+     "url": "https://sot.inf.br/noticia/63029/presidente-lula-assina-decreto-de-indulto-de-natal"
+    },
+    {
+     "nome": "O Senadinho",
+     "url": "https://www.osenadinho.com.br/noticia/5569/politica/lula-assina-indulto-de-natal-de-2026-e-barra-condenados-por-atos-contra-a-democracia.html"
+    }
+   ]
+  },
+  {
+   "id": "pf-flavio-bolsonaro",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Flávio chama operação da PF de perseguição; e-mails o ligam a conta de holding",
+   "aconteceu": "Em vídeo publicado no X, o senador Flávio Bolsonaro (PL-RJ) classificou como fake e perseguição de Alexandre de Moraes a Operação Aposta Fugaz, que fez buscas na terça (22) em endereços ligados a ele e ao advogado Willer Tomaz, segundo a Estadão Conteúdo. Segundo a mesma reportagem, a PF encontrou, em quebras de sigilo, e-mails que apontam Flávio como usuário principal de uma conta bancária ligada à Alcazar Holdings, empresa associada a Tomaz; o Diário de Notícias, de Lisboa, informa que a holding tem sede em Portugal. A operação, com aval da PGR, também mirou o ex-presidente da Loterj Hazenclever Cançado e a Foggo Entertainment, dona da marca Blaze.",
+   "importa": "Flávio, que vive nos EUA desde outubro, disse que não pretende voltar agora e quer liderar a oposição do exterior, o que aliados avaliam como desgaste. Rogério Marinho e Carlos Bolsonaro criticaram a ação como seletiva.",
+   "observar": "A análise do material apreendido e se a PF pede o depoimento do senador.",
+   "fontes": [
+    {
+     "nome": "SpaceMoney (Estadão Conteúdo)",
+     "url": "https://www.spacemoney.com.br/politica/flavio-bolsonaro-operacao-pf-aposta-fugaz-moraes"
+    },
+    {
+     "nome": "Diário de Notícias",
+     "url": "https://www.dn.pt/internacional/brasil-polcia-faz-operao-contra-flvio-bolsonaropor-lavagem-de-dinheiro-via-holding-em-portugal"
+    },
+    {
+     "nome": "Yogonet",
+     "url": "https://www.yogonet.com/brasil/noticias/2026/12/23/11211-pf-realiza-operacao-contra-flavio-bolsonaro-e-advogado-willer-tomaz-em-investigacao-sobre-bets"
+    }
+   ]
+  },
+  {
+   "id": "eua-china-tregua",
+   "nivel": "media",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us",
+    "cn"
+   ],
+   "titulo": "EUA e China prorrogam trégua comercial por seis meses, até julho de 2027",
+   "aconteceu": "O governo Trump anunciou na quarta (23) que a trégua comercial com a China, que venceria em 10 de janeiro, fica valendo até 10 de julho de 2027, uma semana depois do encontro de Trump com Xi Jinping no G20 de Miami. Na madrugada desta quinta, o Ministério do Comércio chinês confirmou a prorrogação, segundo a AP. Pelo acordo, os dois lados mantêm tarifas mais baixas e aliviam restrições de exportação, como as de terras raras chinesas.",
+   "importa": "O secretário do Tesouro, Scott Bessent, e o representante comercial Jamieson Greer disseram que a extensão evita turbulência na economia. A trégua convive com atritos: o Congresso americano aprovou por unanimidade novas restrições à venda de chips de IA, e Pequim ameaça retaliar.",
+   "observar": "Se Trump sanciona a lei de controle de exportação de chips e como a China reage.",
+   "fontes": [
+    {
+     "nome": "PBS / AP",
+     "url": "https://pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+    },
+    {
+     "nome": "Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-administration-extends-china-trade-truce/"
+    },
+    {
+     "nome": "KTTC",
+     "url": "https://kttc.com/2026/12/23/us-china-agree-extend-trade-truce-6-months/?outputType=amp"
+    }
+   ]
+  },
+  {
+   "id": "israel-eisenkot-trump",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "il",
+    "us",
+    "ir"
+   ],
+   "titulo": "Eisenkot avisa que Hamas será desarmado à força se plano de Trump falhar",
+   "aconteceu": "De volta de Mar-a-Lago, onde se reuniu com Trump na noite de terça (22), o premiê israelense Gadi Eisenkot disse que avisou o presidente americano de que o Exército vai desarmar o Hamas à força se os planos do Conselho da Paz fracassarem, segundo o Times of Israel. Segundo o Khaleej Times, ele também disse a Trump que o Irã pagaria um preço pesado por um ataque não convencional. Trump afirmou que não há plano imediato de nova ação contra o Irã. Em Gaza, ataques israelenses mataram cinco pessoas nesta quarta, segundo o Ministério da Saúde local, e o Hamas acusou o Conselho da Paz de adotar a posição de Israel.",
+   "importa": "O encontro definiu o tom da relação depois da saída de Benjamin Netanyahu: alinhamento com Washington sobre Gaza e cautela sobre o Irã, cuja estratégia americana Trump diz que decide em janeiro.",
+   "observar": "O andamento do desarmamento do Hamas e a decisão americana sobre o Irã em janeiro.",
+   "fontes": [
+    {
+     "nome": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-23-2026/"
+    },
+    {
+     "nome": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-23-2026"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/europe/"
+    }
+   ]
+  },
+  {
+   "id": "libano-hezbollah-protestos",
+   "nivel": "media",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "lb"
+   ],
+   "titulo": "Hezbollah amplia protestos e bloqueia estradas de Beirute, inclusive a do aeroporto",
+   "aconteceu": "Apoiadores do Hezbollah bloquearam nesta quarta (23) vias em Beirute e em outras regiões do Líbano, na maior mobilização em mais de três semanas de protestos, segundo fontes de segurança ouvidas pela Reuters. As duas principais estradas para o aeroporto internacional foram fechadas com montes de areia, e passageiros tiveram de caminhar com as malas, segundo a AP. Uma grande árvore de Natal foi incendiada no centro da capital; o comitê que organiza os atos negou envolvimento. O premiê Nawaf Salam pediu uma resposta mais firme do Estado.",
+   "importa": "O grupo quer que o governo reverta a decisão de 1º de dezembro de levar ao tribunal de segurança um caso de contrabando de armas ligado a ele e a proibição de suas atividades militares, de março. Há temor de que a tensão sectária vire violência entre comunidades.",
+   "observar": "Se o Exército libera as vias e se o governo mantém a linha de desarmar o Hezbollah, enquanto a missão de paz da ONU termina em 31 de dezembro.",
+   "fontes": [
+    {
+     "nome": "US News / Reuters",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-23/hezbollah-steps-up-anti-government-protests-in-lebanon"
+    },
+    {
+     "nome": "Daily Herald / AP",
+     "url": "https://www.dailyherald.com/2026/12/23/hezbollah-supporters-protests-beirut/"
+    },
+    {
+     "nome": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-protests-escalate-lebanon-pm-vows-tougher-response-what-know"
+    }
+   ]
+  },
+  {
+   "id": "brasil-eua-embaixadores",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br",
+    "us"
+   ],
+   "titulo": "Brasil e EUA encerram impasse sobre embaixadores",
+   "aconteceu": "O chanceler Mauro Vieira e o secretário de Estado Marco Rubio acertaram por telefone na terça (22) o fim da disputa sobre os embaixadores, que se arrastava desde agosto. O Brasil dará o agrément e o visto a Daniel Perez, indicado por Trump para a embaixada em Brasília, e os EUA vão restabelecer o visto diplomático da embaixadora brasileira em Washington, Maria Luiza Viotti, revogado em 4 de agosto.",
+   "importa": "Segundo o Itamaraty, a chegada de Perez abre caminho para discutir os vistos de outras autoridades brasileiras, retomar negociações comerciais e ampliar a cooperação contra o crime organizado.",
+   "observar": "A data de chegada de Perez e se a negociação inclui a tarifa americana sobre aviões que atinge a Embraer.",
+   "fontes": [
+    {
+     "nome": "Revista Fórum",
+     "url": "https://revistaforum.com.br/politica/lula-trump-acordo-diplomatico/"
+    },
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/brasil/brasil-e-eua-fecham-acordo-para-superar-impasse-diplomatico-sobre-embaixadores/"
+    }
+   ]
+  },
+  {
+   "id": "congresso-recesso",
+   "nivel": "baixa",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Congresso entra em recesso; direito ao conserto e 48 vagas de desembargador vão à sanção",
+   "aconteceu": "Encerradas as votações do ano, o Congresso entrou em recesso nesta quarta (23), com uma comissão representativa funcionando até 1º de fevereiro. Foram à sanção o projeto contra a obsolescência programada, que garante o conserto de eletrônicos fora da rede autorizada, e a criação de 48 cargos de desembargador em cinco tribunais regionais federais, com o maior reforço para o TRF1, que julga recursos da Justiça Federal de Goiás, segundo o Portal 6. Ficaram para 2027 o marco da inteligência artificial e os projetos sobre misoginia e o limite de faturamento do MEI.",
+   "importa": "As sanções de Lula fecham o pacote de fim de ano, que incluiu o Orçamento de 2027, com R$ 57,4 bilhões em emendas parlamentares, segundo o colunista Luiz Carlos Azedo, do Correio Braziliense.",
+   "observar": "As sanções e vetos nas próximas semanas e a posse do novo Congresso em 1º de fevereiro.",
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-para-impedir-reducao-proposital-da-vida-util-de-eletronicos/"
+    },
+    {
+     "nome": "Portal 6",
+     "url": "https://portal6.com.br/2026/12/22/senado-aprova-48-novos-cargos-de-desembargador-federal-em-cinco-tribunais-incluindo-o-que-atende-goias"
+    },
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://blogs.correiobraziliense.com.br/azedo/noel-chegou-mais-cedo-na-praca-dos-tres-poderes-menos-para-bolsonaro/"
+    }
+   ]
+  },
+  {
+   "id": "europa-franca-espanha",
+   "nivel": "baixa",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "fr",
+    "eu"
+   ],
+   "titulo": "França antecipa eleição presidencial; Espanha instala Parlamento com maioria de direita",
+   "aconteceu": "O Palácio do Eliseu anunciou nesta quarta (23) que o primeiro turno da eleição presidencial francesa passa de 18 para 11 de abril de 2027, com o segundo turno em 25 de abril, para que a votação decisiva não caia no dia seguinte ao feriado de 1º de maio, segundo a Reuters. Na Espanha, os deputados e senadores eleitos instalaram as novas Cortes e escolheram mesas diretoras com maioria de direita nas duas casas. O Vox confirmou que vai votar para fazer de Alberto Núñez Feijóo, do Partido Popular, o próximo primeiro-ministro.",
+   "importa": "A eleição francesa vai escolher o sucessor de Emmanuel Macron, que não pode concorrer de novo. Na Espanha, o controle das mesas dá ao bloco conservador poder sobre a pauta, e a negociação entre PP e Vox define o próximo governo.",
+   "observar": "A votação de investidura de Feijóo e os termos do acordo com o Vox.",
+   "fontes": [
+    {
+     "nome": "Reuters (via Yahoo)",
+     "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-23rd-170026092.html"
+    },
+    {
+     "nome": "Reuters (via Yahoo)",
+     "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-23rd-110016593.html"
+    },
+    {
+     "nome": "FDD (Reuters)",
+     "url": "https://www.fdd.org/overnight-brief/fdds-overnight-brief-december-23-2026/"
+    }
+   ]
+  },
+  {
+   "id": "chile-los-bronces",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "cl"
+   ],
+   "titulo": "Chile mantém fechada mina de cobre da Anglo American após vazamento tóxico",
+   "aconteceu": "As autoridades chilenas prorrogaram, como medida provisória, o fechamento da mina de cobre Los Bronces, da Anglo American, até que ela cumpra medidas de segurança, depois de vazamentos tóxicos num afluente do rio Mapocho, que abastece parte de Santiago, segundo a EFE. O presidente-executivo da empresa, Duncan Wanblad, depôs por mais de quatro horas como investigado na Fiscalía nesta quarta (23) e saiu sem medidas cautelares.",
+   "importa": "Los Bronces é uma das maiores minas de cobre do Chile, maior produtor mundial do metal, e o caso derrubou as ações da Anglo American em cerca de 6%, segundo o Rio Times, além de pressionar o governo pela demora no alerta à população.",
+   "observar": "Por quanto tempo a mina fica parada e se o caso afeta o preço do cobre.",
+   "fontes": [
+    {
+     "nome": "EFE (via Yahoo)",
+     "url": "https://es-us.noticias.yahoo.com/noticias-23-diciembre-2026-tarde-170034237.html"
+    },
+    {
+     "nome": "Rio Times",
+     "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-23-2026/"
+    }
+   ]
+  },
+  {
+   "id": "argentina-orcamento",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ar"
+   ],
+   "titulo": "Milei faz balanço em rede nacional após aprovar o Orçamento de 2027",
+   "aconteceu": "No dia em que o Congresso sancionou o Orçamento de 2027, Javier Milei falou por 16 minutos em rede nacional na noite de terça (22), ao lado do gabinete. Agradeceu aos argentinos por suportarem 18 meses difíceis, disse que a economia cresce a um ritmo de 5% ao ano e que 2027 deve ser um ano de crescimento, e agradeceu a parlamentares de outros partidos que apoiaram o governo.",
+   "importa": "Com o Orçamento e o Súper RIGI aprovados, Milei entra no ano eleitoral de 2027 com sua principal agenda econômica destravada no Congresso.",
+   "observar": "A sessão extraordinária prevista na Câmara argentina em 30 de dezembro.",
+   "fontes": [
+    {
+     "nome": "MDZ",
+     "url": "https://www.mdzol.com/politica/2026/12/22/el-mensaje-completo-de-javier-milei-en-la-cadena-nacional-2004059.html"
+    },
+    {
+     "nome": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/a-que-hora-es-la-cadena-nacional-de-javier-milei-hoy-martes-22-de-diciembre-nid22122026/"
+    }
+   ]
+  },
+  {
+   "id": "onu-pollard",
+   "nivel": "baixa",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "us"
+   ],
+   "titulo": "Catherine Pollard, indicada como chefe interina da ONU, depende da Assembleia Geral",
+   "aconteceu": "O Conselho de Segurança recomendou por unanimidade, na segunda (21), que a guianense Catherine Pollard, subsecretária-geral de gestão, assuma como secretária-geral interina da ONU por dois meses, de 1º de janeiro a 28 de fevereiro, sem poder concorrer ao cargo definitivo, segundo a AP. A solução veio depois de 11 votações sem acordo para suceder António Guterres, que sai em 31 de dezembro.",
+   "importa": "É a primeira vez desde 1961 que o Conselho não escolhe um novo secretário-geral a tempo, reflexo do impasse entre as potências com veto, numa ONU em grave aperto financeiro.",
+   "observar": "A votação na Assembleia Geral antes de 1º de janeiro e a busca por um nome definitivo até o fim de fevereiro.",
+   "fontes": [
+    {
+     "nome": "Seattle Times / AP",
+     "url": "https://www.seattletimes.com/nation-world/nation/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"
+    },
+    {
+     "nome": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/322566"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "data": "24 dez",
+   "item": "Pronunciamento de Natal de Lula em rede nacional, às 20h30; ceia de Bolsonaro com nove familiares, autorizada por Moraes; B3 fechada na quinta e na sexta",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Até 25 dez",
+   "item": "Trégua de Natal na Ucrânia vale até as 18h01 de Brasília de sexta (25)",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "26 dez",
+   "item": "Live de Lula com Janones (previsão); Netanyahu convoca novo ato contra o governo em Israel",
+   "regiao": "Brasil / Israel"
+  },
+  {
+   "data": "28 dez",
+   "item": "B3 reabre após o Natal",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "30 dez",
+   "item": "Prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer; sessão extraordinária prevista na Câmara argentina",
+   "regiao": "Brasil / EUA / Argentina"
+  },
+  {
+   "data": "30 dez–1º jan",
+   "item": "Trégua de Ano-Novo na Ucrânia",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "31 dez",
+   "item": "Termina o mandato de António Guterres na ONU e o da missão de paz no Líbano",
+   "regiao": "ONU / Líbano"
+  },
+  {
+   "data": "Até 31 dez",
+   "item": "Terceira etapa da troca de prisioneiros, com cerca de 700 de cada lado (acordo preliminar)",
+   "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "1º jan",
+   "item": "Novo salário mínimo de R$ 1.743 passa a valer (Decreto 13.219); Catherine Pollard assume interinamente a ONU, se a Assembleia Geral aprovar; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
+   "regiao": "Brasil / ONU / Irã"
+  },
+  {
+   "data": "3 jan",
+   "item": "Posse do novo Congresso dos EUA",
+   "regiao": "EUA"
+  },
+  {
+   "data": "5 jan",
+   "item": "Posse de Lula no quarto mandato",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "6–8 jan",
+   "item": "Trégua do Natal ortodoxo na Ucrânia",
+   "regiao": "Ucrânia / Rússia"
+  }
+ ],
+ "goias": {
+  "resumo": "Sandro Mabel sancionou o bônus de até R$ 12 mil da educação municipal, com a primeira metade prevista na folha de dezembro, enquanto o orçamento de 2027 e o novo Código Tributário, que muda o IPTU Social, aguardam sanção. No estado, o secretariado de Daniel Vilela abre duas vagas na Alego, e os servidores estaduais receberam o salário antecipado antes do Natal.",
+  "historias": [
+   {
+    "id": "go-codigo-tributario",
+    "nivel": "alta",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Câmara aprova novo Código Tributário: IPTU Social passa a exigir CadÚnico",
+    "aconteceu": "A Câmara de Goiânia aprovou em segunda e última votação, nesta quarta (23), o projeto de Sandro Mabel que atualiza o Código Tributário Municipal, que segue para sanção. A isenção total do IPTU Social passa a exigir inscrição no CadÚnico e um único imóvel residencial; quem não estiver no cadastro, mas cumprir os demais requisitos, terá 50% de desconto, e o valor venal máximo sobe para R$ 185 mil. Quem tem a isenção ou o desconto de 50% fica livre da taxa do lixo; a correção dos tributos troca a Selic pelo IPCA; são criadas taxas para aprovação de projetos urbanísticos e para publicações no Diário Oficial; e a prefeitura poderá usar imagens de satélite para identificar ampliações de imóveis. Entrou ainda emenda de Thialu Guiotti que isenta moradores de taxas para eventos em parques.",
+    "importa": "A prefeitura diz que o texto amplia o IPTU Social, limita as multas a 75% do tributo e facilita a regularização de débitos. Na discussão, Coronel Urzêda (PL) afirmou que 85 mil pessoas passarão a pagar metade do imposto e outras 22 mil, o valor integral; a vereadora Kátia estimou em 96 mil os que perderão o benefício, principalmente mulheres chefes de família, segundo O Popular.",
+    "observar": "A sanção de Mabel e a regulamentação: segundo a prefeitura, as mudanças valem a partir de 1º de janeiro.",
+    "fontes": [
+     {
+      "nome": "Câmara de Goiânia",
+      "url": "https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/camara-da-aval-a-atualizacao-do-codigo-tributario-do-municipio-2"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/vereadores-aprovam-atualizac-o-no-codigo-tributario-de-goiania-com-emenda-que-isenta-taxa-para-eventos-em-parques-1.3494726"
+     },
+     {
+      "nome": "Prefeitura de Goiânia",
+      "url": "https://www.goiania.go.gov.br/agora/novo-codigo-tributario-de-goiania-amplia-beneficios-fiscais-e-garante-mais-direitos-aos-contribuintes"
+     }
+    ],
+    "afeta": "Se você hoje tem isenção do IPTU Social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o IPTU subir."
+   },
+   {
+    "id": "go-vilela-secretariado",
+    "nivel": "alta",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Vilela anuncia secretariado de 2027 com 42 nomes e três pastas novas",
+    "aconteceu": "O governador Daniel Vilela (MDB) apresentou nesta quarta (23), no Palácio Pedro Ludovico Teixeira, os 42 nomes que vão comandar secretarias, agências, estatais e forças de segurança a partir de 2027, entre permanências, trocas de pasta e novatos. Ficam Renata Noleto (Economia), Rasivel Reis (Saúde) e Renato Brum (Segurança Pública); Gean Carvalho vai para a Casa Civil e José Frederico Lyra Netto para a Educação. As novas pastas da reforma administrativa terão Rafael Benke (Minas e Energia), Alessandro Melo (Governança e Prioridades) e Valentina Jungmann (Combate à Violência contra a Mulher). Na segurança, o coronel Marcelo Granja comandará a PM e André Ganga a Polícia Civil.",
+    "importa": "A ida dos deputados estaduais eleitos Virmondes Cruvinel (União Brasil), para a Secretaria de Governo, e Lucas Kitão (Mobiliza), para Esporte e Lazer, abre duas vagas na Assembleia para suplentes, segundo o Diário de Goiás. O indicado para Trabalho e Habitação, Victor Hugo dos Santos Pereira, foi sugerido pelo deputado federal Gustavo Gayer, senador eleito pelo PL, sinal de aproximação com o partido.",
+    "observar": "As posses a partir de 6 de janeiro, quando começa o novo mandato e passa a valer a reforma administrativa.",
+    "fontes": [
+     {
+      "nome": "Governo de Goiás",
+      "url": "https://goias.gov.br/daniel-vilela-anuncia-novo-secretariado-do-governo-de-goias/"
+     },
+     {
+      "nome": "Diário de Goiás",
+      "url": "https://diariodegoias.com.br/nomeacao-de-deputados-eleitos-abre-duas-vagas-na-alego-veja-quem-assume/558515/"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/veja-lista-de-nomes-que-v-o-compor-o-secretariado-de-daniel-vilela-1.3494770"
+     }
+    ],
+    "afeta": "São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia; a nova secretaria da Mulher deve concentrar ações contra a violência doméstica."
+   },
+   {
+    "id": "go-bonus-professores",
+    "nivel": "alta",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Mabel sanciona bônus de até R$ 12 mil da educação, com 1ª parcela em dezembro",
+    "aconteceu": "O prefeito Sandro Mabel (União Brasil) sancionou na quarta (23) a lei do bônus de fim de ano para os trabalhadores da rede municipal de ensino, aprovada no mesmo dia pela Câmara, segundo o Portal 6. O benefício é excepcional, referente a 2026, e não se incorpora ao salário. Por emenda negociada com a prefeitura, mantém o direito quem se afastou por licença médica, internação, acidente de trabalho, aborto espontâneo ou morte de familiar; pelas regras originais, 3.404 dos 18.580 servidores ficariam de fora. Os tetos vão de R$ 2,5 mil para administrativos e motoristas a R$ 12 mil para diretores com 60 horas e coordenadores regionais.",
+    "importa": "O custo estimado é de R$ 72,9 milhões. A votação fechou uma semana tensa na Câmara, que teve na terça um bate-boca entre a vereadora Aava Santiago (PSB) e o decano Anselmo Pereira (MDB), que presidia a sessão.",
+    "observar": "O crédito da primeira metade na folha de dezembro e o cálculo individual, que depende de assiduidade, frequência dos alunos e desempenho.",
+    "fontes": [
+     {
+      "nome": "Portal 6",
+      "url": "https://portal6.com.br/2026/12/24/mabel-sanciona-bonus-de-ate-r-12-mil-para-servidores-da-educacao-de-goiania-com-primeira-parcela-prevista-ainda-para-dezembro/"
+     },
+     {
+      "nome": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/politica/paco-cede-e-camara-amplia-lista-de-servidores-com-direito-a-bonus-da-educacao-em-goiania/"
+     }
+    ],
+    "afeta": "Professores e servidores da rede municipal devem receber metade do bônus na folha de dezembro e a outra metade em janeiro, inclusive quem ficou afastado por motivo de saúde."
+   },
+   {
+    "id": "go-loa-goiania",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Câmara aprova orçamento de R$ 11,7 bilhões de Goiânia para 2027",
+    "aconteceu": "Os vereadores aprovaram nesta quarta (23), em votação final, a Lei Orçamentária de 2027, de R$ 11,739 bilhões, que segue para sanção. Saúde (R$ 2,414 bilhões) e Educação (R$ 2,412 bilhões) têm as maiores fatias, seguidas de Previdência (R$ 1,479 bilhão), Saneamento (R$ 887 milhões) e Urbanismo (R$ 391 milhões); os investimentos em obras e infraestrutura somam R$ 1,612 bilhão. Os vereadores indicaram R$ 198,7 milhões em emendas impositivas, cerca de R$ 5,4 milhões cada.",
+    "importa": "A oposição criticou a manutenção da autorização para a prefeitura remanejar até 23% do orçamento por decreto, sem nova votação na Câmara, segundo a CBN Goiânia. Cerca de R$ 4,7 bilhões devem vir de impostos e taxas pagos pelos moradores.",
+    "observar": "A sanção de Mabel e o recesso da Câmara, que vem depois da votação do orçamento.",
+    "fontes": [
+     {
+      "nome": "Brasil em Folhas",
+      "url": "https://brasilemfolhas.com.br/2026/12/camara-de-goiania-aprova-orcamento-de-r-11-7-bilhoes-para-2027/"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/tarde-cbn/camara-de-goiania-aprova-orcamento-de-r-11-7-bilh-es-para-2027-1.3494692"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/orcamento-de-2027-e-aprovado-pela-camara-de-goiania-com-receita-e-despesa-de-r-11-7-bilh-es-1.3494686"
+     }
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em 2027."
+   },
+   {
+    "id": "go-flanelinhas",
+    "nivel": "media",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Câmara aprova multa de até R$ 2 mil para flanelinha que constranger motorista",
+    "aconteceu": "Os vereadores de Goiânia aprovaram em segunda e última votação o projeto de lei complementar de Ronilson Reis (Solidariedade) que muda o Código de Posturas para multar em até R$ 2 mil guardadores de carro que constrangerem motoristas a pagar por vagas públicas, segundo o Portal 6 e o Curta Mais. O texto também proíbe reservar vagas na rua com cones, caixotes ou cavaletes. Na terça (22), a Câmara já havia aprovado projeto do prefeito que multa a pichação e o grafite sem autorização em um a quatro salários mínimos, com o dinheiro indo para o Fundo Municipal de Cultura, segundo O Hoje.",
+    "importa": "As duas propostas fecham o ano legislativo com regras de ordem urbana que dependem de fiscalização da prefeitura para sair do papel.",
+    "observar": "A sanção ou veto de Sandro Mabel; as multas só valem depois da publicação das leis.",
+    "fontes": [
+     {
+      "nome": "Portal 6",
+      "url": "https://portal6.com.br/2026/12/24/camara-de-goiania-aprova-multa-de-ate-r-2-mil-para-flanelinhas-que-constrangerem-motoristas-a-pagar-por-vagas-na-rua/"
+     },
+     {
+      "nome": "Curta Mais",
+      "url": "https://curtamais.com.br/goiania/flanelinhas-multa-goiania/"
+     },
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2026/12/23/pichacao-em-goiania-pode-gerar-multa-de-ate-quatro-salarios-minimos/"
+     }
+    ],
+    "afeta": "Se sancionada, quem estaciona na rua ganha amparo para denunciar flanelinha que exigir pagamento e vagas bloqueadas com cones. Por enquanto, nada muda."
+   },
+   {
+    "id": "go-camara-cargos",
+    "nivel": "media",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "120 cargos comissionados da Câmara de Goiânia devem ficar para 2027",
+    "aconteceu": "A CCJ da Câmara de Goiânia aprovou na segunda (21), sem votos contrários, o projeto da Mesa Diretora que cria 120 cargos de assessor especial, de livre nomeação, com salários de R$ 3.181,15 a R$ 12.212,64, além de reajustar em 12,38% os salários dos servidores efetivos. O relator, Thialu Guiotti (Avante), que assume a presidência da Casa em 1º de janeiro, disse não prever votação em plenário neste ano. Segundo O Popular, os novos cargos custam cerca de R$ 692,3 mil por mês.",
+    "importa": "A proposta chega pouco mais de um mês depois da homologação do concurso da Câmara, com 62 vagas imediatas, cujo cronograma de convocação ainda não saiu. O presidente Romário Policarpo diz que o projeto fortalece a independência do Legislativo.",
+    "observar": "A votação em plenário em 2027 e o cronograma de posse dos aprovados no concurso.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/camara-avanca-com-projeto-que-cria-120-cargos-comissionados-e-muda-beneficios-e-salarios-de-servidores-1.3494163"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/aava-e-anselmo-protagonizam-confus-o-na-camara-apos-vereadora-ser-ignorada-para-discuss-o-nunca-mais-repita-isso-1.3494399"
+     }
+    ],
+    "afeta": "Se aprovada, a medida aumenta a folha da Câmara, paga com dinheiro do orçamento municipal; não há efeito imediato."
+   },
+   {
+    "id": "go-salarios-antecipados",
+    "nivel": "baixa",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Goiás antecipa salário de dezembro e injeta R$ 1,44 bilhão antes do Natal",
+    "aconteceu": "O governo de Goiás pagou na quarta (23) os salários de dezembro de 170.291 servidores ativos, aposentados e pensionistas do Executivo, numa folha líquida de R$ 1,44 bilhão, segundo a Tribuna do Planalto e o GYNN. Na Assembleia, os servidores receberam no mesmo dia até R$ 3.079,20 de auxílio-alimentação retroativo, aprovado na segunda (21), com impacto estimado em R$ 10 milhões, segundo o Jornal O Goiás.",
+    "importa": "O pagamento antes do Natal reforça o comércio no fim de ano; o auxílio da Alego foi aprovado no último dia de votações e recebeu críticas pelo custo.",
+    "observar": "O calendário de pagamento de 2027 e o efeito do novo salário mínimo na folha estadual.",
+    "fontes": [
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/antecipacao-dos-salarios-de-dezembro-injeta-r-14-bilhao-na-economia-de-goias/"
+     },
+     {
+      "nome": "Jornal O Goiás",
+      "url": "https://jornalogoias.com.br/politica/assembleia-legislativa/servidores-da-alego-receberao-mais-de-r-3-mil-de-auxilio-alimentacao-antes-do-natal/"
+     }
+    ],
+    "afeta": "Se você é servidor estadual, o salário de dezembro já deve estar na conta. Para o comércio de Goiânia, é dinheiro extra circulando na véspera de Natal."
+   },
+   {
+    "id": "go-loa-estado",
+    "nivel": "baixa",
+    "regiao": "Governo de Goiás",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Orçamento de R$ 54,3 bi de Goiás espera sanção, sem reforço extra à UEG",
+    "aconteceu": "A Assembleia aprovou em definitivo, na noite de segunda (21), o orçamento estadual de 2027, de R$ 54,3 bilhões, por 29 votos a 1, com o voto contrário de Antônio Gomide (PT). Prevaleceu o texto original do governo: caíram as emendas não obrigatórias do relator Wagner Camargo Neto (SD), de cerca de R$ 8 milhões, que incluíam reforço à UEG. Na mesma noite, a Casa aprovou um bônus de até R$ 3 mil para servidores da educação estadual, ligado ao Ideb.",
+    "importa": "A oposição e a universidade reclamam de menos dinheiro para custeio; o governo nega cortes, diz que o orçamento total da UEG sobe 1,47% e promete suplementação ao longo do ano.",
+    "observar": "A sanção de Daniel Vilela e a negociação sobre as bolsas de estudantes da UEG.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/alego-aprova-orcamento-de-2027-sem-emendas-1.3494254"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-orcamento-de-r-543-bilhoes-para-2027-em-sessao-extraordinaria-e-mantem-texto-original-do-governo-907069/"
+     }
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus."
+   },
+   {
+    "id": "go-camara-hormonios",
+    "nivel": "baixa",
+    "regiao": "Deputados e vereadores",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Proibição de tratamento hormonal e cirurgia de gênero a menores espera Mabel",
+    "aconteceu": "Os vereadores de Goiânia aprovaram em definitivo na quinta (17) o projeto do vereador Coronel Urzêda (PL) que proíbe, na capital, tratamentos hormonais, bloqueadores de puberdade e cirurgias para mudança de gênero em menores de 18 anos, com exceção de condições biológicas comprovadas. A votação dividiu o plenário, e o texto segue para sanção ou veto de Sandro Mabel.",
+    "importa": "O autor fala em proteção a crianças e adolescentes; críticos questionam a competência do município. Mabel já vetou outro projeto do mesmo autor por invasão de competência da União.",
+    "observar": "Se Mabel sanciona ou veta e se uma eventual lei será contestada na Justiça.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/vereadores-aprovam-proibic-o-de-tratamento-hormonal-e-cirurgia-para-mudanca-de-genero-em-menores-de-18-anos-1.3492986"
+     },
+     {
+      "nome": "Jornal Opção",
+      "url": "https://www.jornalopcao.com.br/direitos-humanos/mabel-veta-projeto-que-restringia-participacao-de-pessoas-trans-no-esporte-em-goiania-848060/"
+     }
+    ],
+    "afeta": "Por ora nada muda: a regra só vale se o prefeito sancionar, ou se a Câmara derrubar um eventual veto."
+   },
+   {
+    "id": "go-shoppings-horario",
+    "nivel": "baixa",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Liminar mantém shoppings de Goiás abertos das 10h às 22h em janeiro",
+    "aconteceu": "O desembargador Marcelo Nogueira Pedra, do Tribunal Regional do Trabalho de Goiás, suspendeu em liminar a regra que faria lojas de shoppings e galerias funcionarem só das 11h às 21h a partir de 1º de janeiro. A mudança estava num acordo entre o Sindilojas-GO e o sindicato dos comerciários (Seceg) para adaptar o setor ao fim da escala 6x1. O pedido foi do Secovi-GO, que diz que os shoppings não foram ouvidos.",
+    "importa": "A decisão não mexe na escala 5x2: continuam valendo as duas folgas por semana e o limite de 42 horas, sem corte de salário.",
+    "observar": "Se haverá recurso antes de 1º de janeiro, já que a decisão é provisória.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/economia/liminar-suspende-reduc-o-de-horario-em-shoppings-de-goias-1.3493750"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/tarde-cbn/justica-do-trabalho-suspende-acordo-que-restringia-horario-de-shoppings-em-goias-1.3493755"
+     }
+    ],
+    "afeta": "Para as compras, nada muda em janeiro: as lojas de shopping podem abrir das 10h às 22h. Se você trabalha nelas, as duas folgas semanais continuam garantidas."
+   },
+   {
+    "id": "go-ipva-2027",
+    "nivel": "baixa",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
+    ],
+    "titulo": "IPVA 2027: cota única com 8% de desconto vence em 15 de janeiro",
+    "aconteceu": "A Secretaria da Economia de Goiás divulgou o calendário do IPVA 2027, com vencimentos no dia 15 de cada mês para todos os finais de placa. Quem pagar em cota única até 15 de janeiro tem desconto de 8%, que pode ser somado ao do programa Nota Fiscal Goiana, de até 10%; o imposto pode ser parcelado em até dez vezes, conforme o final da placa.",
+    "importa": "Para quem tem carro ou moto, a primeira decisão de 2027 é escolher entre o desconto à vista e o parcelamento, já que a cota única e a primeira parcela vencem no mesmo dia.",
+    "observar": "A consulta aos valores venais e às guias no site da Economia e do Detran-GO.",
+    "fontes": [
+     {
+      "nome": "Governo de Goiás",
+      "url": "https://goias.gov.br/?p=818229"
+     },
+     {
+      "nome": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/goiania/ipva-2027-em-goias-pode-ter-descontos-acumulados-de-ate-18-entenda-o-calculo/"
+     }
+    ],
+    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana."
+   }
+  ],
+  "agenda": [
+   {
+    "data": "Dezembro",
+    "item": "Sanção de Mabel ao Código Tributário, ao orçamento de 2027 e à multa para flanelinhas; primeira metade do bônus da educação na folha de dezembro",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "1º jan",
+    "item": "Thialu Guiotti assume a presidência da Câmara de Goiânia; novas regras do Código Tributário (IPTU Social, taxa do lixo) passam a valer após a sanção, segundo a prefeitura",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "4–26 jan",
+    "item": "Perícia médica dos 800 convocados da Polícia Penal",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "6 jan",
+    "item": "Começa o novo mandato de Daniel Vilela, com sessão solene na Alego; passa a valer a reforma administrativa e o novo secretariado",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "Janeiro",
+    "item": "Segunda metade do bônus da educação municipal; edital do concurso da Polícia Municipal de Goiânia (500 vagas)",
+    "regiao": "Goiânia"
+   },
+   {
+    "data": "15 jan",
+    "item": "Vence o IPVA 2027 em cota única, com 8% de desconto, e a primeira parcela para quem parcelar",
+    "regiao": "No seu bolso"
+   },
+   {
+    "data": "1º fev",
+    "item": "Posse da nova bancada federal, dos senadores eleitos e dos novos deputados estaduais, com eleição da Mesa da Alego; sete suplentes assumem na Câmara de Goiânia",
+    "regiao": "Goiás"
+   },
+   {
+    "data": "11 fev",
+    "item": "Posse prevista dos 800 novos convocados da Polícia Penal",
+    "regiao": "Goiás"
+   }
+  ],
+  "quem": [
+   {
+    "cargo": "Prefeito de Goiânia",
+    "nome": "Sandro Mabel (União Brasil)",
+    "nota": "Mandato até dezembro de 2028. Eleito em 2024 no segundo turno contra Fred Rodrigues (PL)."
+   },
+   {
+    "cargo": "Governador de Goiás",
+    "nome": "Daniel Vilela (MDB)",
+    "nota": "Assumiu em março de 2026 com a saída de Ronaldo Caiado e foi eleito em outubro no 1º turno, com 59,17% dos votos válidos. Novo mandato a partir de 6/1/2027; vice: Luiz do Carmo (PSD)."
+   },
+   {
+    "cargo": "Senadores eleitos em 2026 (posse em fevereiro)",
+    "nome": "Gustavo Gayer (PL) e Gracinha Caiado (União Brasil)"
+   },
+   {
+    "cargo": "Assembleia Legislativa (Alego)",
+    "nome": "Presidente: Bruno Peixoto (União Brasil)",
+    "nota": "Ele vai para a Câmara dos Deputados em 2027 e se despediu na última sessão do ano, em 21/12; a Alego terá novo presidente."
+   },
+   {
+    "cargo": "Câmara Municipal de Goiânia",
+    "nome": "37 vereadores · Presidente: Romário Policarpo",
+    "nota": "A partir de 1º/1/2027, a presidência passa a Thialu Guiotti (Avante), eleito por unanimidade para 2027–2028. Líder do prefeito: Wellington Bessa. Policarpo e Bessa foram eleitos deputados estaduais e deixam a Câmara em 1º de fevereiro de 2027."
+   },
+   {
+    "cargo": "Bancada federal de Goiás a partir de 2027 (17 deputados)",
+    "nome": "PL é a maior bancada, com 4 cadeiras",
+    "lista": [
+     {
+      "nome": "Bruno Peixoto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "José Nelto",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Silvye Alves",
+      "partido": "UNIÃO"
+     },
+     {
+      "nome": "Fred Rodrigues",
+      "partido": "PL"
+     },
+     {
+      "nome": "Magda Mofatto",
+      "partido": "PL"
+     },
+     {
+      "nome": "Major Vitor Hugo",
+      "partido": "PL"
+     },
+     {
+      "nome": "Fábio Sousa",
+      "partido": "PL"
+     },
+     {
+      "nome": "Adriana Accorsi",
+      "partido": "PT"
+     },
+     {
+      "nome": "Rubens Otoni",
+      "partido": "PT"
+     },
+     {
+      "nome": "Flávia Morais",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Célio Silveira",
+      "partido": "MDB"
+     },
+     {
+      "nome": "Lucas do Vale",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Daniel Agrobom",
+      "partido": "PSD"
+     },
+     {
+      "nome": "Adriano do Baldy",
+      "partido": "PP"
+     },
+     {
+      "nome": "Lucas Calil",
+      "partido": "PRD"
+     },
+     {
+      "nome": "Glaustin da Fokus",
+      "partido": "PODE"
+     },
+     {
+      "nome": "Marussa Boldrin",
+      "partido": "REP"
+     }
+    ]
+   }
+  ]
+ }
+}
