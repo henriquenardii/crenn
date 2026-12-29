@@ -515,46 +515,6 @@
    "data": "Jan–fev",
    "item": "Negociações no Cairo sobre o desarmamento do Hamas e início previsto do envio da Força Internacional de Estabilização a Gaza; novo governo da Sérvia deve assumir depois de meados de janeiro",
    "regiao": "Gaza / Sérvia"
-  },
-  {
-   "data": "27–28 jan",
-   "item": "Cúpula do Escudo das Américas em Medellín",
-   "regiao": "Colômbia / EUA"
-  },
-  {
-   "data": "Fevereiro",
-   "item": "STF retoma os trabalhos e deve marcar o julgamento presencial do adiamento da reforma tributária; posse do novo Congresso e eleição das Mesas da Câmara e do Senado em 1º de fevereiro",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Fev–mar",
-   "item": "Plenário do STF deve decidir o que fazer com as suspeitas sobre ministros no caso Master, segundo Fachin",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "1º mar",
-   "item": "Começa a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, conforme o acordo homologado por Toffoli; passa a valer o limite do Banco Central de R$ 7 mil para o uso de dinheiro recebido à noite, nos fins de semana e feriados",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Março",
-   "item": "Vence o financiamento provisório do governo americano",
-   "regiao": "EUA"
-  },
-  {
-   "data": "11 e 25 abr",
-   "item": "Primeiro e segundo turnos da eleição presidencial francesa, na nova data",
-   "regiao": "França"
-  },
-  {
-   "data": "15 abr",
-   "item": "Prazo fixado por Israel para o desarmamento do Hamas",
-   "regiao": "Israel / Gaza"
-  },
-  {
-   "data": "10 jul",
-   "item": "Fim da trégua comercial EUA–China, prorrogada por seis meses",
-   "regiao": "EUA / China"
   }
  ],
  "goias": {
@@ -571,7 +531,6 @@
     "aconteceu": "O Inmet prorrogou o aviso vermelho de onda de calor, de grande perigo, para os 246 municípios goianos até as 23h59 de quarta (30), segundo o Diário Goianiense; o aviso anterior valia até esta terça (29). Goiânia chegou a 36,9°C no domingo (27), a sétima maior máxima do país no dia, segundo levantamento do Portal 6 com dados parciais do Inmet, e o Sudoeste do estado pode ter até 37°C nos próximos dias, com pancadas de chuva isoladas, segundo o Portal Notícias Goiás.",
     "importa": "O calor e o ar seco aumentam o risco de desidratação e mal-estar, sobretudo para idosos, crianças e doentes crônicos. O Cimehgo prevê que a onda de calor atravesse as festas de Ano-Novo e só termine por volta de 4 ou 5 de janeiro, com a chegada de uma frente fria.",
     "observar": "Novas prorrogações do aviso e as pancadas de chuva previstas para a semana, que podem chegar à noite do Réveillon.",
-    "afeta": "Beba água o dia todo, evite o sol e exercícios ao ar livre entre 10h e 16h e fique atento a idosos e crianças. Com a umidade baixa, umidifique os ambientes. Em emergência, ligue para o Samu (192) ou a Defesa Civil (199).",
     "fontes": [
      {
       "nome": "Diário Goianiense",
@@ -585,7 +544,8 @@
       "nome": "Portal Notícias Goiás",
       "url": "https://portalnoticiasgoias.com.br/onda-de-calor-pode-chegar-ate-40c-no-sudoeste-de-goias/"
      }
-    ]
+    ],
+    "afeta": "Beba água o dia todo, evite o sol e exercícios ao ar livre entre 10h e 16h e fique atento a idosos e crianças. Com a umidade baixa, umidifique os ambientes. Em emergência, ligue para o Samu (192) ou a Defesa Civil (199)."
    },
    {
     "id": "go-codigo-tributario",
@@ -598,7 +558,6 @@
     "aconteceu": "A Câmara de Goiânia aprovou em segunda e última votação, na quarta (23), o projeto de Sandro Mabel que atualiza o Código Tributário Municipal, que aguarda sanção. A isenção total do IPTU Social passa a exigir inscrição no CadÚnico e um único imóvel residencial; quem não estiver no cadastro, mas cumprir os demais requisitos, terá 50% de desconto, e o valor venal máximo sobe para R$ 185 mil. Quem tem a isenção ou o desconto fica livre da taxa do lixo; a correção dos tributos troca a Selic pelo IPCA; as multas ficam limitadas a 75% do tributo, salvo fraude ou reincidência; e a prefeitura poderá usar imagens de satélite e inteligência artificial para identificar ampliações de imóveis.",
     "importa": "A prefeitura diz que o texto amplia o IPTU Social e facilita a regularização de débitos. Na discussão, Coronel Urzêda (PL) afirmou que 85 mil pessoas passarão a pagar metade do imposto e outras 22 mil, o valor integral; a vereadora Kátia estimou em 96 mil os que perderão o benefício, principalmente mulheres chefes de família, segundo O Popular.",
     "observar": "A sanção de Mabel: segundo a prefeitura, as mudanças valem a partir de 1º de janeiro, depois da publicação.",
-    "afeta": "Se você hoje tem isenção do IPTU Social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o IPTU subir.",
     "fontes": [
      {
       "nome": "Câmara de Goiânia",
@@ -612,7 +571,8 @@
       "nome": "Prefeitura de Goiânia",
       "url": "https://www.goiania.go.gov.br/agora/novo-codigo-tributario-de-goiania-amplia-beneficios-fiscais-e-garante-mais-direitos-aos-contribuintes"
      }
-    ]
+    ],
+    "afeta": "Se você hoje tem isenção do IPTU Social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o IPTU subir."
    },
    {
     "id": "go-vilela-secretariado",
@@ -625,7 +585,6 @@
     "aconteceu": "A Assembleia Legislativa divulgou nesta segunda (28) a programação da posse do governador Daniel Vilela (MDB) e do vice Luiz do Carmo (PSD): será em 6 de janeiro, às 9h30, no Plenário Iris Rezende, com honras militares, juramento, assinatura dos termos de posse e discurso do governador, segundo o Transmissão Política. Falam também Talles Barreto (União Brasil), pela base, e Bia de Lima (PT), pela oposição; o público pode acompanhar em telões no Palácio Maguito Vilela, sem inscrição, e pela TV Assembleia. Na quarta (23), Vilela apresentou os 42 nomes de seu segundo governo, com Renata Noleto (Economia), Rasivel Reis (Saúde) e Renato Brum (Segurança) mantidos, Gean Carvalho na Casa Civil e três pastas novas: Minas e Energia, Governança e Prioridades e Combate à Violência contra a Mulher.",
     "importa": "Será a primeira posse de governador de Goiás em 6 de janeiro, data fixada pela Emenda Constitucional 111. Levantamento da coluna de Cileide Alves, no O Popular, mostra que só 7 dos 42 nomes do novo primeiro escalão são mulheres, entre elas Renata Noleto (Economia) e Valentina Jungmann (Combate à Violência contra a Mulher). O indicado para Trabalho e Habitação, Victor Hugo dos Santos Pereira, foi sugerido pelo senador eleito Gustavo Gayer (PL); a bancada do PL na Alego diz que segue independente.",
     "observar": "A cerimônia de 6 de janeiro, a entrada em vigor da reforma administrativa e a posse dos 41 deputados estaduais em 1º de fevereiro.",
-    "afeta": "São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia; a nova secretaria da Mulher deve concentrar ações contra a violência doméstica.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -639,7 +598,8 @@
       "nome": "Governo de Goiás",
       "url": "https://goias.gov.br/daniel-vilela-anuncia-novo-secretariado-do-governo-de-goias/"
      }
-    ]
+    ],
+    "afeta": "São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia; a nova secretaria da Mulher deve concentrar ações contra a violência doméstica."
    },
    {
     "id": "go-mabel-reeleicao",
@@ -652,7 +612,6 @@
     "aconteceu": "O prefeito Sandro Mabel (União Brasil) admitiu nesta segunda (28) que pode disputar a reeleição em 2028 e disse que pode ser \"empurrado\" para a candidatura, segundo o Diário de Goiás. A fala vem depois de duas pesquisas favoráveis: o Instituto Directa apontou 54,3% de aprovação e 36,8% de desaprovação, em levantamento com mil eleitores feito de 19 a 22 de dezembro, e a AtlasIntel registrou 45% de aprovação e 39% de desaprovação, contra 38% e 47% no ano passado, segundo o Mais Goiás.",
     "importa": "Mabel atribui a melhora à superação de medidas impopulares do primeiro ano, como a taxa do lixo. Os números variam conforme o instituto: em pesquisa do Paraná Pesquisas divulgada em 8 de dezembro, com 760 moradores, a aprovação era de 41,8% e a desaprovação, de 56,3%, segundo a Tribuna do Planalto.",
     "observar": "O ritmo das 250 obras prometidas para até 2028 e a relação com a nova Mesa da Câmara, que assume em 1º de janeiro.",
-    "afeta": "Ainda não muda nada no dia a dia, mas a disputa de 2028 tende a pesar nas prioridades da prefeitura, como asfalto, saúde e transporte, nos próximos dois anos.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -666,7 +625,8 @@
       "nome": "Tribuna do Planalto",
       "url": "https://tribunadoplanalto.com.br/pesquisa-aponta-418-de-aprovacao-a-mabel-em-goiania/"
      }
-    ]
+    ],
+    "afeta": "Ainda não muda nada no dia a dia, mas a disputa de 2028 tende a pesar nas prioridades da prefeitura, como asfalto, saúde e transporte, nos próximos dois anos."
    },
    {
     "id": "go-inflacao-goiania",
@@ -679,7 +639,6 @@
     "aconteceu": "Pelo IPCA-15, a prévia da inflação divulgada pelo IBGE na quarta (23), os preços em Goiânia subiram 6,29% em 12 meses, o maior índice entre as 11 áreas pesquisadas no país, contra 5,08% na média nacional, segundo o Enquanto Isso em Goiás. Só em dezembro, a alta na capital foi de 1,14%, quase o dobro dos 0,67% do Brasil. Em novembro, Goiânia já tinha registrado a maior alta de alimentos e bebidas entre as áreas pesquisadas, 2,33%, segundo o Mais Goiás.",
     "importa": "A inflação acima da média corrói mais rápido o poder de compra de quem mora na capital, sobretudo das famílias de menor renda, que gastam mais com comida. O índice nacional já está acima do teto da meta, de 4,5%.",
     "observar": "O IPCA fechado de dezembro, que o IBGE divulga em janeiro, e se os alimentos continuam puxando a alta.",
-    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter.",
     "fontes": [
      {
       "nome": "Enquanto Isso em Goiás",
@@ -689,7 +648,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/alimentos-e-bebidas-sobem-233-em-goiania-maior-alta-entre-areas-pesquisadas-pelo-ibge/"
      }
-    ]
+    ],
+    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter."
    },
    {
     "id": "go-loa-goiania",
@@ -702,7 +662,6 @@
     "aconteceu": "Os vereadores aprovaram na quarta (23), em votação final, a Lei Orçamentária de 2027, de R$ 11,739 bilhões, 8,2% acima da previsão para 2026, que segue para sanção. Saúde (R$ 2,414 bilhões) e Educação (R$ 2,412 bilhões) têm as maiores fatias, seguidas de Previdência (R$ 1,479 bilhão), Saneamento (R$ 887 milhões) e Urbanismo (R$ 391 milhões); os investimentos somam R$ 1,612 bilhão. Os vereadores indicaram R$ 198,7 milhões em emendas impositivas, cerca de R$ 5,4 milhões cada.",
     "importa": "A oposição criticou a manutenção da autorização para a prefeitura remanejar até 23% do orçamento por decreto, segundo a CBN Goiânia. Das emendas impositivas dos vereadores, R$ 173,8 milhões, ou 87% do total, foram indicados para entidades, e R$ 24,9 milhões para a própria prefeitura, segundo o Jornal Goiás.",
     "observar": "A sanção de Mabel e eventuais vetos às emendas.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em 2027.",
     "fontes": [
      {
       "nome": "CBN Goiânia",
@@ -716,7 +675,8 @@
       "nome": "Jornal Goiás",
       "url": "https://www1.jornalgoias.com.br/pl-independente-mudancas-na-alego-emendas-concentradas-caiado-no-pareo/"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em 2027."
    },
    {
     "id": "go-lixo-multa",
@@ -729,7 +689,6 @@
     "aconteceu": "A Câmara de Goiânia aprovou na quarta (23), em segunda votação, o projeto da prefeitura que endurece as punições ao descarte irregular de lixo em ruas, calçadas e lotes, segundo O Hoje e a Câmara. A multa máxima, hoje de R$ 136,42, passa a ir de um terço a dois salários mínimos, conforme a gravidade, com acréscimo de 50% na primeira reincidência e de 100% nas seguintes; empresas e entidades também poderão ser punidas. Quem denunciar com foto ou vídeo, local, data e horário recebe 20% da multa, desde que a infração seja comprovada e paga.",
     "importa": "Hoje só pessoas físicas podem ser multadas, e o descarte irregular em lotes e marginais é um problema recorrente na capital. O texto segue para sanção de Sandro Mabel.",
     "observar": "A sanção e a regulamentação do canal de denúncias no aplicativo da prefeitura.",
-    "afeta": "Se a lei for sancionada, jogar entulho ou lixo na rua pode custar até cerca de R$ 3.500 com o novo mínimo, e quem flagrar e denunciar pode ganhar parte da multa.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -743,7 +702,8 @@
       "nome": "Enquanto Isso em Goiás",
       "url": "https://www.enquantoissoemgoias.com/noticia/5058/goiania/cidades/jogar-lixo-na-rua-em-goiania-pode-render-multa-de-ate-dois-salarios-minimos-mdash-e-quem-denunciar-ganha-20.html"
      }
-    ]
+    ],
+    "afeta": "Se a lei for sancionada, jogar entulho ou lixo na rua pode custar até cerca de R$ 3.500 com o novo mínimo, e quem flagrar e denunciar pode ganhar parte da multa."
    },
    {
     "id": "go-bonus-professores",
@@ -756,7 +716,6 @@
     "aconteceu": "O prefeito Sandro Mabel (União Brasil) sancionou na quarta (23) a lei do bônus de fim de ano para os trabalhadores da rede municipal de ensino, aprovada no mesmo dia pela Câmara, segundo o Portal 6. O benefício é excepcional, referente a 2026, e não se incorpora ao salário. Por emenda negociada com a prefeitura, mantém o direito quem se afastou por licença médica, internação, acidente de trabalho, aborto espontâneo ou morte de familiar. Os tetos vão de R$ 2,5 mil para administrativos e motoristas a R$ 12 mil para diretores com 60 horas e coordenadores regionais.",
     "importa": "O custo estimado é de R$ 72,9 milhões. Pelas regras originais, 3.404 dos 18.580 servidores ficariam de fora.",
     "observar": "O crédito da primeira metade na folha de dezembro e o cálculo individual, que depende de assiduidade, frequência dos alunos e desempenho.",
-    "afeta": "Professores e servidores da rede municipal devem receber metade do bônus na folha de dezembro e a outra metade em janeiro, inclusive quem ficou afastado por motivo de saúde.",
     "fontes": [
      {
       "nome": "Portal 6",
@@ -766,7 +725,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/politica/paco-cede-e-camara-amplia-lista-de-servidores-com-direito-a-bonus-da-educacao-em-goiania/"
      }
-    ]
+    ],
+    "afeta": "Professores e servidores da rede municipal devem receber metade do bônus na folha de dezembro e a outra metade em janeiro, inclusive quem ficou afastado por motivo de saúde."
    },
    {
     "id": "go-alego-suplentes",
@@ -779,7 +739,6 @@
     "aconteceu": "A nomeação dos deputados estaduais eleitos Virmondes Cruvinel (União Brasil), para a Secretaria de Governo, e Lucas Kitão (Mobiliza), para Esporte e Lazer, abre duas cadeiras na Assembleia, segundo o Diário de Goiás. A de Virmondes fica com Lincoln Tejota, primeiro suplente da federação União Brasil–PP, atual deputado, que teve 39.105 votos. A de Kitão vai para Major Eldecirio, primeiro suplente do Mobiliza e ex-prefeito de São Luís de Montes Belos, com 20.814 votos.",
     "importa": "As trocas reforçam a base de Vilela na Alego, que pode chegar a 34 dos 41 deputados, segundo O Popular, e se somam à renovação da Casa, que terá novo presidente com a ida de Bruno Peixoto para a Câmara dos Deputados.",
     "observar": "A posse da nova legislatura e a eleição da Mesa da Alego em 1º de fevereiro.",
-    "afeta": "Não muda nada no dia a dia agora, mas define quem vai votar o orçamento, os impostos e os projetos estaduais nos próximos quatro anos.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -789,7 +748,8 @@
       "nome": "Jornal Goiás",
       "url": "https://www1.jornalgoias.com.br/antenado-novo-secretariado-mendanha-sem-pasta-milei-de-fora-e-morte-na-tribuna/"
      }
-    ]
+    ],
+    "afeta": "Não muda nada no dia a dia agora, mas define quem vai votar o orçamento, os impostos e os projetos estaduais nos próximos quatro anos."
    },
    {
     "id": "go-flanelinhas",
@@ -802,7 +762,6 @@
     "aconteceu": "Os vereadores de Goiânia aprovaram em segunda e última votação o projeto de Ronilson Reis (Solidariedade) que muda o Código de Posturas para multar em até R$ 2 mil guardadores de carro que constrangerem motoristas a pagar por vagas públicas, segundo o Portal 6. O texto também proíbe reservar vagas na rua com cones, caixotes ou cavaletes. Na terça (22), a Câmara já havia aprovado projeto do prefeito que multa a pichação sem autorização em um a quatro salários mínimos, segundo O Hoje.",
     "importa": "As propostas fecham o ano legislativo com regras de ordem urbana que dependem de fiscalização da prefeitura para sair do papel.",
     "observar": "A sanção ou veto de Sandro Mabel; as multas só valem depois da publicação das leis.",
-    "afeta": "Se sancionada, quem estaciona na rua ganha amparo para denunciar flanelinha que exigir pagamento e vagas bloqueadas com cones. Por enquanto, nada muda.",
     "fontes": [
      {
       "nome": "Portal 6",
@@ -812,7 +771,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/23/pichacao-em-goiania-pode-gerar-multa-de-ate-quatro-salarios-minimos/"
      }
-    ]
+    ],
+    "afeta": "Se sancionada, quem estaciona na rua ganha amparo para denunciar flanelinha que exigir pagamento e vagas bloqueadas com cones. Por enquanto, nada muda."
    },
    {
     "id": "go-loa-estado",
@@ -825,7 +785,6 @@
     "aconteceu": "A Assembleia aprovou em definitivo, na noite de segunda (21), o orçamento estadual de 2027, de R$ 54,3 bilhões, por 29 votos a 1, com o voto contrário de Antônio Gomide (PT). Prevaleceu o texto original do governo: caíram as emendas não obrigatórias do relator Wagner Camargo Neto (SD), de cerca de R$ 8 milhões, que incluíam reforço à UEG. Na mesma noite, a Casa aprovou um bônus de até R$ 3 mil para servidores da educação estadual, ligado ao Ideb.",
     "importa": "A oposição e a universidade reclamam de menos dinheiro para custeio; o governo nega cortes, diz que o orçamento total da UEG sobe 1,47% e promete suplementação ao longo do ano.",
     "observar": "A sanção de Daniel Vilela e a negociação sobre as bolsas de estudantes da UEG.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -835,7 +794,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-orcamento-de-r-543-bilhoes-para-2027-em-sessao-extraordinaria-e-mantem-texto-original-do-governo-907069/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus."
    },
    {
     "id": "go-ipva-2027",
@@ -848,7 +808,6 @@
     "aconteceu": "A Secretaria da Economia de Goiás divulgou o calendário do IPVA 2027, com vencimentos no dia 15 de cada mês para todos os finais de placa. Quem pagar em cota única até 15 de janeiro tem desconto de 8%, que pode ser somado ao do programa Nota Fiscal Goiana, de até 10%; o imposto pode ser parcelado em até dez vezes, conforme o final da placa.",
     "importa": "Para quem tem carro ou moto, a primeira decisão de 2027 é escolher entre o desconto à vista e o parcelamento, já que a cota única e a primeira parcela vencem no mesmo dia.",
     "observar": "A consulta aos valores venais e às guias no site da Economia e do Detran-GO.",
-    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana.",
     "fontes": [
      {
       "nome": "Governo de Goiás",
@@ -858,7 +817,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/ipva-2027-em-goias-pode-ter-descontos-acumulados-de-ate-18-entenda-o-calculo/"
      }
-    ]
+    ],
+    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana."
    }
   ],
   "agenda": [
