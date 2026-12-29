@@ -1,9 +1,9 @@
 {
  "saudacao": "Bom dia",
- "edicao": "Segunda-feira, 28 de dezembro de 2026",
- "atualizado": "28 dez 2026, 06h20 (Brasília)",
- "numero": 44,
- "resumo": "A madrugada teve os Estados Unidos atacando Cuba: Trump anunciou um bombardeio \"de precisão\" contra um estaleiro naval e instalações militares em Havana, que diz abrigarem um programa de drones e mísseis, e ameaçou um ataque mais forte se houver resposta. No Brasil, a semana do Réveillon começa com a reação do governo Lula ao ataque, que o Itamaraty já havia condenado como ameaça, com o fechamento do ministério do quarto mandato e com o STF sob pressão do caso Master; lá fora, seguem a escalada de Israel no Líbano e os ataques russos à Ucrânia antes da trégua de Ano-Novo.",
+ "edicao": "Terça-feira, 29 de dezembro de 2026",
+ "atualizado": "29 dez 2026, 06h35 (Brasília)",
+ "numero": 46,
+ "resumo": "O Conselho de Segurança da ONU se reúne hoje, às 12h de Brasília, para discutir o bombardeio americano em Havana; Cuba diz que não fará concessões sob pressão, enquanto Trump mantém novas ações militares como opção e democratas querem ouvir Rubio e Hegseth sob juramento. Na Europa, Putin admitiu a Alexander Stubb que um míssil russo invadiu o espaço aéreo da Finlândia e culpou uma falha técnica; no Brasil, o calor extremo segue em alerta vermelho e Lula prepara os últimos anúncios de ministros para a virada do ano.",
  "historias": [
   {
    "id": "eua-ataque-cuba",
@@ -12,50 +12,76 @@
    "paises": [
     "us"
    ],
-   "titulo": "EUA bombardeiam Havana; Trump diz ter destruído programa de drones e mísseis de Cuba",
-   "aconteceu": "O presidente Donald Trump anunciou na madrugada desta segunda-feira (28), numa rede social, que as Forças Armadas e o Comando Sul dos EUA fizeram um ataque \"de precisão\" contra Cuba para eliminar o que chamou de programa ofensivo de drones e mísseis da ilha, segundo a ABC News e a CNBC. Os alvos foram instalações militares e um estaleiro naval no porto de Havana; o secretário Pete Hegseth disse que caças F-35 atingiram o estaleiro, onde estariam drones aéreos e marítimos. Trump disse que a operação foi \"completamente bem-sucedida\" e ameaçou um ataque \"muito mais poderoso\" se Cuba reagir. Até a publicação, não havia balanço de mortos ou feridos. O governo cubano exigiu respeito à sua soberania, segundo a agência EFE, e o vice-chanceler Carlos Fernández de Cossío respondeu com o lema \"Pátria ou morte, venceremos\"; na véspera, Díaz-Canel tinha dito que um ataque não teria justificativa nem legalidade.",
-   "importa": "É o primeiro ataque militar americano ao território cubano em décadas e acontece quase um ano depois da operação que capturou Nicolás Maduro na Venezuela, com risco de escalada no Caribe. No Congresso americano, republicanos da Flórida apoiaram a ação, o senador republicano Mike Lee cobrou explicações sobre a falta de autorização do Legislativo, e democratas como Pramila Jayapal chamaram o ataque de ilegal e prometeram tentar cortar a verba para novos bombardeios. O Irã condenou o ataque. O Itamaraty, que ainda não havia se pronunciado sobre o bombardeio até a publicação, já tinha repudiado, na quarta (23), as ameaças a Cuba, alertando para o agravamento da crise humanitária.",
-   "observar": "A resposta de Havana, o número de vítimas, a reação oficial de Lula e de outros governos da região, a proposta de mediação da Caricom e a votação sobre poderes de guerra quando o novo Congresso dos EUA tomar posse, em 3 de janeiro.",
+   "titulo": "ONU discute hoje ataque dos EUA a Cuba; Havana promete não ceder e Trump não descarta mais ações",
+   "aconteceu": "O Conselho de Segurança da ONU faz nesta terça (29), às 10h de Nova York (12h de Brasília), uma sessão de emergência pedida por Rússia e China sobre o bombardeio americano de segunda contra um estaleiro naval e instalações militares no porto de Havana, segundo O Tempo e a Jovem Pan. Depois de romper relações com Washington, o presidente Miguel Díaz-Canel afirmou que Cuba não fará concessões diante da pressão americana, segundo a Al Jazeera. Trump chamou o ataque de \"completamente bem-sucedido\", disse que destruiu armas ofensivas e deixou novas ações militares em aberto, embora fontes do governo tenham dito à NewsNation que este seria o único ataque; segundo ele, o secretário de Estado, Marco Rubio, conversa com dirigentes cubanos.",
+   "importa": "É o primeiro bombardeio americano em território cubano em décadas e encerra 11 anos de relações formais. Os EUA não apresentaram provas independentes do programa de drones e mísseis citado como justificativa, que Havana nega. No Congresso americano, democratas e alguns republicanos reclamaram que não houve autorização nem informe prévio: o líder democrata no Senado, Chuck Schumer, pediu que Rubio e o secretário de Defesa, Pete Hegseth, deponham sob juramento, e Bernie Sanders defendeu cortar verbas para novas ações, segundo The Hill e a Al Jazeera.",
+   "observar": "O tom da reunião da ONU, o prazo para a saída dos diplomatas americanos de Havana e a votação sobre poderes de guerra prometida pelos democratas para depois da posse do novo Congresso, em 3 de janeiro.",
    "fontes": [
     {
-     "nome": "ABC News",
-     "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/mundo/2026/12/28/conselho-de-seguranca-da-onu-discute-ataque-a-cuba-em-reuniao-de-emergencia-nesta-terca-29"
     },
     {
-     "nome": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
     },
     {
-     "nome": "El Boletín",
-     "url": "https://www.elboletin.com/el-vicecanciller-de-cuba-responde-al-ataque-de-eeuu-con-un-patria-o-muerte-venceremos/"
+     "nome": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/"
     }
-   ],
-   "urgente": true,
-   "reacao": "susto"
+   ]
   },
   {
-   "id": "stf-fachin-acordao",
+   "id": "lula-reacao-cuba",
    "nivel": "alta",
    "regiao": "Brasil",
    "paises": [
-    "br"
+    "br",
+    "us"
    ],
-   "titulo": "Fachin descarta acordão com o Congresso e prevê decisão sobre ministros até março",
-   "aconteceu": "Em entrevista ao jornal O Globo divulgada neste domingo (27), o presidente do STF, Edson Fachin, negou de forma enfática qualquer acordo com o Congresso para preservar ministros investigados por suspeita de ligação com Daniel Vorcaro, ex-dono do Banco Master, segundo a Folhapress e O Tempo. Ele disse que o plenário deve decidir entre a segunda quinzena de fevereiro e o fim de março o que fazer com as suspeitas, inclusive se haverá afastamentos, e que os problemas estão dentro do próprio tribunal. Fachin afirmou que a suspeição de André Mendonça na relatoria era apenas potencial e não se confirmou até agora, chamou de não funcional a guerra de liminares entre ministros e disse que um eventual impeachment de ministros traria turbulência institucional.",
-   "importa": "É a sinalização mais clara do presidente do Supremo de que o tribunal vai enfrentar internamente a crise do caso Master, que atinge a imagem da Corte e envolve menções a ministros. No sábado (26), Fachin deu a Mendonça cinco dias, contados a partir de 7 de janeiro, para responder ao pedido da PGR de tirá-lo da relatoria. Ele também criticou a demora para preencher a vaga de Barroso e defendeu mandato para ministros do STF.",
-   "observar": "A resposta de Mendonça à PGR em janeiro, a volta dos trabalhos do STF em fevereiro e se o tema chega ao plenário no prazo prometido.",
+   "titulo": "Governo Lula condena ataque a Cuba; oposição comemora e Brasil acompanha ONU hoje",
+   "aconteceu": "Em nota publicada às 7h57 desta segunda (28), o Itamaraty condenou \"nos mais veementes termos\" o ataque americano, chamou-o de flagrante violação do direito internacional e da Carta da ONU, pediu o fim imediato das hostilidades e voltou a cobrar o fim do embargo a Cuba, segundo a Gazeta do Povo e o PT. Lula convocou uma reunião na Granja do Torto, com o futuro chanceler Audo Faleiro e o assessor Celso Amorim, segundo o SpaceMoney, que citou O Tempo. O embaixador em Havana, Christian Vargas, disse que nenhum dos cerca de 160 brasileiros que vivem na ilha foi atingido e que a embaixada funciona normalmente.",
+   "importa": "O ataque divide a política brasileira a uma semana da posse de Lula: o presidente do PT, Edinho Silva, chamou a ação de criminosa e Amorim falou em agressão, enquanto deputados do PL como Nikolas Ferreira e Carol De Toni comemoraram e o ex-deputado Eduardo Bolsonaro criticou a posição do governo, segundo O Tempo e o g1. O episódio ocorre enquanto o Brasil contesta a tarifa americana adicional sobre aviões, que atinge a Embraer, com prazo até quarta (30).",
+   "observar": "A posição brasileira na sessão do Conselho de Segurança nesta terça (29), se Lula fala publicamente sobre o caso e se o tema afeta a posse de 5 de janeiro, com 26 chefes de Estado e de governo previstos.",
    "fontes": [
     {
-     "nome": "Estado de Minas (Folhapress)",
-     "url": "https://www.em.com.br/politica/2026/12/7560006-fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.html"
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/governo-lula-condena-ataques-dos-eua-a-cuba-e-cobra-fim-do-bloqueio-economico/"
     },
     {
      "nome": "O Tempo",
-     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/27/fachin-nega-acordao-com-congresso-para-preservar-ministros-envolvidos-com-daniel-vorcaro-ex-master"
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/28/ataque-dos-eua-a-cuba-divide-governo-lula-e-aliados-de-bolsonaro"
     },
     {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr"
+     "nome": "Agenda do Poder",
+     "url": "https://agendadopoder.com.br/itamaraty-confirma-que-nao-ha-brasileiros-feridos-e-embaixada-funciona-normalmente-em-cuba/"
+    }
+   ]
+  },
+  {
+   "id": "ucrania-troca-prisioneiros",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ua",
+    "ru"
+   ],
+   "titulo": "Ucrânia e Rússia trocam 700 prisioneiros de cada lado na quarta; ataques continuam",
+   "aconteceu": "O negociador ucraniano David Arakhamia confirmou que as listas foram fechadas e que a troca de 700 prisioneiros de guerra de cada lado será na quarta (30), completando o acordo de 1.702 por 1.702 fechado em Abu Dhabi, segundo a Ukrinform. Em seu discurso da noite de segunda (28), Volodymyr Zelensky disse que a Ucrânia ainda não recebeu o grande lote de mísseis prometido para os sistemas antiaéreos NASAMS e que a Rússia prepara um novo ataque maciço. O Estado-Maior ucraniano confirmou um ataque a uma fábrica aeroespacial russa em Smolensk, segundo o Kyiv Independent.",
+   "importa": "A troca é o principal resultado concreto das conversas mediadas pelos EUA, que não avançaram sobre território. O chanceler russo, Serguei Lavrov, rejeitou as propostas de Zelensky de um cessar-fogo prolongado, e o centro de estudos americano ISW avalia que o Kremlin aposta em ataques de longo alcance para forçar uma rendição.",
+   "observar": "Se a troca acontece na quarta e se a trégua de 48 horas do Ano-Novo será respeitada depois dos ataques que se seguiram à pausa de Natal.",
+   "fontes": [
+    {
+     "nome": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html"
+    },
+    {
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/"
+    },
+    {
+     "nome": "my.ua (ISW)",
+     "url": "https://my.ua/en/news/cluster/2026-12-29-isw-russian-offensive-campaign-assessment-december-28-2026"
     }
    ]
   },
@@ -67,150 +93,208 @@
     "lb",
     "il"
    ],
-   "titulo": "Israel mata o chefe militar do Hezbollah perto de Beirute e amplia ataques no Líbano",
-   "aconteceu": "Um ataque aéreo israelense na noite de sábado (26), na região do Monte Líbano, ao sul de Beirute, matou Bilal Abu Issa, chefe do Estado-Maior do Hezbollah, cujo nome de batismo é Mohammad Ali Sharaf, segundo o Times of Israel e a Al Jazeera. O Exército israelense e o grupo confirmaram a morte neste domingo (27); o Ministério da Saúde libanês relatou outros dois mortos, e Israel disse ter avisado os EUA com antecedência. Depois, a aviação israelense atingiu alvos no Vale do Bekaa, no leste do país, na série de ataques mais forte desde o cessar-fogo mediado pelos EUA no meio do ano, segundo a NBC.",
-   "importa": "É a primeira grande ação militar do governo de Gadi Eisenkot no Líbano e o terceiro chefe militar do Hezbollah morto por Israel desde outubro de 2023. Israel diz que ele comandava a reconstrução da capacidade militar do grupo; o governo libanês classificou o ataque como escalada perigosa. O Hezbollah suspendeu para o funeral o bloqueio da estrada do aeroporto de Beirute, que fez a Middle East Airlines cancelar 36 voos no domingo, e disse que anunciará depois seus próximos passos.",
-   "observar": "Se o Hezbollah responde militarmente, se os protestos contra o governo libanês voltam e se a trégua no sul do Líbano resiste. Em Israel, Eisenkot enfrenta ao mesmo tempo protestos convocados por Netanyahu.",
+   "titulo": "Explosões atingem subúrbio de Beirute após Israel matar chefe militar do Hezbollah",
+   "aconteceu": "Três explosões seguidas destruíram prédios no bairro de Madi, nos subúrbios do sul de Beirute, reduto do Hezbollah, na madrugada desta segunda (28). Duas fontes de segurança libanesas disseram à Reuters que foram ataques israelenses, mas o Exército de Israel negou ter atacado a capital, e o deputado do Hezbollah Ibrahim al-Mousawi atribuiu as explosões a reações químicas numa fábrica de calçados, segundo a Al Jazeera. No domingo (27), Israel bombardeou o Vale do Bekaa, no leste, incluindo uma antiga área de produção de mísseis em Janta, um dia depois de matar o chefe militar do grupo, Bilal Abu Issa, ao sul de Beirute.",
+   "importa": "É a escalada mais forte desde o cessar-fogo de junho e a primeira grande ofensiva do governo de Gadi Eisenkot no Líbano. O novo ministro da Defesa, Avigdor Lieberman, disse que Israel vai agir em todas as frentes para impedir que os inimigos se reconstruam; um dirigente do Hezbollah afirmou no funeral que a morte do comandante abre uma nova fase, com consequências para toda a região.",
+   "observar": "Uma eventual resposta do Hezbollah, a investigação sobre as explosões em Beirute e o fim do mandato da missão de paz da ONU no Líbano, na quinta (31).",
    "fontes": [
-    {
-     "nome": "Times of Israel",
-     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
-    },
     {
      "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+     "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
     },
     {
-     "nome": "NBC News",
-     "url": "https://nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
+     "nome": "US News (Reuters)",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-27/three-israeli-strikes-target-beiruts-southern-suburbs-two-lebanese-security-sources-say"
+    },
+    {
+     "nome": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/28/israel-strikes-lebanon-bekaa/"
     }
    ]
   },
   {
-   "id": "ucrania-ataques-vizinhos",
-   "nivel": "alta",
-   "regiao": "Conflitos e geopolítica",
-   "paises": [
-    "ua",
-    "ru",
-    "eu"
-   ],
-   "titulo": "Ataques russos matam ao menos 10 na Ucrânia; drones caem na Polônia e na Moldávia",
-   "aconteceu": "A Rússia lançou 229 drones contra a Ucrânia na noite de sábado para domingo, dos quais 192 foram derrubados ou neutralizados, e ataques nas últimas 24 horas mataram ao menos 10 pessoas e feriram 36, segundo autoridades locais citadas pelo Kyiv Independent e pela AP; a Al Jazeera fala em ao menos 13 mortos. Kiev e outras cinco regiões ficaram parcialmente sem luz, e parte da capital seguiu sem água. Um drone russo entrou cerca de 20 km no espaço aéreo da Polônia no sábado e caiu no sudeste do país, sem feridos, e outro caiu e explodiu no norte da Moldávia, segundo o Kyiv Post e o Kyiv Independent.",
-   "importa": "Zelensky disse que a Rússia usou mais de 1.750 drones e quase mil bombas guiadas na última semana, mesmo com a trégua de Natal, e que prepara um ataque em massa antes da pausa de Ano-Novo. As incursões na Polônia, na Moldávia e, dias antes, na Finlândia ampliam a tensão no flanco leste da Otan. A Ucrânia diz ter usado um míssil balístico de fabricação própria contra uma fábrica na região russa de Bryansk, o que ainda não foi confirmado de forma independente.",
-   "observar": "Se o ataque em massa previsto vem antes do Réveillon, se a trégua de Ano-Novo será respeitada e como Polônia e Otan respondem às incursões.",
-   "fontes": [
-    {
-     "nome": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
-    },
-    {
-     "nome": "Kyiv Post",
-     "url": "https://www.kyivpost.com/post/94052"
-    },
-    {
-     "nome": "Washington Times (AP)",
-     "url": "https://www.washingtontimes.com/news/2026/dec/27/russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/"
-    }
-   ]
-  },
-  {
-   "id": "incendio-porto-belo",
-   "nivel": "alta",
-   "regiao": "Brasil",
-   "paises": [
-    "br"
-   ],
-   "titulo": "Porto Belo decreta emergência; todas as 14 vítimas do incêndio são identificadas",
-   "aconteceu": "A Polícia Científica de Santa Catarina confirmou neste domingo (27) a identidade das 14 pessoas mortas no incêndio da Casa de Repouso Lírios do Campo, em Porto Belo, na noite de Natal, segundo o Metrópoles; pelo InfoMoney, todas eram mulheres idosas. A prefeitura decretou situação de emergência, e o governo estadual, luto oficial. Peritos e uma equipe de engenharia forense voltaram ao imóvel para examinar a estrutura e as instalações elétricas, e o cartão de memória das câmeras de segurança foi recolhido para análise.",
-   "importa": "A causa do fogo segue indefinida, e o laudo pode levar até 30 dias. A investigação vai checar se a casa, que tinha alvarás em dia segundo a prefeitura e os bombeiros, tinha funcionários e brigada de incêndio suficientes; o forro de PVC e o telhado de madeira são analisados como possíveis fatores da propagação. A casa de repouso afirmou ter toda a documentação regular, e o Ministério Público de Santa Catarina acompanha o caso.",
-   "observar": "Os depoimentos de testemunhas e a análise das imagens, previstos para esta semana pela Polícia Civil, e eventuais responsabilizações.",
-   "fontes": [
-    {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/policia-identifica-todas-as-14-vitimas-do-incendio-em-casa-de-repouso-em-sc"
-    },
-    {
-     "nome": "InfoMoney",
-     "url": "https://www.infomoney.com.br/brasil/porto-belo-sc-declara-situacao-de-emergencia-apos-incendio-em-casa-de-repouso/"
-    },
-    {
-     "nome": "SBT News",
-     "url": "https://sbtnews.sbt.com.br/noticia/brasil/sc-incendio-natal-casa-de-repouso-documentacao-regular"
-    }
-   ]
-  },
-  {
-   "id": "pf-advogado-ameaca-lula",
-   "nivel": "media",
-   "regiao": "Brasil",
-   "paises": [
-    "br"
-   ],
-   "titulo": "PF prende em Minas advogado investigado por incitar atentado contra Lula na posse",
-   "aconteceu": "A Polícia Federal prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra Lula e apoiadores do PT durante a posse de 5 de janeiro, segundo a Agência Brasil e O Povo. Ele foi abordado pela Polícia Rodoviária Federal, numa ação da força integrada de combate ao crime organizado de Minas Gerais, e levado à delegacia da PF em Uberlândia. O inquérito foi aberto em 22 de dezembro, depois de vídeos em que ele convocava seguidores a impedir a posse; segundo a PF, mesmo depois disso ele criou um novo perfil e publicou um vídeo com incentivo mais explícito à violência.",
-   "importa": "Servidor da Secretaria de Educação do Distrito Federal, Sathler foi afastado preventivamente do cargo pelo governo do DF, que abriu processo disciplinar. Ele já havia sido indiciado em 2015 por ameaças à então presidente Dilma Rousseff. A prisão vem dias depois de uma operação da Polícia Civil do DF contra uma rede suspeita de planejar ataques em Brasília perto da posse.",
-   "observar": "A audiência de custódia, os próximos passos do inquérito e o esquema de segurança da posse, que o Planalto diz estar garantido.",
-   "fontes": [
-    {
-     "nome": "O Povo",
-     "url": "https://www.opovo.com.br/noticias/politica/2026/12/27/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.html"
-    },
-    {
-     "nome": "O Tempo",
-     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/27/pf-prende-advogado-de-minas-investigado-por-ameacar-lula-e-incitar-atentado-durante-a-posse"
-    }
-   ]
-  },
-  {
-   "id": "lula-ministros-kassab",
-   "nivel": "media",
-   "regiao": "Brasil",
-   "paises": [
-    "br"
-   ],
-   "titulo": "Lula confirma Kassab nas Cidades e Fátima Bezerra nas Mulheres e chega a 20 ministros",
-   "aconteceu": "Na live de sábado (26), Lula confirmou o presidente nacional do PSD, Gilberto Kassab, no Ministério das Cidades e a governadora do Rio Grande do Norte, Fátima Bezerra (PT), no Ministério das Mulheres, segundo o Diário do Poder e a Secom da Presidência. Com os dois, o quarto mandato chega a 20 nomes definidos. Lula disse que deixa o restante para a virada do ano; os relatos divergem sobre a data, entre 30 de dezembro e 1º de janeiro, e ele indicou que pode concluir a equipe até a véspera da posse.",
-   "importa": "A ida de Kassab para um ministério com grande orçamento de obras e habitação reforça a aliança com o PSD no Congresso. Ainda faltam pastas de peso, como Educação, Justiça e Meio Ambiente, num desenho de até 41 ministérios.",
-   "observar": "O anúncio dos ministros restantes até a posse de 5 de janeiro e a reação dos partidos aliados à divisão de cargos.",
-   "fontes": [
-    {
-     "nome": "Diário do Poder",
-     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/lula-entrega-cidades-a-kassab-e-mulheres-a-petista-fatima-do-rn"
-    },
-    {
-     "nome": "Gazeta Mercantil",
-     "url": "https://gazetamercantil.com/lula-confirma-kassab-cidades-fatima-bezerra-mulheres"
-    },
-    {
-     "nome": "Exame",
-     "url": "https://exame.com/brasil/vou-anunciar-novos-ministros-so-no-final-do-ano-diz-lula-em-live/"
-    }
-   ]
-  },
-  {
-   "id": "servia-eleicao",
+   "id": "finlandia-missil-putin",
    "nivel": "media",
    "regiao": "EUA e Europa",
    "paises": [
+    "ru",
     "eu"
    ],
-   "titulo": "Sérvia: candidato do movimento estudantil vence a eleição presidencial, dizem parciais",
-   "aconteceu": "O químico e acadêmico Radomir Saičić, de 65 anos, candidato da Lista dos Estudantes, venceu com folga a eleição presidencial antecipada deste domingo (27) na Sérvia, segundo resultados preliminares: o próprio movimento fala em 86,6% dos votos, e o grupo independente de observação Crta, em 83,7%, segundo a Euronews e a AP. Os adversários eram o ministro do Interior em fim de mandato, Ivica Dačić, e o empresário Bogoljub Karić. O partido do ex-presidente Aleksandar Vučić boicotou a votação, e o comparecimento foi baixo, em torno de 30%, segundo estimativas.",
-   "importa": "A eleição completa a virada política iniciada em outubro, quando os estudantes venceram as legislativas e tiraram Vučić do poder depois de mais de uma década. O cargo é em boa parte cerimonial, mas o presidente comanda as Forças Armadas e indica o primeiro-ministro; o novo governo deve assumir depois de meados de janeiro.",
-   "observar": "Os números oficiais da comissão eleitoral, que confirmariam a vitória no primeiro turno, e a investigação das explosões de 12 de dezembro numa fábrica de explosivos, que mataram 20 pessoas e que serviços de inteligência ocidentais suspeitam ter sido sabotagem russa, o que Moscou nega.",
+   "titulo": "Putin admite a Stubb que míssil russo invadiu a Finlândia e culpa falha técnica",
+   "aconteceu": "Em telefonema nesta segunda (28), Vladimir Putin admitiu ao presidente finlandês, Alexander Stubb, que um míssil russo violou o espaço aéreo da Finlândia na semana passada e atribuiu o episódio a uma falha técnica, segundo os dois governos, informou a CBC. Caças F/A-18 finlandeses derrubaram o objeto em 23 de dezembro, numa área remota do centro do país; Stubb disse depois que era muito provavelmente um míssil de cruzeiro Kh-101 com explosivos e que ele seguia na direção de um depósito de munição em Haapajärvi, segundo o Washington Post e o Kyiv Independent.",
+   "importa": "É o primeiro caso conhecido de um país da Otan derrubando um míssil de cruzeiro russo sobre o próprio território desde a invasão da Ucrânia. Stubb disse não haver indício de ataque deliberado contra a Finlândia, mas a União Europeia e a Otan manifestaram apoio a Helsinque, e o caso se soma a uma série de incursões de drones e mísseis que aumentam a tensão entre Rússia e Europa.",
+   "observar": "A conclusão da investigação finlandesa e se a Otan muda suas regras de defesa aérea no flanco leste.",
    "fontes": [
     {
-     "nome": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+     "nome": "CBC",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "nome": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+    },
+    {
+     "nome": "The Hill",
+     "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/"
+    }
+   ]
+  },
+  {
+   "id": "lula-ministros",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula avisa centrão: ministro sai se partido não votar com o governo",
+   "aconteceu": "Em transmissão ao vivo com o deputado André Janones (Rede-MG) no sábado (26), Lula disse que os ministros indicados por partidos do centrão terão de deixar o governo se suas bancadas não votarem com o Planalto no Congresso, segundo a Gazeta do Povo e a Revista Fórum. Na mesma live, anunciou Gilberto Kassab (PSD) nas Cidades e Fátima Bezerra (PT) nas Mulheres, o que leva a cerca de 20 nomes confirmados num desenho de até 41 pastas, e sinalizou o deputado Domingos Neto (PSD-CE) para a Agricultura. Lula disse que deixará os anúncios restantes para 31 de dezembro ou 1º de janeiro.",
+   "importa": "O recado mira MDB, PSD, PP e União Brasil, que devem dividir cerca de 12 pastas, e define o tamanho da base no Congresso que toma posse em fevereiro. Ainda faltam ministérios de peso, como Justiça, Educação e Meio Ambiente.",
+   "observar": "Os anúncios na virada do ano e a reação dos partidos de centro à cobrança por fidelidade nas votações.",
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-condiciona-ministros-governo-fidelidade-partidos-centro-congresso/"
+    },
+    {
+     "nome": "Revista Fórum",
+     "url": "https://revistaforum.com.br/politica/lula-partidos-centrao-ministerios-apoio-governo/"
+    },
+    {
+     "nome": "CartaCapital",
+     "url": "https://cartacapital.com.br/politica/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo"
+    }
+   ]
+  },
+  {
+   "id": "stf-master-2027",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "STF deixa crise do caso Master para 2027; Fachin promete plenário até março",
+   "aconteceu": "O Supremo encerra o ano sem decidir o que fazer com os relatórios da Polícia Federal que mencionam os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques em conexões com Daniel Vorcaro, ex-dono do Banco Master, segundo o NDmais e O Rebate. Em entrevista ao O Globo no domingo (27), o presidente da Corte, Edson Fachin, negou qualquer acordo com o Congresso para proteger ministros e disse que o plenário deve deliberar entre a segunda quinzena de fevereiro e o fim de março se há base para abrir investigações formais, o que não é um julgamento de culpa.",
+   "importa": "Fachin chega ao fim de 2026 mais isolado e com o plenário esvaziado desde a sessão de setembro sobre Moraes e André Mendonça, segundo a Folhapress. Ministros acompanham a eleição para a presidência do Senado em fevereiro, porque cabe ao Senado decidir pedidos de impeachment de ministros do STF.",
+   "observar": "A resposta de Mendonça ao pedido da PGR para tirá-lo da relatoria, com prazo a partir de 7 de janeiro, e a eleição no Senado em 1º de fevereiro.",
+   "fontes": [
+    {
+     "nome": "NDmais",
+     "url": "https://ndmais.com.br/politica/stf-adia-caso-master-2027-eleicao-senado"
+    },
+    {
+     "nome": "Jornal de Brasília (Folhapress)",
+     "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf/"
+    },
+    {
+     "nome": "O Rebate",
+     "url": "https://orebate.com.br/politica/caso-master-fachin-plenario-stf-ate-marco"
+    }
+   ]
+  },
+  {
+   "id": "calor-alerta-vermelho",
+   "nivel": "media",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Alerta vermelho de calor vale até hoje em 1.940 cidades; Goiás tem aviso prorrogado",
+   "aconteceu": "O aviso vermelho do Inmet para a onda de calor, de grande perigo, vale até as 23h59 desta terça (29) para 1.940 municípios de dez estados e do Distrito Federal, onde vivem cerca de 98 milhões de pessoas, segundo o Brasil em Folhas e O Hoje. Minas Gerais, São Paulo, Rio de Janeiro e Goiás são os estados mais afetados, e entre as capitais estão Goiânia, Brasília, Belo Horizonte, Rio e São Paulo. Para Goiás, o Diário Goianiense informa que o Inmet já prorrogou o alerta até quarta (30).",
+   "importa": "O calor, ligado ao El Niño, já bateu recordes no Rio e em São Paulo no Natal e aumenta o risco para idosos, crianças e doentes crônicos, além de pressionar a rede elétrica e o atendimento de saúde. Enquanto isso, o mesmo fenômeno provoca chuvas fortes no Mato Grosso do Sul e no Paraguai.",
+   "observar": "Se o aviso é estendido aos demais estados até o Réveillon e quando a frente fria chega ao Sudeste e ao Centro-Oeste, prevista pelo Cimehgo para o começo de janeiro.",
+   "fontes": [
+    {
+     "nome": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/12/inmet-prorroga-alerta-de-calor-extremo-para-dez-estados/"
+    },
+    {
+     "nome": "O Hoje",
+     "url": "https://ohoje.com/2026/12/27/inmet-emite-alerta-vermelho-de-calor-para-todos-os-municipios-de-goias"
+    },
+    {
+     "nome": "Diário Goianiense",
+     "url": "https://www.diariogoianiense.com.br/noticia/inmet-prorroga-o-alerta-vermelho-de-onda-de-calor-em-goias-ate-a-proxima-quarta-feira"
+    }
+   ]
+  },
+  {
+   "id": "mercados-focus",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Último Focus do ano vê inflação de 5,21%; dólar sobe a R$ 5,68 com ataque a Cuba",
+   "aconteceu": "O último Boletim Focus de 2026, divulgado pelo Banco Central nesta segunda (28), subiu a previsão do IPCA deste ano de 5,20% para 5,21%, acima do teto da meta, e baixou a do PIB de 1,69% para 1,67%, segundo a Agência Brasil. Para 2027, o mercado manteve inflação de 5,38%, a maior para o ano desde o início da coleta, Selic de 12,75% no fim do ano e PIB de 0,60%; a projeção para 2028 subiu a 4,10%. Na volta do Natal, o Ibovespa caiu 0,42%, a 166.290 pontos, e o dólar subiu 0,57%, a R$ 5,6796, com investidores cautelosos depois do ataque a Cuba, segundo o Money Times.",
+   "importa": "As expectativas de inflação seguem bem acima da meta de 3% em todos os horizontes, o que limita o espaço para cortar juros num ano em que a economia deve crescer menos. A Selic está hoje em 13,75%.",
+   "observar": "Os dois últimos pregões do ano, nesta terça (29) e na quarta (30), a reação dos mercados à reunião da ONU sobre Cuba e o salário mínimo de R$ 1.743 a partir de 1º de janeiro.",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico"
+    },
+    {
+     "nome": "ISTOÉ Dinheiro",
+     "url": "https://istoedinheiro.com.br/boletim-focus-ipca-pib-selic-dolar-28-12-2026"
+    },
+    {
+     "nome": "Money Times",
+     "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-28-12-26-davs/"
+    }
+   ]
+  },
+  {
+   "id": "america-latina-escudo",
+   "nivel": "media",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ar",
+    "co",
+    "mx"
+   ],
+   "titulo": "Trump recebe hoje aliados do Escudo das Américas; ataque a Cuba racha a região",
+   "aconteceu": "Javier Milei, que respondeu \"EXCELENTE\" a uma publicação sobre o ataque, viajou na noite de segunda (28) para participar nesta terça (29) do jantar dos líderes do Escudo das Américas oferecido por Trump em Mar-a-Lago, na Flórida, com foto oficial antes; ele volta na quarta, segundo o Buenos Aires Times e o Perfil. O presidente colombiano, Abelardo De La Espriella, também aplaudiu a ação, e a Colômbia será representada pelo vice no encontro. Claudia Sheinbaum, do México, exigiu respeito à soberania cubana e prometeu manter a ajuda à ilha, enquanto o governo interino venezuelano de Delcy Rodríguez ficou em silêncio, segundo a Bloomberg e a EFE.",
+   "importa": "A reação expõe a divisão entre os governos alinhados a Washington, como Argentina, Equador, El Salvador e Paraguai, e os críticos, como Brasil e México. O silêncio de Caracas, aliado histórico de Havana, mostra a influência americana desde a captura de Maduro, há quase um ano.",
+   "observar": "O que sai do jantar de Mar-a-Lago, se há declaração conjunta sobre Cuba, e a cúpula formal do Escudo em 27 e 28 de janeiro, em Medellín.",
+   "fontes": [
+    {
+     "nome": "Buenos Aires Times",
+     "url": "https://batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml"
+    },
+    {
+     "nome": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/international-trade/mexico-condemns-us-attack-on-cuba-and-vows-to-maintain-aid"
+    },
+    {
+     "nome": "Efecto Cocuyo (EFE)",
+     "url": "https://efectococuyo.com/politica/gobierno-interino-venezolano-guarda-silencio-tras-el-ataque-de-estados-unidos-a-cuba/"
+    }
+   ]
+  },
+  {
+   "id": "trump-lei-chips",
+   "nivel": "media",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us",
+    "cn"
+   ],
+   "titulo": "Trump recua e não assina lei que limita chips para a China, mas deixa o texto virar lei",
+   "aconteceu": "Três dias depois de dizer que assinaria, Trump anunciou no domingo (27) que não vai assinar a Lei de Modernização dos Controles de Exportação de 2026, aprovada por unanimidade no Congresso, porque ela seria desnecessária e faria \"sérios danos\" à relação com a China, segundo a NBC e a Al Jazeera. Ele também não vai vetá-la, e a AP informa que, assim, o texto vira lei em 1º de janeiro. A lei dá ao Congresso mais controle sobre a venda de chips avançados de inteligência artificial à China, exige mecanismos contra desvio dos chips e pressiona empresas estrangeiras, como a holandesa ASML, a limitar a venda de máquinas de fabricação.",
+   "importa": "O texto nasceu da irritação bipartidária com o escândalo de chips da Nvidia que chegaram à China, e Pequim ameaçou retaliar. Segundo a Axios, a Casa Branca chegou a temer que a lei levasse a China a atacar Taiwan. Alguns analistas lembram que, com o fim da legislatura, um veto de bolso ainda seria possível, o que a Casa Branca não indicou.",
+   "observar": "A entrada em vigor em 1º de janeiro e a resposta da China, em plena trégua comercial que vai até julho.",
+   "fontes": [
+    {
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
     },
     {
      "nome": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
-    },
-    {
-     "nome": "Nasha Niva",
-     "url": "https://nashaniva.com/en/412537"
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
     }
    ]
   },
@@ -222,96 +306,40 @@
     "ir",
     "us"
    ],
-   "titulo": "Irã diz que mais quatro petroleiros bateram em minas perto de Ormuz; não há confirmação",
-   "aconteceu": "O Irã afirmou neste domingo (27) que quatro petroleiros bateram em minas navais perto do Estreito de Ormuz, dois deles a leste do estreito, segundo o Exército, e outros dois a oeste, perto de uma ilha de Omã, segundo a Guarda Revolucionária, que acusou os navios de contrabando de petróleo, segundo a Türkiye Today e a agência Mehr. Os navios não foram identificados, e não houve informação sobre tripulantes ou danos. A Guarda Revolucionária também ameaçou punir embarcações que usarem uma rota alternativa pelo sul do estreito.",
-   "importa": "Nenhum armador, seguradora ou autoridade marítima confirmou os incidentes relatados desde a noite de sexta, e os EUA já haviam rejeitado relatos iranianos anteriores. Mesmo sem confirmação, as ameaças mantêm a rota sob tensão, com o trânsito comercial bem abaixo do normal.",
-   "observar": "Uma confirmação independente, o preço do petróleo na reabertura dos mercados na segunda (28) e a proibição iraniana a navios ligados a Israel, prevista para 1º de janeiro.",
+   "titulo": "Irã diz que minas atingiram mais cinco petroleiros perto de Ormuz; não há confirmação",
+   "aconteceu": "O Exército iraniano afirmou nesta segunda (28) que três petroleiros pegaram fogo depois de bater em minas a leste do Estreito de Ormuz entre sábado e domingo, e a Guarda Revolucionária disse que outros dois, um deles um superpetroleiro de 330 metros com mais de 2 milhões de barris, explodiram a oeste, perto de Khasab, em Omã, depois de uma transferência de carga apoiada pelos militares americanos, segundo a Trend e a Daily News Egypt. Os navios não foram identificados.",
+   "importa": "O centro britânico de operações marítimas (UKMTO) não confirmou os casos, e uma análise da AFP sobre cerca de 200 ataques a navios questiona a versão iraniana de minas. A Guarda Revolucionária ameaçou quem cooperar com os militares americanos, e o tráfego no estreito segue muito abaixo do normal desde o início da guerra, em fevereiro.",
+   "observar": "Uma confirmação independente e a proibição iraniana a navios que passaram por Israel, prevista para 1º de janeiro.",
    "fontes": [
     {
-     "nome": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
+     "nome": "Trend",
+     "url": "https://www.trend.az/iran/4262268.html"
     },
     {
-     "nome": "Mehr News",
-     "url": "https://en.mehrnews.com/news/250390/Iran-Army-reports-more-tanker-blasts-in-Strait-of-Hormuz"
-    },
-    {
-     "nome": "Oil & Gas Middle East",
-     "url": "https://www.oilandgasmiddleeast.com/news/hormuz-mines-iran-tanker-claim"
+     "nome": "Daily News Egypt",
+     "url": "https://africa.dailynewsegypt.com/hormuz-mines-claims-ukmto/"
     }
    ]
   },
   {
-   "id": "calor-alerta-vermelho",
+   "id": "servia-eleicao",
    "nivel": "media",
-   "regiao": "Brasil",
-   "paises": [
-    "br"
-   ],
-   "titulo": "Inmet renova alerta vermelho de calor até terça para 1.940 cidades de 10 estados e o DF",
-   "aconteceu": "O Inmet emitiu neste domingo (27) um novo aviso vermelho, de grande perigo, para a onda de calor, válido até as 23h59 de terça (29) e com 1.940 municípios de dez estados e do Distrito Federal, segundo O Hoje e a Tribuna do Planalto. Minas Gerais tem 787 cidades no aviso, São Paulo 642 e a Bahia 133; entre as capitais estão Goiânia, Brasília, Belo Horizonte, Rio de Janeiro e São Paulo. A previsão é de temperaturas pelo menos 5°C acima da média por cinco dias ou mais.",
-   "importa": "O calor, ligado ao El Niño, já bateu recordes no Rio e em São Paulo no Natal e aumenta o risco para idosos, crianças e doentes crônicos, além de pressionar a rede elétrica e o atendimento de saúde. Enquanto isso, o mesmo fenômeno provoca chuvas fortes no Mato Grosso do Sul e no Paraguai.",
-   "observar": "Se o aviso será estendido até o Réveillon e a chegada de chuvas ao Sudeste, prevista para os próximos dias.",
-   "fontes": [
-    {
-     "nome": "O Hoje",
-     "url": "https://ohoje.com/2026/12/27/inmet-emite-alerta-vermelho-de-calor-para-todos-os-municipios-de-goias"
-    },
-    {
-     "nome": "Tribuna do Planalto",
-     "url": "https://tribunadoplanalto.com.br/goias-e-mais-nove-estados-estao-sob-alerta-vermelho-de-onda-de-calor-diz-inmet/"
-    },
-    {
-     "nome": "Diário do Rio",
-     "url": "https://diariodorio.com/rio-de-janeiro/2026/12/25/rio-passa-o-natal-sob-alerta-maximo-de-calor-e-pode-ter-sensacao-termica-de-44-c.html"
-    }
-   ]
-  },
-  {
-   "id": "chuvas-paraguai-ms",
-   "nivel": "media",
-   "regiao": "América Latina e economia",
-   "paises": [
-    "br"
-   ],
-   "titulo": "Enchentes do El Niño deixam 28 mortos e 50 mil desalojados no Paraguai; MS tem 2 mortes",
-   "aconteceu": "As inundações no Paraguai já deixaram 28 mortos, mais de 50 mil pessoas evacuadas, 230 abrigos ativos e 45.610 famílias afetadas em nove dias, segundo balanço oficial divulgado no sábado (26) e citado pelo ABC Color. O rio Paraguai bateu recorde histórico em Assunção, com 9,11 metros, e o governo ordenou a evacuação preventiva de Alberdi, cidade de 7.500 habitantes que pode ficar isolada, segundo o Hoy e a EFE. Do lado brasileiro, o Mato Grosso do Sul tem inundações em pelo menos 63 dos 79 municípios e duas mortes confirmadas em Fátima do Sul, segundo a Agência Brasil.",
-   "importa": "O Paraguai é sócio do Brasil no Mercosul, e o rio Paraguai é uma das rotas de escoamento de grãos da região. As chuvas são associadas ao El Niño, o mesmo fenômeno ligado à onda de calor no Sudeste e no Centro-Oeste brasileiro.",
-   "observar": "A evolução do nível do rio e novas chuvas previstas para a região na virada do ano.",
-   "fontes": [
-    {
-     "nome": "ABC Color",
-     "url": "https://www.abc.com.py/nacionales/2026/12/26/inundaciones-en-paraguay-28-muertos-y-mas-de-50000-evacuados/"
-    },
-    {
-     "nome": "Hoy",
-     "url": "https://www.hoy.com.py/nacionales/2026/12/26/paraguay-supera-los-50000-evacuados-ante-una-crecida-historica-del-rio-paraguay"
-    },
-    {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas"
-    }
-   ]
-  },
-  {
-   "id": "trump-somalia-remessas",
-   "nivel": "baixa",
    "regiao": "EUA e Europa",
    "paises": [
-    "us"
+    "eu"
    ],
-   "titulo": "Trump anuncia decreto para proibir remessas de dinheiro dos EUA para a Somália",
-   "aconteceu": "Trump publicou neste domingo (27) na Truth Social que vai emitir em breve um decreto proibindo as remessas de dinheiro dos EUA para a Somália, segundo a Reuters e o HuffPost. Ele afirmou, sem apresentar provas, que imigrantes somalis desviaram bilhões de programas sociais e que o dinheiro enviado ao país acaba nas mãos de criminosos e terroristas, e culpou o governo Biden. Não foi informada uma data para a assinatura.",
-   "importa": "As remessas de imigrantes são uma das principais fontes de renda da Somália, um dos países mais pobres do mundo, e já superaram toda a ajuda humanitária e ao desenvolvimento recebida pelo país. A medida amplia a ofensiva do governo contra a comunidade somali, concentrada em Minnesota, e deve ser contestada na Justiça.",
-   "observar": "O texto do decreto, sua base legal e a reação de entidades e do governo somali.",
+   "titulo": "Sérvia: contagem oficial confirma vitória de Saičić, do movimento estudantil, no 1º turno",
+   "aconteceu": "A contagem quase completa da comissão eleitoral confirmou nesta segunda (28) a vitória do químico Radomir Saičić, de 65 anos, candidato da Lista dos Estudantes, na eleição presidencial antecipada de domingo, com 84,7% dos votos, contra 8,5% de Ivica Dačić, do Partido Socialista, segundo a AP; o Kyiv Independent cita 84,75%. O empresário Bogoljub Karić ficou em terceiro, e o partido do ex-presidente Aleksandar Vučić boicotou a votação, que teve comparecimento baixo, em torno de um terço dos eleitores.",
+   "importa": "A vitória no primeiro turno completa a virada iniciada em outubro, quando os estudantes venceram as legislativas e tiraram do poder o grupo de Vučić, que governou por 14 anos. O cargo é em boa parte cerimonial, mas o presidente comanda as Forças Armadas e participa da política externa.",
+   "observar": "A proclamação oficial do resultado, a posse e a formação do novo governo, prevista para depois de meados de janeiro.",
    "fontes": [
     {
-     "nome": "US News (Reuters)",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-27/trump-seeks-to-ban-somalis-from-sending-money-from-us-to-somalia"
+     "nome": "Local 10 (AP)",
+     "url": "https://www.local10.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
     },
     {
-     "nome": "HuffPost",
-     "url": "https://huffpost.com/entry/trump-somalia-money-transfer-ban_n_6b3148c0e4b08ac84095bb4c"
+     "nome": "Kyiv Independent",
+     "url": "https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/"
     }
    ]
   },
@@ -322,107 +350,85 @@
    "paises": [
     "eu"
    ],
-   "titulo": "Rei da Espanha ouve os partidos na segunda e na terça; Feijóo deve ser indicado",
-   "aconteceu": "O rei Felipe VI recebe nesta segunda (28) e na terça (29), no Palácio da Zarzuela, os representantes dos partidos antes de propor um candidato à investidura como primeiro-ministro, a 11ª rodada do tipo em seu reinado, segundo o Demócrata e o Rio Times. Tudo indica que o escolhido será o líder do PP, Alberto Núñez Feijóo, depois de o líder do Vox, Santiago Abascal, dizer que a investidura está feita e que seu partido votará a favor.",
-   "importa": "Seria a troca do governo de Pedro Sánchez, que segue no cargo de forma interina, por um governo do PP com apoio do Vox. PP e Vox ainda negociam o programa e a composição do futuro governo, e a data da votação no Congresso não foi marcada.",
-   "observar": "A indicação do rei depois das consultas e a data da votação de investidura.",
+   "titulo": "Espanha: rei ouve PSOE e PP hoje e deve indicar Feijóo para a investidura",
+   "aconteceu": "No primeiro dia de consultas do rei Felipe VI, nesta segunda (28), seis partidos menores foram à Zarzuela, e só a UPN, de Navarra, garantiu apoio à investidura de Alberto Núñez Feijóo (PP), ressalvando que não é um \"cheque em branco\", segundo o El Plural. PNV, Coalición Canaria, Compromís e outros manifestaram rejeição a um governo do PP com o Vox. Na terça (29), o rei ouve os grandes partidos, e a rodada termina ao meio-dia com Feijóo.",
+   "importa": "O Vox já disse que votará em Feijóo, o que deve bastar para a investidura e para tirar Pedro Sánchez, que governa de forma interina. PP e Vox ainda negociam o programa e a composição do governo.",
+   "observar": "A indicação formal de Feijóo pelo rei na terça e a data da votação no Congresso.",
    "fontes": [
     {
-     "nome": "Demócrata",
-     "url": "https://www.democrata.es/en/politics/felipe-vi-begins-on-monday-the-consultations-to-propose-a-candidate-for-the-investiture/"
+     "nome": "El Plural",
+     "url": "https://www.elplural.com/politica/espana/rechazo-gobierno-pp-vox-protagoniza-primera-jornada-ronda-consultas-felipe-vi_808430102"
     },
     {
-     "nome": "Rio Times",
-     "url": "https://www.riotimesonline.com/spain-king-consultations-dec-28-feijoo-investiture/"
+     "nome": "COPE",
+     "url": "https://www.cope.es/actualidad/espana/noticias/rey-felipe-vi-convoca-partidos-politicos-ronda-consultas-lunes-28-martes-29-diciembre-investidura-20261223_3499565.html"
     }
    ]
   },
   {
-   "id": "gaza-ataques",
+   "id": "gaza-desarmamento",
    "nivel": "baixa",
    "regiao": "Conflitos e geopolítica",
    "paises": [
     "ps",
     "il"
    ],
-   "titulo": "Fim de semana violento em Gaza: ataques israelenses matam ao menos 12 em dois dias",
-   "aconteceu": "Ataques israelenses mataram ao menos nove palestinos em Gaza no sábado (26), entre eles uma criança, segundo a Defesa Civil local citada pela Reuters, e o Hamas disse que um integrante do grupo também morreu. Neste domingo (27), pelo menos mais três morreram, entre eles um jovem atingido por um drone num ajuntamento de civis no bairro de Zeitoun, na Cidade de Gaza, segundo médicos ouvidos pela Anadolu. O Exército israelense diz atacar militantes e acusa o Hamas de violar o cessar-fogo, e o Hamas faz a mesma acusação a Israel.",
-   "importa": "As contagens variam: autoridades de saúde citadas pela Reuters falam em ao menos 57 mortos desde que Gadi Eisenkot assumiu, em 10 de dezembro, e a AP citou 87. O Conselho da Paz diz que o desarmamento do Hamas terá prazo limitado e que a retirada israelense e a reconstrução dependem dele.",
-   "observar": "A reunião do Conselho da Paz em 29 de dezembro e a chegada das primeiras tropas da força internacional de estabilização.",
+   "titulo": "Israel fixa 15 de abril como prazo para o desarmamento do Hamas em Gaza",
+   "aconteceu": "O governo israelense estabeleceu 15 de abril como prazo para que o Hamas entregue as armas, com o Exército pronto para agir se isso não acontecer, segundo o JNS; o ministro da Defesa, Avigdor Lieberman, falou em um prazo de três meses, segundo o Jerusalem Post. Nesta segunda (28), o Exército disse ter matado nos últimos dias, em ataques aéreos, militantes do Hamas e da Jihad Islâmica, entre eles um comandante de companhia do Hamas.",
+   "importa": "O plano de 20 pontos de Trump condiciona a retirada israelense e a reconstrução ao desarmamento, que o Hamas resiste a aceitar. Conversas no Cairo em janeiro vão testar a capacidade do Conselho da Paz de pressionar o grupo, e os ataques seguem apesar do cessar-fogo.",
+   "observar": "A reunião do Conselho da Paz na terça (29) e as negociações do Cairo em janeiro.",
    "fontes": [
     {
-     "nome": "Irish Times (Reuters)",
-     "url": "https://www.irishtimes.com/world/2026/12/27/israeli-strikes-in-gaza-kill-nine-including-child-and-hamas-says-official-killed/"
+     "nome": "JNS",
+     "url": "https://www.jns.org/news/israel-news/idf-eliminates-hamas-islamic-jihad-terrorists-in-gaza"
     },
     {
-     "nome": "Anadolu",
-     "url": "https://www.aa.com.tr/en/middle-east/-israeli-fire-kills-3-more-palestinian-in-gaza-amid-renewed-ceasefire-violations/4172283"
+     "nome": "Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919619"
     }
    ]
   },
   {
-   "id": "moraes-dosimetria",
+   "id": "incendio-porto-belo",
    "nivel": "baixa",
    "regiao": "Brasil",
    "paises": [
     "br"
    ],
-   "titulo": "Moraes já revisou 337 penas do 8 de janeiro; caso de Bolsonaro fica para o fim",
-   "aconteceu": "O ministro Alexandre de Moraes, do STF, assinou na quinta (24) mais 57 decisões que reduzem penas de condenados pelos atos golpistas com base na Lei da Dosimetria (Lei 15.402/2026), chegando a 337 desde 17 de dezembro, segundo a CNN Brasil e O Tempo. Entre os casos está o de Aildo Francisco Lima, que se sentou na cadeira de Moraes durante a invasão do STF: a pena caiu de 14 anos para 9 anos e 6 meses. A lei impede somar as penas de golpe de Estado e abolição violenta do Estado Democrático quando vêm da mesma conduta e prevê redução para crimes cometidos em multidão, exceto para quem financiou ou liderou os atos.",
-   "importa": "A revisão prioriza presos e penas menores e não é automática: Moraes manteve, por exemplo, a condenação de um réu apontado como líder regional. O caso de Jair Bolsonaro, condenado a 27 anos e 3 meses e em prisão domiciliar, deve ficar para o fim da fila; a defesa pede que a pena caia para 22 anos e 1 mês.",
-   "observar": "A decisão sobre a pena de Bolsonaro. Relatório médico enviado a Moraes no Natal aponta melhora discreta do ex-presidente, que se recupera em casa de uma pneumonia, segundo o Metrópoles.",
+   "titulo": "Porto Belo: polícia investiga incêndio que matou 14 idosas; laudo sai em até 30 dias",
+   "aconteceu": "A Polícia Científica de Santa Catarina confirmou neste domingo (27) a identidade das 14 pessoas mortas no incêndio da Casa de Repouso Lírios do Campo, em Porto Belo, na noite de Natal, segundo o Metrópoles; pelo InfoMoney, todas eram mulheres idosas. A prefeitura decretou situação de emergência, e o governo estadual, luto oficial. Peritos e uma equipe de engenharia forense voltaram ao imóvel para examinar a estrutura e as instalações elétricas, e o cartão de memória das câmeras de segurança foi recolhido para análise.",
+   "importa": "A causa do fogo segue indefinida, e o laudo pode levar até 30 dias. A investigação vai checar se a casa, que tinha alvarás em dia segundo a prefeitura e os bombeiros, tinha funcionários e brigada de incêndio suficientes; o forro de PVC e o telhado de madeira são analisados como possíveis fatores da propagação. A casa de repouso afirmou ter toda a documentação regular, e o Ministério Público de Santa Catarina acompanha o caso.",
+   "observar": "Os depoimentos de testemunhas e a análise das imagens, previstos para esta semana pela Polícia Civil, e eventuais responsabilizações.",
    "fontes": [
     {
-     "nome": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-moraes-revisa-serie-de-penas-em-uma-semana-caso-de-bolsonaro-deve-ficar-para-o-fim/"
-    },
-    {
-     "nome": "O Tempo",
-     "url": "https://www.otempo.com.br/politica/judiciario/2026/12/24/moraes-ja-reduziu-penas-de-mais-de-330-condenados-por-atos-golpistas"
-    },
-    {
      "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/colunas/manoela-alcantara/bolsonaro-tem-discreta-melhora-mas-ainda-sofre-com-fadiga-diz-medico"
+     "url": "https://www.metropoles.com/brasil/policia-identifica-todas-as-14-vitimas-do-incendio-em-casa-de-repouso-em-sc"
+    },
+    {
+     "nome": "NDmais",
+     "url": "https://ndmais.com.br/seguranca/incendio-casa-de-repouso-porto-belo-14-mortos-policia-investiga-caso/"
     }
    ]
   },
   {
-   "id": "ipca15-dezembro",
+   "id": "janja-decreto-justica",
    "nivel": "baixa",
-   "regiao": "América Latina e economia",
+   "regiao": "Brasil",
    "paises": [
     "br"
    ],
-   "titulo": "B3 reabre na segunda com inflação acima do teto e petróleo sob tensão",
-   "aconteceu": "A bolsa brasileira reabre nesta segunda (28), depois do feriado de Natal, com a prévia da inflação acima do teto da meta: o IPCA-15 subiu 0,67% em dezembro e acumulou 5,08% em 2026, segundo o IBGE, contra o limite de 4,5%. Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da alta do mês, e os alimentos acumulam 8,13% no ano. Na última sessão antes do Natal, o Ibovespa fechou perto de 167 mil pontos e o dólar ficou em torno de R$ 5,65.",
-   "importa": "A inflação acima do teto aperta o espaço do Banco Central para cortar juros em 2027 e pesa mais no orçamento das famílias de menor renda. No fim de semana, a escalada no Líbano, as ameaças iranianas em Ormuz e a tensão em torno de Cuba podem mexer com o petróleo e o câmbio na reabertura.",
-   "observar": "O comportamento do dólar e do petróleo na segunda e o IPCA fechado de dezembro, em janeiro, antes da primeira reunião do Copom de 2027.",
+   "titulo": "Justiça dá prazo para Lula e Janja se defenderem em ação sobre decreto do Planalto",
+   "aconteceu": "A juíza federal Rosana Ferri, da 24ª Vara Cível Federal de São Paulo, mandou citar Lula, a primeira-dama Rosângela da Silva, a Janja, e a União numa ação popular que questiona o decreto que manda o gabinete pessoal do presidente apoiar a cônjuge em atividades de interesse público, segundo o NDmais e a RIC. A decisão foi assinada em 4 de dezembro e veio a público nesta segunda (28). A ação foi movida pelo deputado estadual Lucas Pavanato e pelo vereador Fernando Holiday, de São Paulo.",
+   "importa": "Os autores dizem que o decreto dá à primeira-dama estrutura pública sem que ela ocupe cargo; o governo tem defendido que a atuação de Janja é de interesse público e segue as regras. É uma etapa inicial do processo, sem decisão sobre o mérito.",
+   "observar": "A defesa do governo dentro do prazo e se a juíza decide sobre algum pedido liminar.",
    "fontes": [
     {
-     "nome": "IBGE",
-     "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html"
+     "nome": "NDmais",
+     "url": "https://ndmais.com.br/politica/justica-cita-lula-janja-uniao-acao-popular-decreto-planalto/"
     },
     {
-     "nome": "CNN Brasil",
-     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-23-dezembro-2026/"
-    }
-   ]
-  },
-  {
-   "id": "milei-balanco-recessao",
-   "nivel": "baixa",
-   "regiao": "América Latina e economia",
-   "paises": [
-    "ar"
-   ],
-   "titulo": "Milei admite ano difícil, promete fim da inflação e mira a eleição de 2027",
-   "aconteceu": "Em mensagem de Natal e fim de ano divulgada na sexta (25), o presidente argentino Javier Milei fez um balanço dos três primeiros anos de governo, disse que a inflação se aproxima de seu fim e afirmou que 2027 será o ano mais importante da história do país, segundo o El Día. A MercoPress avaliou que Milei reconheceu o ano mais difícil do mandato, com a economia em recessão, e suavizou o discurso. Ele pediu aos argentinos que ratifiquem nas urnas, em 2027, o rumo aprovado nas duas últimas eleições.",
-   "importa": "A Argentina vai às urnas em 2027 sem as primárias obrigatórias, e a recessão pesa sobre a popularidade do governo. O país é o principal parceiro do Brasil no Mercosul.",
-   "observar": "A sessão extraordinária prevista na Câmara argentina em 30 de dezembro e os dados de atividade econômica de janeiro.",
-   "fontes": [
-    {
-     "nome": "MercoPress",
-     "url": "https://es.mercopress.com/2026/12/26"
+     "nome": "RIC",
+     "url": "https://ric.com.br/politica/decreto-de-lula-para-janja-e-questionado-na-justica/"
     }
    ]
   },
@@ -436,7 +442,7 @@
    "titulo": "Catherine Pollard, indicada como chefe interina da ONU, depende da Assembleia Geral",
    "aconteceu": "O Conselho de Segurança recomendou por unanimidade, na segunda (21), que a guianense Catherine Pollard, subsecretária-geral de gestão, assuma como secretária-geral interina da ONU de 1º de janeiro a 28 de fevereiro, sem poder concorrer ao cargo definitivo, segundo a AP. A solução veio depois de 11 votações sem acordo para suceder António Guterres, que sai em 31 de dezembro.",
    "importa": "É a primeira vez desde 1961 que o Conselho não escolhe um novo secretário-geral a tempo, reflexo do impasse entre as potências com veto, numa ONU em grave aperto financeiro.",
-   "observar": "A votação na Assembleia Geral antes de 1º de janeiro e a busca por um nome definitivo até o fim de fevereiro.",
+   "observar": "A votação na Assembleia Geral antes de quinta (31), quando termina o mandato de Guterres, e a busca por um nome definitivo até o fim de fevereiro.",
    "fontes": [
     {
      "nome": "Seattle Times / AP",
@@ -451,24 +457,14 @@
  ],
  "agenda": [
   {
-   "data": "28 dez",
-   "item": "B3 reabre após o Natal; posse de Saddam Haftar no comando das forças do leste da Líbia",
-   "regiao": "Brasil / Líbia"
-  },
-  {
-   "data": "28–29 dez",
-   "item": "Rei Felipe VI ouve os partidos antes de indicar o candidato à investidura na Espanha, provavelmente Alberto Núñez Feijóo (PP)",
-   "regiao": "Espanha"
-  },
-  {
    "data": "29 dez",
-   "item": "Reunião do Conselho da Paz organizada por Trump; termina, às 23h59, o aviso vermelho de calor do Inmet para 1.940 cidades",
-   "regiao": "EUA / Gaza / Brasil"
+   "item": "Sessão de emergência do Conselho de Segurança da ONU sobre o ataque a Cuba, às 12h de Brasília; jantar de Trump com líderes do Escudo das Américas em Mar-a-Lago; reunião do Conselho da Paz para Gaza; Felipe VI conclui as consultas na Espanha; termina, às 23h59, o aviso vermelho de calor do Inmet para dez estados e o DF",
+   "regiao": "ONU / Cuba / EUA / Espanha / Brasil"
   },
   {
    "data": "30 dez",
-   "item": "Prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer; sessão extraordinária prevista na Câmara argentina",
-   "regiao": "Brasil / EUA / Argentina"
+   "item": "Troca de 700 prisioneiros de cada lado entre Ucrânia e Rússia; prazo para o Brasil contestar a tarifa americana de 10% sobre aviões da Embraer; último pregão do ano na B3; sessão extraordinária prevista na Câmara argentina",
+   "regiao": "Ucrânia / Brasil / Argentina"
   },
   {
    "data": "30 dez–2 jan",
@@ -476,13 +472,8 @@
    "regiao": "Ucrânia / Rússia"
   },
   {
-   "data": "Até 31 dez",
-   "item": "Terceira etapa da troca de prisioneiros, com cerca de 700 de cada lado (acordo preliminar)",
-   "regiao": "Ucrânia / Rússia"
-  },
-  {
-   "data": "30 dez–1º jan",
-   "item": "Lula anuncia os ministros que faltam para o quarto mandato (os relatos divergem sobre a data)",
+   "data": "31 dez–1º jan",
+   "item": "Lula anuncia os ministros que faltam para o quarto mandato",
    "regiao": "Brasil"
   },
   {
@@ -492,12 +483,12 @@
   },
   {
    "data": "1º jan",
-   "item": "Novo salário mínimo de R$ 1.743 passa a valer; Catherine Pollard assume interinamente a ONU, se a Assembleia Geral aprovar; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
-   "regiao": "Brasil / ONU / Irã"
+   "item": "Novo salário mínimo de R$ 1.743; a lei americana de controle de exportação de chips vira lei sem a assinatura de Trump; Catherine Pollard assume interinamente a ONU, se a Assembleia Geral aprovar; entra em vigor a proibição iraniana em Ormuz a navios que passarem por Israel",
+   "regiao": "Brasil / EUA / ONU / Irã"
   },
   {
    "data": "3 jan",
-   "item": "Posse do novo Congresso dos EUA, com a cobrança democrata por uma votação sobre poderes de guerra depois do ataque a Cuba; um ano da captura de Maduro",
+   "item": "Posse do novo Congresso dos EUA, com maioria democrata e a cobrança por uma votação sobre poderes de guerra depois do ataque a Cuba; um ano da captura de Maduro",
    "regiao": "EUA / Cuba / Venezuela"
   },
   {
@@ -509,11 +500,93 @@
    "data": "6–8 jan",
    "item": "Trégua do Natal ortodoxo na Ucrânia",
    "regiao": "Ucrânia / Rússia"
+  },
+  {
+   "data": "7 jan",
+   "item": "Começa a contar o prazo de cinco dias corridos para André Mendonça responder ao pedido da PGR de tirá-lo do caso Master",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "14 jan",
+   "item": "Audiência nos EUA sobre a tarifa adicional sobre aviões, que atinge a Embraer",
+   "regiao": "Brasil / EUA"
+  },
+  {
+   "data": "Jan–fev",
+   "item": "Negociações no Cairo sobre o desarmamento do Hamas e início previsto do envio da Força Internacional de Estabilização a Gaza; novo governo da Sérvia deve assumir depois de meados de janeiro",
+   "regiao": "Gaza / Sérvia"
+  },
+  {
+   "data": "27–28 jan",
+   "item": "Cúpula do Escudo das Américas em Medellín",
+   "regiao": "Colômbia / EUA"
+  },
+  {
+   "data": "Fevereiro",
+   "item": "STF retoma os trabalhos e deve marcar o julgamento presencial do adiamento da reforma tributária; posse do novo Congresso e eleição das Mesas da Câmara e do Senado em 1º de fevereiro",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Fev–mar",
+   "item": "Plenário do STF deve decidir o que fazer com as suspeitas sobre ministros no caso Master, segundo Fachin",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "1º mar",
+   "item": "Começa a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, conforme o acordo homologado por Toffoli; passa a valer o limite do Banco Central de R$ 7 mil para o uso de dinheiro recebido à noite, nos fins de semana e feriados",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Março",
+   "item": "Vence o financiamento provisório do governo americano",
+   "regiao": "EUA"
+  },
+  {
+   "data": "11 e 25 abr",
+   "item": "Primeiro e segundo turnos da eleição presidencial francesa, na nova data",
+   "regiao": "França"
+  },
+  {
+   "data": "15 abr",
+   "item": "Prazo fixado por Israel para o desarmamento do Hamas",
+   "regiao": "Israel / Gaza"
+  },
+  {
+   "data": "10 jul",
+   "item": "Fim da trégua comercial EUA–China, prorrogada por seis meses",
+   "regiao": "EUA / China"
   }
  ],
  "goias": {
-  "resumo": "O domingo foi de calor forte e ar seco em Goiânia, e o Inmet renovou o aviso vermelho de onda de calor, agora para todos os 246 municípios goianos e até terça (29), com máxima de até 38°C prevista para a capital na segunda. Na política, a semana do Réveillon deve trazer as sanções de Sandro Mabel ao Código Tributário e ao orçamento de 2027, e um levantamento mostrou quem mais faltou às sessões da Alego em 2026.",
+  "resumo": "O Inmet prorrogou até quarta o alerta vermelho de calor em todo Goiás, e Goiânia segue com máximas perto dos 37°C. Na política, Sandro Mabel admitiu disputar a reeleição em 2028 depois de pesquisas favoráveis, enquanto o Código Tributário e o orçamento de 2027 da capital esperam sanção e a posse de Daniel Vilela está marcada para 6 de janeiro.",
   "historias": [
+   {
+    "id": "go-onda-calor",
+    "nivel": "alta",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Goiânia segue em alerta vermelho de calor, prorrogado até quarta em todo Goiás",
+    "aconteceu": "O Inmet prorrogou o aviso vermelho de onda de calor, de grande perigo, para os 246 municípios goianos até as 23h59 de quarta (30), segundo o Diário Goianiense; o aviso anterior valia até esta terça (29). Goiânia chegou a 36,9°C no domingo (27), a sétima maior máxima do país no dia, segundo levantamento do Portal 6 com dados parciais do Inmet, e o Sudoeste do estado pode ter até 37°C nos próximos dias, com pancadas de chuva isoladas, segundo o Portal Notícias Goiás.",
+    "importa": "O calor e o ar seco aumentam o risco de desidratação e mal-estar, sobretudo para idosos, crianças e doentes crônicos. O Cimehgo prevê que a onda de calor atravesse as festas de Ano-Novo e só termine por volta de 4 ou 5 de janeiro, com a chegada de uma frente fria.",
+    "observar": "Novas prorrogações do aviso e as pancadas de chuva previstas para a semana, que podem chegar à noite do Réveillon.",
+    "afeta": "Beba água o dia todo, evite o sol e exercícios ao ar livre entre 10h e 16h e fique atento a idosos e crianças. Com a umidade baixa, umidifique os ambientes. Em emergência, ligue para o Samu (192) ou a Defesa Civil (199).",
+    "fontes": [
+     {
+      "nome": "Diário Goianiense",
+      "url": "https://www.diariogoianiense.com.br/noticia/inmet-prorroga-o-alerta-vermelho-de-onda-de-calor-em-goias-ate-a-proxima-quarta-feira"
+     },
+     {
+      "nome": "Portal 6",
+      "url": "https://portal6.com.br/2026/12/28/goias-tem-4-cidades-entre-as-15-mais-quentes-do-brasil-em-meio-a-onda-de-calor/"
+     },
+     {
+      "nome": "Portal Notícias Goiás",
+      "url": "https://portalnoticiasgoias.com.br/onda-de-calor-pode-chegar-ate-40c-no-sudoeste-de-goias/"
+     }
+    ]
+   },
    {
     "id": "go-codigo-tributario",
     "nivel": "alta",
@@ -525,6 +598,7 @@
     "aconteceu": "A Câmara de Goiânia aprovou em segunda e última votação, na quarta (23), o projeto de Sandro Mabel que atualiza o Código Tributário Municipal, que aguarda sanção. A isenção total do IPTU Social passa a exigir inscrição no CadÚnico e um único imóvel residencial; quem não estiver no cadastro, mas cumprir os demais requisitos, terá 50% de desconto, e o valor venal máximo sobe para R$ 185 mil. Quem tem a isenção ou o desconto fica livre da taxa do lixo; a correção dos tributos troca a Selic pelo IPCA; as multas ficam limitadas a 75% do tributo, salvo fraude ou reincidência; e a prefeitura poderá usar imagens de satélite e inteligência artificial para identificar ampliações de imóveis.",
     "importa": "A prefeitura diz que o texto amplia o IPTU Social e facilita a regularização de débitos. Na discussão, Coronel Urzêda (PL) afirmou que 85 mil pessoas passarão a pagar metade do imposto e outras 22 mil, o valor integral; a vereadora Kátia estimou em 96 mil os que perderão o benefício, principalmente mulheres chefes de família, segundo O Popular.",
     "observar": "A sanção de Mabel: segundo a prefeitura, as mudanças valem a partir de 1º de janeiro, depois da publicação.",
+    "afeta": "Se você hoje tem isenção do IPTU Social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o IPTU subir.",
     "fontes": [
      {
       "nome": "Câmara de Goiânia",
@@ -538,35 +612,7 @@
       "nome": "Prefeitura de Goiânia",
       "url": "https://www.goiania.go.gov.br/agora/novo-codigo-tributario-de-goiania-amplia-beneficios-fiscais-e-garante-mais-direitos-aos-contribuintes"
      }
-    ],
-    "afeta": "Se você hoje tem isenção do IPTU Social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o IPTU subir."
-   },
-   {
-    "id": "go-onda-calor",
-    "nivel": "alta",
-    "regiao": "Goiânia",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Alerta vermelho de calor vale para todo o estado até terça; pode haver temporal isolado",
-    "aconteceu": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue valendo para os 246 municípios de Goiás até as 23h59 de terça (29); ele foi emitido no domingo (27) e prolonga o alerta anterior, segundo O Hoje e o Curta Mais. Para esta segunda (28), o Portal 6, com dados do Cimehgo, fala em máxima de 36°C em Goiânia, com umidade que pode cair a 30% à tarde; previsões publicadas no domingo chegaram a indicar 38°C, e os números variam conforme a fonte. O Cimehgo também aponta risco de tempestades isoladas em 62 municípios nesta segunda, entre eles Goiânia.",
-    "importa": "O calor e o ar seco aumentam o risco de desidratação e mal-estar, sobretudo para idosos, crianças e doentes crônicos, e o Cimehgo prevê que a onda de calor continue durante as festas de Ano-Novo, com tempo mais estável na noite do Réveillon.",
-    "observar": "Se o aviso será estendido além de terça e se as pancadas de chuva previstas para a semana aliviam o calor antes do Réveillon.",
-    "fontes": [
-     {
-      "nome": "Curta Mais",
-      "url": "https://curtamais.com.br/goiania/calor-alerta-goias-terca"
-     },
-     {
-      "nome": "Portal 6",
-      "url": "https://portal6.com.br/2026/12/27/onda-de-calor-em-goias-acaba-antes-do-reveillon-nova-previsao-indica-quando-frente-fria-deve-chegar/"
-     },
-     {
-      "nome": "O Hoje",
-      "url": "https://ohoje.com/2026/12/27/inmet-emite-alerta-vermelho-de-calor-para-todos-os-municipios-de-goias"
-     }
-    ],
-    "afeta": "Beba água o dia todo, evite o sol e exercícios ao ar livre entre 10h e 16h e fique atento a idosos e crianças. Com a umidade baixa, umidifique os ambientes. Em emergência, ligue para o Samu (192) ou a Defesa Civil (199)."
+    ]
    },
    {
     "id": "go-vilela-secretariado",
@@ -575,25 +621,52 @@
     "paises": [
      "go"
     ],
-    "titulo": "Vilela monta secretariado de 2027 com 42 nomes e três pastas novas",
-    "aconteceu": "O governador Daniel Vilela (MDB) apresentou na quarta (23) os 42 nomes que vão comandar secretarias, agências, estatais e forças de segurança a partir de 2027. Ficam Renata Noleto (Economia), Rasivel Reis (Saúde) e Renato Brum (Segurança Pública); Gean Carvalho vai para a Casa Civil e José Frederico Lyra Netto para a Educação. As novas pastas terão Rafael Benke (Minas e Energia), Alessandro Melo (Governança e Prioridades) e Valentina Jungmann (Combate à Violência contra a Mulher); na segurança, o coronel Marcelo Granja comandará a PM e André Ganga a Polícia Civil.",
-    "importa": "O indicado para Trabalho e Habitação, Victor Hugo dos Santos Pereira, foi sugerido pelo senador eleito Gustavo Gayer (PL); deputados estaduais do partido disseram que a indicação não muda a posição da bancada, que segue independente, segundo O Popular. O Mais Goiás lembrou que ele atuou, como advogado da coligação de Fred Rodrigues, na ação que levou à condenação de Ronaldo Caiado no TRE-GO. Vilela disse que secretários poderão ser trocados se não entregarem resultados.",
-    "observar": "As posses a partir de 6 de janeiro, quando começa o novo mandato e passa a valer a reforma administrativa.",
+    "titulo": "Posse de Vilela será em 6 de janeiro, às 9h30, na Alego; 42 auxiliares assumem com ele",
+    "aconteceu": "A Assembleia Legislativa divulgou nesta segunda (28) a programação da posse do governador Daniel Vilela (MDB) e do vice Luiz do Carmo (PSD): será em 6 de janeiro, às 9h30, no Plenário Iris Rezende, com honras militares, juramento, assinatura dos termos de posse e discurso do governador, segundo o Transmissão Política. Falam também Talles Barreto (União Brasil), pela base, e Bia de Lima (PT), pela oposição; o público pode acompanhar em telões no Palácio Maguito Vilela, sem inscrição, e pela TV Assembleia. Na quarta (23), Vilela apresentou os 42 nomes de seu segundo governo, com Renata Noleto (Economia), Rasivel Reis (Saúde) e Renato Brum (Segurança) mantidos, Gean Carvalho na Casa Civil e três pastas novas: Minas e Energia, Governança e Prioridades e Combate à Violência contra a Mulher.",
+    "importa": "Será a primeira posse de governador de Goiás em 6 de janeiro, data fixada pela Emenda Constitucional 111. Levantamento da coluna de Cileide Alves, no O Popular, mostra que só 7 dos 42 nomes do novo primeiro escalão são mulheres, entre elas Renata Noleto (Economia) e Valentina Jungmann (Combate à Violência contra a Mulher). O indicado para Trabalho e Habitação, Victor Hugo dos Santos Pereira, foi sugerido pelo senador eleito Gustavo Gayer (PL); a bancada do PL na Alego diz que segue independente.",
+    "observar": "A cerimônia de 6 de janeiro, a entrada em vigor da reforma administrativa e a posse dos 41 deputados estaduais em 1º de fevereiro.",
+    "afeta": "São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia; a nova secretaria da Mulher deve concentrar ações contra a violência doméstica.",
     "fontes": [
      {
-      "nome": "Governo de Goiás",
-      "url": "https://goias.gov.br/daniel-vilela-anuncia-novo-secretariado-do-governo-de-goias/"
+      "nome": "Transmissão Política",
+      "url": "https://transmissaopolitica.com.br/politica-goiana/2026/12/28/alego-posse-daniel-vilela-luiz-do-carmo-2027/"
      },
      {
       "nome": "O Popular",
-      "url": "https://opopular.com.br/politica/bancada-do-pl-n-o-vincula-indicac-o-a-apoio-a-daniel-1.3495166"
+      "url": "https://opopular.com.br/opiniao/coluna-da-cileide/homens-s-o-83-e-mulheres-so-16-7-da-equipe-do-governo-de-daniel-vilela-1.3496068"
+     },
+     {
+      "nome": "Governo de Goiás",
+      "url": "https://goias.gov.br/daniel-vilela-anuncia-novo-secretariado-do-governo-de-goias/"
+     }
+    ]
+   },
+   {
+    "id": "go-mabel-reeleicao",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Com aprovação em alta nas pesquisas, Mabel admite disputar a reeleição em 2028",
+    "aconteceu": "O prefeito Sandro Mabel (União Brasil) admitiu nesta segunda (28) que pode disputar a reeleição em 2028 e disse que pode ser \"empurrado\" para a candidatura, segundo o Diário de Goiás. A fala vem depois de duas pesquisas favoráveis: o Instituto Directa apontou 54,3% de aprovação e 36,8% de desaprovação, em levantamento com mil eleitores feito de 19 a 22 de dezembro, e a AtlasIntel registrou 45% de aprovação e 39% de desaprovação, contra 38% e 47% no ano passado, segundo o Mais Goiás.",
+    "importa": "Mabel atribui a melhora à superação de medidas impopulares do primeiro ano, como a taxa do lixo. Os números variam conforme o instituto: em pesquisa do Paraná Pesquisas divulgada em 8 de dezembro, com 760 moradores, a aprovação era de 41,8% e a desaprovação, de 56,3%, segundo a Tribuna do Planalto.",
+    "observar": "O ritmo das 250 obras prometidas para até 2028 e a relação com a nova Mesa da Câmara, que assume em 1º de janeiro.",
+    "afeta": "Ainda não muda nada no dia a dia, mas a disputa de 2028 tende a pesar nas prioridades da prefeitura, como asfalto, saúde e transporte, nos próximos dois anos.",
+    "fontes": [
+     {
+      "nome": "Diário de Goiás",
+      "url": "https://diariodegoias.com.br/sandro-mabel-admite-reeleicao-2028-pesquisas-aprovacao/560727/"
      },
      {
       "nome": "Mais Goiás",
-      "url": "https://www.maisgoias.com.br/politica/novo-secretario-de-daniel-vilela-atuou-em-acao-que-condenou-caiado-e-comemorou-parabens-equipe/"
+      "url": "https://www.maisgoias.com.br/politica/mabel-encerra-segundo-ano-de-mandato-com-543-de-aprovacao-em-goiania-aponta-directa/"
+     },
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/pesquisa-aponta-418-de-aprovacao-a-mabel-em-goiania/"
      }
-    ],
-    "afeta": "São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia; a nova secretaria da Mulher deve concentrar ações contra a violência doméstica."
+    ]
    },
    {
     "id": "go-inflacao-goiania",
@@ -606,6 +679,7 @@
     "aconteceu": "Pelo IPCA-15, a prévia da inflação divulgada pelo IBGE na quarta (23), os preços em Goiânia subiram 6,29% em 12 meses, o maior índice entre as 11 áreas pesquisadas no país, contra 5,08% na média nacional, segundo o Enquanto Isso em Goiás. Só em dezembro, a alta na capital foi de 1,14%, quase o dobro dos 0,67% do Brasil. Em novembro, Goiânia já tinha registrado a maior alta de alimentos e bebidas entre as áreas pesquisadas, 2,33%, segundo o Mais Goiás.",
     "importa": "A inflação acima da média corrói mais rápido o poder de compra de quem mora na capital, sobretudo das famílias de menor renda, que gastam mais com comida. O índice nacional já está acima do teto da meta, de 4,5%.",
     "observar": "O IPCA fechado de dezembro, que o IBGE divulga em janeiro, e se os alimentos continuam puxando a alta.",
+    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter.",
     "fontes": [
      {
       "nome": "Enquanto Isso em Goiás",
@@ -615,8 +689,7 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/alimentos-e-bebidas-sobem-233-em-goiania-maior-alta-entre-areas-pesquisadas-pelo-ibge/"
      }
-    ],
-    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter."
+    ]
    },
    {
     "id": "go-loa-goiania",
@@ -629,6 +702,7 @@
     "aconteceu": "Os vereadores aprovaram na quarta (23), em votação final, a Lei Orçamentária de 2027, de R$ 11,739 bilhões, 8,2% acima da previsão para 2026, que segue para sanção. Saúde (R$ 2,414 bilhões) e Educação (R$ 2,412 bilhões) têm as maiores fatias, seguidas de Previdência (R$ 1,479 bilhão), Saneamento (R$ 887 milhões) e Urbanismo (R$ 391 milhões); os investimentos somam R$ 1,612 bilhão. Os vereadores indicaram R$ 198,7 milhões em emendas impositivas, cerca de R$ 5,4 milhões cada.",
     "importa": "A oposição criticou a manutenção da autorização para a prefeitura remanejar até 23% do orçamento por decreto, segundo a CBN Goiânia. Das emendas impositivas dos vereadores, R$ 173,8 milhões, ou 87% do total, foram indicados para entidades, e R$ 24,9 milhões para a própria prefeitura, segundo o Jornal Goiás.",
     "observar": "A sanção de Mabel e eventuais vetos às emendas.",
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em 2027.",
     "fontes": [
      {
       "nome": "CBN Goiânia",
@@ -642,8 +716,7 @@
       "nome": "Jornal Goiás",
       "url": "https://www1.jornalgoias.com.br/pl-independente-mudancas-na-alego-emendas-concentradas-caiado-no-pareo/"
      }
-    ],
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em 2027."
+    ]
    },
    {
     "id": "go-lixo-multa",
@@ -656,6 +729,7 @@
     "aconteceu": "A Câmara de Goiânia aprovou na quarta (23), em segunda votação, o projeto da prefeitura que endurece as punições ao descarte irregular de lixo em ruas, calçadas e lotes, segundo O Hoje e a Câmara. A multa máxima, hoje de R$ 136,42, passa a ir de um terço a dois salários mínimos, conforme a gravidade, com acréscimo de 50% na primeira reincidência e de 100% nas seguintes; empresas e entidades também poderão ser punidas. Quem denunciar com foto ou vídeo, local, data e horário recebe 20% da multa, desde que a infração seja comprovada e paga.",
     "importa": "Hoje só pessoas físicas podem ser multadas, e o descarte irregular em lotes e marginais é um problema recorrente na capital. O texto segue para sanção de Sandro Mabel.",
     "observar": "A sanção e a regulamentação do canal de denúncias no aplicativo da prefeitura.",
+    "afeta": "Se a lei for sancionada, jogar entulho ou lixo na rua pode custar até cerca de R$ 3.500 com o novo mínimo, e quem flagrar e denunciar pode ganhar parte da multa.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -669,8 +743,7 @@
       "nome": "Enquanto Isso em Goiás",
       "url": "https://www.enquantoissoemgoias.com/noticia/5058/goiania/cidades/jogar-lixo-na-rua-em-goiania-pode-render-multa-de-ate-dois-salarios-minimos-mdash-e-quem-denunciar-ganha-20.html"
      }
-    ],
-    "afeta": "Se a lei for sancionada, jogar entulho ou lixo na rua pode custar até cerca de R$ 3.500 com o novo mínimo, e quem flagrar e denunciar pode ganhar parte da multa."
+    ]
    },
    {
     "id": "go-bonus-professores",
@@ -683,6 +756,7 @@
     "aconteceu": "O prefeito Sandro Mabel (União Brasil) sancionou na quarta (23) a lei do bônus de fim de ano para os trabalhadores da rede municipal de ensino, aprovada no mesmo dia pela Câmara, segundo o Portal 6. O benefício é excepcional, referente a 2026, e não se incorpora ao salário. Por emenda negociada com a prefeitura, mantém o direito quem se afastou por licença médica, internação, acidente de trabalho, aborto espontâneo ou morte de familiar. Os tetos vão de R$ 2,5 mil para administrativos e motoristas a R$ 12 mil para diretores com 60 horas e coordenadores regionais.",
     "importa": "O custo estimado é de R$ 72,9 milhões. Pelas regras originais, 3.404 dos 18.580 servidores ficariam de fora.",
     "observar": "O crédito da primeira metade na folha de dezembro e o cálculo individual, que depende de assiduidade, frequência dos alunos e desempenho.",
+    "afeta": "Professores e servidores da rede municipal devem receber metade do bônus na folha de dezembro e a outra metade em janeiro, inclusive quem ficou afastado por motivo de saúde.",
     "fontes": [
      {
       "nome": "Portal 6",
@@ -692,8 +766,7 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/politica/paco-cede-e-camara-amplia-lista-de-servidores-com-direito-a-bonus-da-educacao-em-goiania/"
      }
-    ],
-    "afeta": "Professores e servidores da rede municipal devem receber metade do bônus na folha de dezembro e a outra metade em janeiro, inclusive quem ficou afastado por motivo de saúde."
+    ]
    },
    {
     "id": "go-alego-suplentes",
@@ -706,6 +779,7 @@
     "aconteceu": "A nomeação dos deputados estaduais eleitos Virmondes Cruvinel (União Brasil), para a Secretaria de Governo, e Lucas Kitão (Mobiliza), para Esporte e Lazer, abre duas cadeiras na Assembleia, segundo o Diário de Goiás. A de Virmondes fica com Lincoln Tejota, primeiro suplente da federação União Brasil–PP, atual deputado, que teve 39.105 votos. A de Kitão vai para Major Eldecirio, primeiro suplente do Mobiliza e ex-prefeito de São Luís de Montes Belos, com 20.814 votos.",
     "importa": "As trocas reforçam a base de Vilela na Alego, que pode chegar a 34 dos 41 deputados, segundo O Popular, e se somam à renovação da Casa, que terá novo presidente com a ida de Bruno Peixoto para a Câmara dos Deputados.",
     "observar": "A posse da nova legislatura e a eleição da Mesa da Alego em 1º de fevereiro.",
+    "afeta": "Não muda nada no dia a dia agora, mas define quem vai votar o orçamento, os impostos e os projetos estaduais nos próximos quatro anos.",
     "fontes": [
      {
       "nome": "Diário de Goiás",
@@ -715,27 +789,7 @@
       "nome": "Jornal Goiás",
       "url": "https://www1.jornalgoias.com.br/antenado-novo-secretariado-mendanha-sem-pasta-milei-de-fora-e-morte-na-tribuna/"
      }
-    ],
-    "afeta": "Não muda nada no dia a dia agora, mas define quem vai votar o orçamento, os impostos e os projetos estaduais nos próximos quatro anos."
-   },
-   {
-    "id": "go-alego-faltas",
-    "nivel": "baixa",
-    "regiao": "Deputados e vereadores",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Alego teve 442 faltas em 2026; Paulo Cezar e Mauro Rubem lideram ausências",
-    "aconteceu": "Um levantamento do Jornal O Goiás nos registros oficiais da Assembleia, publicado neste domingo (27), contou 442 faltas dos 44 deputados que exerceram mandato em 2026, das quais 217 justificadas e 225 sem justificativa. Paulo Cezar (MDB) teve o maior número de ausências, 38, sendo 15 sem justificativa; Mauro Rubem (PT) liderou as faltas não justificadas, com 22 de 24. Também aparecem com muitas faltas sem justificativa Bia de Lima (PT), com 17, e Gustavo Sebba (PSDB), com 16; Issy Quinan (MDB) foi a todas as sessões.",
-    "importa": "A frequência é um dos poucos indicadores objetivos do trabalho em plenário. O levantamento não exclui licenças nem traz os motivos de cada ausência, e os trabalhos de 2026 terminaram em 21 de dezembro, com a aprovação do orçamento estadual.",
-    "observar": "Se os deputados citados explicam as faltas e a frequência da nova legislatura, que toma posse em 1º de fevereiro.",
-    "fontes": [
-     {
-      "nome": "Jornal O Goiás",
-      "url": "https://jornalogoias.com.br/politica/assembleia-legislativa/deputados-estaduais-faltas-sessoes-alego-2026-ranking/"
-     }
-    ],
-    "afeta": "Ajuda a saber se o deputado em quem você votou estava em plenário nas votações que definem impostos, orçamento e serviços do estado."
+    ]
    },
    {
     "id": "go-flanelinhas",
@@ -748,6 +802,7 @@
     "aconteceu": "Os vereadores de Goiânia aprovaram em segunda e última votação o projeto de Ronilson Reis (Solidariedade) que muda o Código de Posturas para multar em até R$ 2 mil guardadores de carro que constrangerem motoristas a pagar por vagas públicas, segundo o Portal 6. O texto também proíbe reservar vagas na rua com cones, caixotes ou cavaletes. Na terça (22), a Câmara já havia aprovado projeto do prefeito que multa a pichação sem autorização em um a quatro salários mínimos, segundo O Hoje.",
     "importa": "As propostas fecham o ano legislativo com regras de ordem urbana que dependem de fiscalização da prefeitura para sair do papel.",
     "observar": "A sanção ou veto de Sandro Mabel; as multas só valem depois da publicação das leis.",
+    "afeta": "Se sancionada, quem estaciona na rua ganha amparo para denunciar flanelinha que exigir pagamento e vagas bloqueadas com cones. Por enquanto, nada muda.",
     "fontes": [
      {
       "nome": "Portal 6",
@@ -757,8 +812,7 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/12/23/pichacao-em-goiania-pode-gerar-multa-de-ate-quatro-salarios-minimos/"
      }
-    ],
-    "afeta": "Se sancionada, quem estaciona na rua ganha amparo para denunciar flanelinha que exigir pagamento e vagas bloqueadas com cones. Por enquanto, nada muda."
+    ]
    },
    {
     "id": "go-loa-estado",
@@ -771,6 +825,7 @@
     "aconteceu": "A Assembleia aprovou em definitivo, na noite de segunda (21), o orçamento estadual de 2027, de R$ 54,3 bilhões, por 29 votos a 1, com o voto contrário de Antônio Gomide (PT). Prevaleceu o texto original do governo: caíram as emendas não obrigatórias do relator Wagner Camargo Neto (SD), de cerca de R$ 8 milhões, que incluíam reforço à UEG. Na mesma noite, a Casa aprovou um bônus de até R$ 3 mil para servidores da educação estadual, ligado ao Ideb.",
     "importa": "A oposição e a universidade reclamam de menos dinheiro para custeio; o governo nega cortes, diz que o orçamento total da UEG sobe 1,47% e promete suplementação ao longo do ano.",
     "observar": "A sanção de Daniel Vilela e a negociação sobre as bolsas de estudantes da UEG.",
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus.",
     "fontes": [
      {
       "nome": "O Popular",
@@ -780,8 +835,7 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-orcamento-de-r-543-bilhoes-para-2027-em-sessao-extraordinaria-e-mantem-texto-original-do-governo-907069/"
      }
-    ],
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícia, rodovias e da UEG em 2027. Se você trabalha na rede estadual de ensino, fique atento às regras do novo bônus."
+    ]
    },
    {
     "id": "go-ipva-2027",
@@ -794,6 +848,7 @@
     "aconteceu": "A Secretaria da Economia de Goiás divulgou o calendário do IPVA 2027, com vencimentos no dia 15 de cada mês para todos os finais de placa. Quem pagar em cota única até 15 de janeiro tem desconto de 8%, que pode ser somado ao do programa Nota Fiscal Goiana, de até 10%; o imposto pode ser parcelado em até dez vezes, conforme o final da placa.",
     "importa": "Para quem tem carro ou moto, a primeira decisão de 2027 é escolher entre o desconto à vista e o parcelamento, já que a cota única e a primeira parcela vencem no mesmo dia.",
     "observar": "A consulta aos valores venais e às guias no site da Economia e do Detran-GO.",
+    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana.",
     "fontes": [
      {
       "nome": "Governo de Goiás",
@@ -803,19 +858,13 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/ipva-2027-em-goias-pode-ter-descontos-acumulados-de-ate-18-entenda-o-calculo/"
      }
-    ],
-    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana."
+    ]
    }
   ],
   "agenda": [
    {
-    "data": "28 dez",
-    "item": "Prefeitura e Atende Fácil retomam o expediente após o feriado de Natal",
-    "regiao": "Goiânia"
-   },
-   {
-    "data": "Até 29 dez",
-    "item": "Aviso vermelho do Inmet de onda de calor para os 246 municípios de Goiás, até as 23h59 de terça",
+    "data": "Até 30 dez",
+    "item": "Aviso vermelho do Inmet de onda de calor para os 246 municípios de Goiás, prorrogado até as 23h59 de quarta, segundo o Diário Goianiense",
     "regiao": "Goiás"
    },
    {
@@ -835,7 +884,7 @@
    },
    {
     "data": "6 jan",
-    "item": "Começa o novo mandato de Daniel Vilela, com sessão solene na Alego; passa a valer a reforma administrativa e o novo secretariado",
+    "item": "Posse de Daniel Vilela e Luiz do Carmo às 9h30, no Plenário Iris Rezende da Alego; passam a valer a reforma administrativa e o novo secretariado",
     "regiao": "Goiás"
    },
    {
