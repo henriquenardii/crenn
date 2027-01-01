@@ -842,7 +842,8 @@ def main() -> int:
         hoje = f"{quando.day} de {MESES[quando.month - 1]}"
         if etapa in ("site", "tudo"):
             gravar_site(ed, quando)
-        if hoje not in ed["edicao"]:
+        # aceita "1º de janeiro" (ordinal do dia 1) e evita casar "11 de" com "1 de"
+        if not re.search(rf"(?<!\d){quando.day}[º°]?\s+de\s+{MESES[quando.month - 1]}\b", ed["edicao"]):
             log(f"a edição em docs/edition.json não é de hoje ({ed['edicao']}): não mando e-mail")
             return 0
         if etapa == "site":
