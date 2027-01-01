@@ -467,51 +467,6 @@
    "data": "27–28 jan",
    "item": "Cúpula do Escudo das Américas em Medellín",
    "regiao": "Colômbia / EUA"
-  },
-  {
-   "data": "31 jan",
-   "item": "Fim da suspensão dos prazos processuais no STF",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Fevereiro",
-   "item": "STF retoma os trabalhos e deve marcar o julgamento presencial do adiamento da reforma tributária; posse do novo Congresso e eleição das Mesas da Câmara e do Senado em 1º de fevereiro",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Fev–mar",
-   "item": "Plenário do STF deve decidir o que fazer com as suspeitas sobre ministros no caso Master, segundo Fachin",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "28 fev",
-   "item": "Termina o mandato interino de Catherine Pollard na ONU",
-   "regiao": "ONU"
-  },
-  {
-   "data": "1º mar",
-   "item": "Começa a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, conforme o acordo homologado por Toffoli; passa a valer o limite do Banco Central de R$ 7 mil para o uso de dinheiro recebido à noite, nos fins de semana e feriados",
-   "regiao": "Brasil"
-  },
-  {
-   "data": "Março",
-   "item": "Vence o financiamento provisório do governo americano",
-   "regiao": "EUA"
-  },
-  {
-   "data": "11 e 25 abr",
-   "item": "Primeiro e segundo turnos da eleição presidencial francesa, na nova data",
-   "regiao": "França"
-  },
-  {
-   "data": "15 abr",
-   "item": "Prazo fixado por Israel para o desarmamento do Hamas pelo Conselho da Paz",
-   "regiao": "Israel / Gaza"
-  },
-  {
-   "data": "10 jul",
-   "item": "Fim da trégua comercial EUA–China, prorrogada por seis meses",
-   "regiao": "EUA / China"
   }
  ],
  "goias": {
@@ -528,7 +483,6 @@
     "aconteceu": "A chuva voltou a Goiânia na tarde de quinta (31), com granizo em pontos como o Jardim do Cerrado, temporal no Setor Oeste e água invadindo uma casa no Bairro Goiá, segundo vídeos de moradores publicados pelo Mais Goiás; não houve balanço oficial de danos. Para hoje, a previsão citada pelo Transmissão Política indica redução das chuvas na capital, sem acumulado previsto, mas com rajadas de vento de até 34 km/h; a chuva deve voltar no domingo (3), com 5,5 milímetros, e na segunda (4), com 7,3 milímetros. O Cimehgo atribui as chuvas irregulares a um bloqueio atmosférico e alerta para tempestades localizadas, com raios e granizo.",
     "importa": "O aviso vermelho de onda de calor do Inmet segue até as 23h59 de sábado (2), e a sexta deve ter máxima de cerca de 36°C, segundo o Mais Goiás. Calor forte por vários dias seguidos aumenta o risco para idosos, crianças e doentes crônicos.",
     "observar": "A volta da chuva no domingo e na segunda e a chegada da frente fria prevista para 4 ou 5 de janeiro.",
-    "afeta": "Beba água, evite sol forte no meio do dia e cuide de idosos e crianças. Se o tempo virar, fique longe de árvores e fios; em emergência, ligue para o Samu (192), os Bombeiros (193) ou a Defesa Civil (199).",
     "fontes": [
      {
       "nome": "Mais Goiás",
@@ -542,7 +496,8 @@
       "nome": "Transmissão Política",
       "url": "https://transmissaopolitica.com.br/cidades/2026/12/31/previsao-chuva-goiania-reveillon-2027/"
      }
-    ]
+    ],
+    "afeta": "Beba água, evite sol forte no meio do dia e cuide de idosos e crianças. Se o tempo virar, fique longe de árvores e fios; em emergência, ligue para o Samu (192), os Bombeiros (193) ou a Defesa Civil (199)."
    },
    {
     "id": "go-codigo-tributario",
@@ -555,7 +510,6 @@
     "aconteceu": "As alterações no Código Tributário de Goiânia aprovadas pela Câmara em 23 de dezembro foram publicadas no Diário Oficial do município de 29 de dezembro, segundo a Tribuna do Planalto e o Agora Tocantins. A isenção total do IPTU vale para imóvel residencial de valor venal de até R$ 185 mil, único no nome do contribuinte, com o dono inscrito no CadÚnico; quem cumpre os demais requisitos, mas não está no cadastro, terá 50% de desconto. Nos dois casos, fica isento da taxa do lixo. O texto também troca a Selic pelo IPCA na correção dos tributos e limita as multas a 75% do tributo, salvo fraude ou reincidência.",
     "importa": "A prefeitura diz que a mudança amplia o IPTU Social e facilita a regularização de débitos; na votação, Coronel Urzêda (PL) e Kátia Maria (PT) votaram contra e disseram que dezenas de milhares de famílias perderão a isenção integral, segundo O Popular. A reportagem da Tribuna diz que a prefeitura ainda não esclareceu se o contribuinte precisa fazer um pedido nem a data exata de aplicação.",
     "observar": "As orientações da Secretaria da Fazenda sobre como manter o benefício e a emissão dos carnês do IPTU 2027.",
-    "afeta": "Se você hoje não paga IPTU pelo programa social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o imposto subir.",
     "fontes": [
      {
       "nome": "Tribuna do Planalto",
@@ -569,7 +523,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/vereadores-aprovam-atualizac-o-no-codigo-tributario-de-goiania-com-emenda-que-isenta-taxa-para-eventos-em-parques-1.3494726"
      }
-    ]
+    ],
+    "afeta": "Se você hoje não paga IPTU pelo programa social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o imposto subir."
    },
    {
     "id": "go-vilela-posse",
@@ -582,7 +537,6 @@
     "aconteceu": "O governo de Goiás divulgou na quarta (30) como será a posse de Daniel Vilela (MDB) e do vice Luiz do Carmo (PSD) para o novo mandato: em 6 de janeiro, às 9h30, no Plenário Iris Rezende da Assembleia, conduzida pelo presidente Bruno Peixoto, segundo o portal goias.gov.br e o Transmissão Política. Na chegada, os dois recebem honras militares; a cerimônia terá discursos de representantes da base e da oposição e o primeiro discurso de Vilela empossado, seguido de entrevista coletiva. A TV Assembleia transmite ao vivo pela TV, pelo YouTube, pelo site da Alego e pelo aplicativo Deputados Aqui, e haverá telões no saguão da Casa.",
     "importa": "Será a primeira posse de governador de Goiás em 6 de janeiro, data fixada pela Emenda Constitucional 111. Vilela já apresentou os 42 nomes do primeiro escalão, com Renata Noleto (Economia), Rasivel Reis (Saúde) e Renato Brum (Segurança) mantidos; levantamento da coluna de Cileide Alves, no O Popular, aponta que só 7 dos 42 são mulheres.",
     "observar": "O discurso de posse, a entrada em vigor da reforma administrativa e a posse dos 41 deputados estaduais em 1º de fevereiro.",
-    "afeta": "Quem quiser acompanhar pode ir à Assembleia ou assistir pela TV Assembleia e pela internet. São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia.",
     "fontes": [
      {
       "nome": "Governo de Goiás",
@@ -596,7 +550,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/opiniao/coluna-da-cileide/homens-s-o-83-e-mulheres-so-16-7-da-equipe-do-governo-de-daniel-vilela-1.3496068"
      }
-    ]
+    ],
+    "afeta": "Quem quiser acompanhar pode ir à Assembleia ou assistir pela TV Assembleia e pela internet. São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia."
    },
    {
     "id": "go-loa-estado",
@@ -609,7 +564,6 @@
     "aconteceu": "O governo de Goiás publicou a Lei Orçamentária de 2027 (Lei 24.723), sancionada pelo governador Daniel Vilela (MDB), com receitas e despesas de R$ 54,3 bilhões, segundo o Transmissão Política na quinta (31). São R$ 35,27 bilhões do orçamento fiscal, R$ 17,64 bilhões da seguridade social, que inclui a saúde, e R$ 1,38 bilhão de investimentos das estatais não dependentes; a reportagem não menciona vetos. O texto, aprovado pela Alego em 21 de dezembro por 29 votos a 1, com o voto contrário de Antônio Gomide (PT), manteve a proposta original do governo, sem as emendas do relator que reforçavam a UEG.",
     "importa": "A oposição e a universidade reclamam de pouco dinheiro para o custeio da UEG; o governo nega cortes, diz que o orçamento total da universidade sobe 1,47% e promete suplementação. A lei autoriza o Executivo a abrir créditos suplementares ao longo do ano, com fontes como excesso de arrecadação e superávit de 2026.",
     "observar": "A divulgação dos anexos detalhados pela Secretaria da Economia e a negociação sobre as bolsas dos estudantes da UEG.",
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícias, rodovias e da UEG em 2027, o primeiro ano do novo mandato de Vilela.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -623,7 +577,8 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-orcamento-de-r-543-bilhoes-para-2027-em-sessao-extraordinaria-e-mantem-texto-original-do-governo-907069/"
      }
-    ]
+    ],
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícias, rodovias e da UEG em 2027, o primeiro ano do novo mandato de Vilela."
    },
    {
     "id": "go-loa-goiania",
@@ -636,7 +591,6 @@
     "aconteceu": "O prefeito Sandro Mabel (União Brasil) sancionou na quarta (30) a Lei Orçamentária de 2027 (Lei 11.790/2026), com receitas e despesas de R$ 11,739 bilhões, sendo R$ 7,567 bilhões do orçamento fiscal e R$ 4,171 bilhões da seguridade social, segundo o Jornal Opção. Mabel vetou integralmente seis artigos, do 17 ao 22; a reportagem não informa o conteúdo dos artigos vetados nem a justificativa. A lei mantém a autorização para a prefeitura abrir créditos suplementares por decreto de até 23% do orçamento, cerca de R$ 2,7 bilhões, e vale a partir desta sexta (1º). Saúde (R$ 2,414 bilhões) e Educação (R$ 2,412 bilhões) têm as maiores fatias, e os vereadores indicaram R$ 198,7 milhões em emendas impositivas.",
     "importa": "A oposição critica a margem de 23% para remanejar o orçamento sem passar pela Câmara, segundo a CBN Goiânia. Os vetos voltam à Câmara, que pode mantê-los ou derrubá-los depois do recesso.",
     "observar": "A publicação dos vetos no Diário Oficial, com os motivos, e a análise pela Câmara a partir de fevereiro.",
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em R$ 4,30 em 2027.",
     "fontes": [
      {
       "nome": "Jornal Opção",
@@ -650,7 +604,8 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/politica/orcamento-de-2027-e-aprovado-pela-camara-de-goiania-com-receita-e-despesa-de-r-11-7-bilh-es-1.3494686"
      }
-    ]
+    ],
+    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em R$ 4,30 em 2027."
    },
    {
     "id": "go-camara-posse-thialu",
@@ -663,7 +618,6 @@
     "aconteceu": "O vereador Thialu Guiotti (Avante), eleito por unanimidade, toma posse na presidência da Câmara de Goiânia na segunda (4), às 9h, e às 14h haverá sessão extraordinária, em pleno recesso, com quatro projetos, segundo O Hoje: o da Mesa que cria 120 cargos comissionados e dá reajuste de 12,38% aos servidores efetivos, a regularização de pequenas áreas públicas ocupadas por comércios, a permuta de um terreno municipal e mudanças na Comissão de Projetos Culturais. Se todos os cargos forem preenchidos, o custo extra será de cerca de R$ 692 mil por mês, sem encargos, segundo o Jornal Opção. Guiotti disse que a cidade não pode esperar o fim do recesso para votar projetos parados há meses.",
     "importa": "Ele promete apresentar em até 40 dias um cronograma para chamar os aprovados no concurso da Casa, que tem 62 vagas imediatas e 315 de cadastro de reserva, com prioridade sobre os comissionados, e afirma que a Câmara manterá autonomia para fiscalizar o prefeito Sandro Mabel. Guiotti sucede Romário Policarpo (Cidadania), que comandou a Casa por oito anos e vai para a Assembleia.",
     "observar": "A votação de 4 de janeiro, a posse dos suplentes em fevereiro e o fim do recesso, em 10 de fevereiro.",
-    "afeta": "A despesa extra com cargos sai do orçamento da Câmara, pago com impostos dos goianienses; quem passou no concurso da Casa deve acompanhar o cronograma prometido.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -677,7 +631,8 @@
       "nome": "Brasil em Folhas",
       "url": "https://brasilemfolhas.com.br/2026/12/thialu-guiotti-assume-camara-de-goiania-com-sessoes-extraordinarias/"
      }
-    ]
+    ],
+    "afeta": "A despesa extra com cargos sai do orçamento da Câmara, pago com impostos dos goianienses; quem passou no concurso da Casa deve acompanhar o cronograma prometido."
    },
    {
     "id": "go-habite-se",
@@ -690,7 +645,6 @@
     "aconteceu": "Terminou na quarta (30) o prazo para proprietários de imóveis em Goiânia garantirem a dispensa temporária do Certificado de Conclusão de Obra, o Habite-se, na averbação de construções nos cartórios, segundo a Prensa Mercosur e O Hoje. Pela regra de transição, certidões de dados cadastrais emitidas até a quarta, ou depois dela a partir de pedidos de alteração cadastral protocolados na Secretaria da Fazenda até aquele dia, ainda poderão ser usadas sem o documento. A partir de 4 de janeiro, o Habite-se passa a ser exigido nos cartórios de registro de imóveis da capital.",
     "importa": "A exigência busca regularizar o cadastro imobiliário, mas pode encarecer e atrasar a venda ou o financiamento de imóveis com construções não regularizadas. O protocolo sozinho não basta: é preciso levar ao cartório a certidão emitida pela Sefaz. A lei federal prevê dispensa para alguns casos, como certas construções residenciais de baixa renda.",
     "observar": "Como os cartórios vão aplicar a regra a partir de 4 de janeiro e se a prefeitura volta a mexer no prazo, já adiado duas vezes.",
-    "afeta": "Quem protocolou o pedido até a quarta (30) deve acompanhar a emissão da certidão na Sefaz; quem não protocolou vai precisar do Habite-se para registrar a construção em cartório a partir de 4 de janeiro.",
     "fontes": [
      {
       "nome": "Prensa Mercosur",
@@ -700,7 +654,8 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/11/11/goiania-exigira-habite-se-para-averbacao-de-construcoes-a-partir-de-janeiro-de-2027/"
      }
-    ]
+    ],
+    "afeta": "Quem protocolou o pedido até a quarta (30) deve acompanhar a emissão da certidão na Sefaz; quem não protocolou vai precisar do Habite-se para registrar a construção em cartório a partir de 4 de janeiro."
    },
    {
     "id": "go-mabel-reforma",
@@ -713,7 +668,6 @@
     "aconteceu": "O prefeito Sandro Mabel (União Brasil) dedica os últimos dias de dezembro a avaliar o desempenho de cada secretário e discute a criação de uma nova secretaria para melhorar a gestão, sobretudo das licitações, além de possíveis fusões de pastas, segundo a Tribuna do Planalto, com base em reportagens do Jornal Opção. Entre quatro e cinco integrantes do primeiro escalão podem ser trocados, e a pasta da Mulher, Assistência Social e Direitos Humanos, comandada por Erizânia Freitas, está entre as que podem mudar; nenhuma troca foi anunciada oficialmente. Mabel completou 68 anos na quinta (31) e recebeu nesta semana apoio de Gustavo Mendanha e de Thialu Guiotti a uma eventual candidatura à reeleição em 2028. Em vídeo de fim de ano publicado na quinta (31), Mabel disse ter encontrado a prefeitura com dívidas acima de R$ 5 bilhões e comemorou superávit de mais de R$ 1 bilhão e a melhora na limpeza da cidade, segundo a Tribuna do Planalto.",
     "importa": "A reforma define quem vai tocar as obras e os serviços prometidos até 2028. Mabel chega ao fim do segundo ano com 54,3% de aprovação no Instituto Directa, mas outros institutos mostram números menos favoráveis, como o Paraná Pesquisas, que registrou 56,3% de desaprovação em dezembro.",
     "observar": "O anúncio das trocas no secretariado e a reação dos partidos da base na Câmara.",
-    "afeta": "Ainda não muda nada no dia a dia, mas as trocas podem afetar o ritmo de áreas como assistência social, licitações de obras e serviços da prefeitura em 2027.",
     "fontes": [
      {
       "nome": "Tribuna do Planalto",
@@ -727,7 +681,8 @@
       "nome": "Tribuna do Planalto",
       "url": "https://tribunadoplanalto.com.br/mabel-diz-que-goiania-esta-mais-limpa-ja-temos-ate-canteiro-de-flores/"
      }
-    ]
+    ],
+    "afeta": "Ainda não muda nada no dia a dia, mas as trocas podem afetar o ritmo de áreas como assistência social, licitações de obras e serviços da prefeitura em 2027."
    },
    {
     "id": "go-reveillon-servicos",
@@ -740,7 +695,6 @@
     "aconteceu": "Com o feriado desta sexta (1º), a maior parte das repartições municipais e estaduais fica fechada, e o expediente da prefeitura volta na segunda (4), segundo a Prefeitura de Goiânia. Unidades do Vapt Vupt, do Detran-GO e da AGR fecham em 31 de dezembro e 1º de janeiro, o Procon Goiás volta em 4 de janeiro e a Ceasa mantém a venda de produtos, segundo O Hoje. Cais, UPAs e o Pronto Socorro Psiquiátrico funcionam 24 horas, os oito Centros Municipais de Vacinação abrem das 8h às 18h, a coleta de lixo segue normal e o Atende Fácil só reabre na segunda. O Parque Mutirama abre de hoje a domingo (3), das 18h às 23h, segundo o Encontra Goiânia.",
     "importa": "Quem precisa resolver pendências em órgãos públicos terá de esperar até 4 de janeiro. Nos shoppings, em 1º de janeiro, só a praça de alimentação abre, das 12h às 22h, segundo O Hoje.",
     "observar": "O movimento nas unidades de saúde durante o calor do feriado.",
-    "afeta": "Em emergência, procure Cais e UPAs, abertos 24 horas; Atende Fácil, Vapt Vupt e Detran só voltam na segunda, 4 de janeiro.",
     "fontes": [
      {
       "nome": "Prefeitura de Goiânia",
@@ -754,7 +708,8 @@
       "nome": "Encontra Goiânia",
       "url": "https://www.encontragoiania.com/feriado-de-reveillon-em-goiania-veja-o-que-funciona/"
      }
-    ]
+    ],
+    "afeta": "Em emergência, procure Cais e UPAs, abertos 24 horas; Atende Fácil, Vapt Vupt e Detran só voltam na segunda, 4 de janeiro."
    },
    {
     "id": "go-alego-presidencia",
@@ -767,7 +722,6 @@
     "aconteceu": "O deputado estadual eleito e vereador de Goiânia Lucas Kitão (Mobiliza), escolhido por Daniel Vilela para a Secretaria de Esporte e Lazer a partir de 6 de janeiro, vai deixar temporariamente o cargo no fim do mês para tomar posse na Assembleia em 1º de fevereiro e votar em Issy Quinan (MDB) para a presidência da Casa, segundo a Folha Z. Depois da votação, ele se licencia e volta à secretaria, e a vaga fica com o suplente Major Eldecirio. Issy reúne 34 dos 41 deputados eleitos, segundo o Transmissão Política e o Mais Goiás; Jamil Calife (PP) mantém a candidatura.",
     "importa": "Com apoio de quase toda a Casa, Issy deve suceder Bruno Peixoto, que vai para a Câmara dos Deputados, e a base de Vilela tende a controlar a Mesa e as comissões que votam orçamento e projetos do governo. A legislatura que termina promulgou 16 emendas à Constituição estadual, igualando o recorde da Casa, segundo a coluna Giro, do O Popular.",
     "observar": "A posse e a eleição da Mesa em 1º de fevereiro e se Issy chega à unanimidade com o apoio do PT.",
-    "afeta": "Não muda nada no dia a dia agora, mas define quem vai comandar a votação do orçamento, dos impostos e dos projetos estaduais nos próximos dois anos.",
     "fontes": [
      {
       "nome": "Folha Z",
@@ -781,7 +735,8 @@
       "nome": "O Popular (Giro)",
       "url": "https://opopular.com.br/opiniao/coluna-giro/alego-iguala-recorde-de-emendas-constitucionais-na-ultima-legislatura-1.3496466"
      }
-    ]
+    ],
+    "afeta": "Não muda nada no dia a dia agora, mas define quem vai comandar a votação do orçamento, dos impostos e dos projetos estaduais nos próximos dois anos."
    },
    {
     "id": "go-inflacao-goiania",
@@ -794,7 +749,6 @@
     "aconteceu": "Pelo IPCA-15, a prévia da inflação divulgada pelo IBGE em 23 de dezembro, os preços em Goiânia subiram 6,29% em 12 meses, o maior índice entre as 11 áreas pesquisadas no país, contra 5,08% na média nacional, segundo o Enquanto Isso em Goiás. Só em dezembro, a alta na capital foi de 1,14%, quase o dobro dos 0,67% do Brasil. Em novembro, Goiânia já tinha registrado a maior alta de alimentos e bebidas entre as áreas pesquisadas, 2,33%, segundo o Mais Goiás.",
     "importa": "A inflação acima da média corrói mais rápido o poder de compra de quem mora na capital, sobretudo das famílias de menor renda, que gastam mais com comida.",
     "observar": "O IPCA fechado de dezembro, que o IBGE divulga em janeiro.",
-    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter.",
     "fontes": [
      {
       "nome": "Enquanto Isso em Goiás",
@@ -804,7 +758,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/alimentos-e-bebidas-sobem-233-em-goiania-maior-alta-entre-areas-pesquisadas-pelo-ibge/"
      }
-    ]
+    ],
+    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter."
    },
    {
     "id": "go-ipva-2027",
@@ -817,7 +772,6 @@
     "aconteceu": "A Secretaria da Economia de Goiás divulgou o calendário do IPVA 2027, com vencimentos no dia 15 de cada mês para todos os finais de placa. Quem pagar em cota única até 15 de janeiro tem desconto de 8%, que pode ser somado ao do programa Nota Fiscal Goiana, de até 10%; o imposto pode ser parcelado em até dez vezes, conforme o final da placa.",
     "importa": "Para quem tem carro ou moto, a primeira decisão de 2027 é escolher entre o desconto à vista e o parcelamento, já que a cota única e a primeira parcela vencem no mesmo dia.",
     "observar": "A consulta aos valores venais e às guias no site da Economia e do Detran-GO.",
-    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana.",
     "fontes": [
      {
       "nome": "Governo de Goiás",
@@ -827,7 +781,8 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/ipva-2027-em-goias-pode-ter-descontos-acumulados-de-ate-18-entenda-o-calculo/"
      }
-    ]
+    ],
+    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana."
    }
   ],
   "agenda": [
