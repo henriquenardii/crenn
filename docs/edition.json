@@ -1,67 +1,119 @@
 {
  "saudacao": "Bom dia",
- "edicao": "Sexta-feira, 1º de janeiro de 2027",
- "atualizado": "1 jan 2027, 06h16 (Brasília)",
- "numero": 52,
- "resumo": "O ano começa com explosões relatadas durante a madrugada no sul do Irã, que Washington e Teerã negam ter sido um ataque americano, enquanto Trump diz esperar que a família Castro deixe Cuba e a trégua de Ano-Novo na Ucrânia se mantém em grande parte. No Brasil, passa a valer hoje o salário mínimo de R$ 1.743, e o país entra na semana da posse de Lula, marcada para segunda (5), com a defesa de Bolsonaro preparando recurso contra a manutenção da pena.",
+ "edicao": "Sábado, 2 de janeiro de 2027",
+ "atualizado": "2 jan 2027, 06h15 (Brasília)",
+ "numero": 54,
+ "resumo": "A noite foi de guerra: EUA e Israel retomaram os ataques ao Irã, mirando o líder supremo Mojtaba Khamenei, cujo paradeiro é incerto, e o Irã revidou com mísseis contra Israel e bases no Golfo, com um morto em Dubai. Na Ucrânia, a Rússia lançou mais de 100 drones logo depois do fim da trégua de Ano-Novo, e Gaza teve o dia mais letal sob o novo governo israelense. No Brasil, a três dias da posse, Lula terá 170 delegações estrangeiras, com China e Rússia mandando enviados de nível mais alto que os EUA.",
  "historias": [
   {
-   "id": "ira-explosoes-virada",
+   "id": "ira-guerra-retomada",
    "nivel": "alta",
    "regiao": "Conflitos e geopolítica",
    "paises": [
-    "ir",
     "us",
-    "il"
+    "il",
+    "ir"
    ],
-   "titulo": "Explosões são relatadas no sul do Irã na virada; EUA negam ataque e Teerã nega danos",
-   "aconteceu": "Por volta das 2h30 desta sexta (1º) no horário iraniano, a imprensa local relatou explosões em Bandar Abbas e na ilha de Qeshm, perto do Estreito de Ormuz, e também nas regiões de Bushehr e Isfahan, segundo o JNS e o Jerusalem Post. Um funcionário da Casa Branca chamou os relatos de notícia falsa e disse que não houve ataques americanos nem, pelo que Washington sabe, de outros países; oficiais do Comando Central deram a mesma versão ao Jerusalem Post. O governo da província de Hormozgan negou, pela agência estatal IRNA, que o aeroporto de Bandar Abbas tenha sido atingido e pediu que a população ignore informações não confirmadas. Até a manhã desta sexta, a causa das explosões não estava esclarecida e não havia registro de vítimas. Na chegada à festa de Ano-Novo em Mar-a-Lago, Trump disse que não há nada iminente, mas que o Irã está se comportando mal.",
-   "importa": "Os relatos chegam um dia depois de Trump dizer ao Axios que ainda não decidiu se retoma grandes ataques, com o Pentágono já tendo opções prontas, e de o chanceler Abbas Araghchi avisar que as Forças Armadas iranianas estão em alerta máximo. Israel elevou a prontidão de suas forças, e qualquer novo ataque reabriria a fase mais intensa da guerra iniciada em fevereiro.",
-   "observar": "A explicação oficial para as explosões, qualquer anúncio da Casa Branca e a entrada em vigor, hoje, da proibição iraniana de passagem por Ormuz a navios que atracarem em portos de Israel.",
+   "urgente": true,
+   "reacao": "susto",
+   "titulo": "EUA e Israel retomam ataques ao Irã e miram o líder supremo; Irã revida",
+   "aconteceu": "Na noite desta sexta (1º), horário de Brasília, EUA e Israel lançaram uma nova ofensiva conjunta contra o Irã, a primeira grande operação desde a trégua informal de julho, atingindo alvos militares e nucleares e altos dirigentes. Segundo quatro pessoas a par da operação ouvidas pela AP, Israel mirou o líder supremo, o aiatolá Mojtaba Khamenei, cujo paradeiro não era conhecido; a mídia iraniana relatou as mortes de Saeed Jalili e Ali Bagheri Kani, e Trump disse ver uma chance de 50-50, talvez 70-30, de Khamenei ter sido atingido, informações ainda não confirmadas de forma independente. Durante a madrugada, o Irã disparou sucessivas ondas de mísseis contra Israel e disse ter atingido bases em Arábia Saudita, Kuwait e Emirados; em Dubai, destroços de uma interceptação mataram uma pessoa e feriram duas, segundo o governo local citado pelo Haaretz. A mídia iraniana fala em ao menos dois mortos, entre eles uma criança pequena, no primeiro dia de ataques, e o espaço aéreo do país fica fechado até domingo.",
+   "importa": "A guerra, iniciada em fevereiro de 2026, estava num impasse em torno do Estreito de Ormuz, com bloqueio americano aos portos iranianos e ataques do Irã a petroleiros, incluindo os navios que o Irã disse terem batido em minas nesta semana. Trump disse não estar em busca de um acordo e ameaçou destruir a infraestrutura de energia iraniana se o Irã atacar a do Golfo, e a AP informa que os EUA se preparam para dias de bombardeios; a retomada abre um choque com o Congresso de maioria democrata, que promete cortar o dinheiro da guerra. Para o Brasil, o maior risco é uma nova alta do petróleo e dos combustíveis.",
+   "observar": "Se o Irã confirma a situação de Mojtaba Khamenei, a escala da retaliação contra Israel e os países do Golfo, a reação do petróleo na abertura dos mercados na segunda (4), a posse do novo Congresso americano no domingo (3) e uma eventual nota do Itamaraty, que condenou a ofensiva de fevereiro.",
    "fontes": [
     {
-     "nome": "JNS",
-     "url": "https://www.jns.org/news/u-s-news/us-denies-involvement-in-reported-explosions-in-iran"
+     "nome": "AP (via KSAT)",
+     "url": "https://www.ksat.com/news/politics/2027/01/02/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/"
     },
     {
-     "nome": "Yahoo News (Jerusalem Post)",
-     "url": "https://www.yahoo.com/news/world/articles/explosions-reported-near-bandar-abbas-233600773.html"
+     "nome": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/iran-retaliates-as-u-s-israeli-strikes-targeting-its-leadership-reignite-war/000001a2-d520-d295-a7ef-dfe960d40000"
     },
     {
-     "nome": "Axios",
-     "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+     "nome": "Military Times (Reuters)",
+     "url": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
     }
    ]
   },
   {
-   "id": "lula-ministerio-reacoes",
+   "id": "lula-posse-preparativos",
    "nivel": "alta",
    "regiao": "Brasil",
    "paises": [
     "br"
    ],
-   "titulo": "Esplanada de 41 ministros sai sob críticas à escolha do advogado de Lulinha para a Justiça",
-   "aconteceu": "Um dia depois de completar o ministério do quarto mandato, Lula publicou na quinta (31) um vídeo com votos de um 2027 de paz, respeito e união familiar. A equipe de 41 pastas reúne 18 filiados ao PT, representantes de oito partidos e nomes do mercado, da diplomacia e das Forças Armadas, segundo a Revista Fórum; entre os nomes do centro estão Isnaldo Bulhões (MDB) nas Relações Institucionais, Domingos Neto (PSD) na Agricultura e João Campos (PSB) na Ciência e Tecnologia, segundo a TV Brasil. A escolha de Marco Aurélio de Carvalho para a Justiça concentra as críticas: parlamentares do PL e do Novo lembram que ele advogou para Fábio Luís Lula da Silva, o Lulinha, investigado em inquéritos ligados ao caso do INSS, e ministros do STF resistem à proposta de reforma do Judiciário do grupo Prerrogativas, que ele coordena, segundo a Gazeta do Povo.",
-   "importa": "Com a criação do Ministério da Segurança Pública, a principal tarefa da Justiça será a reforma do Judiciário, que depende de diálogo com o STF e com os presidentes da Câmara e do Senado, que, segundo a imprensa, resistem ao nome. O governo aposta na aliança ampliada com MDB, PSD e PSB no primeiro escalão para garantir votos no Congresso.",
-   "observar": "A publicação das nomeações e a posse coletiva dos 41 ministros em 5 de janeiro, no Planalto.",
+   "titulo": "Posse de Lula terá 170 delegações; China e Rússia enviam escalão mais alto que os EUA",
+   "aconteceu": "A três dias da posse, marcada para terça (5), a organização informa 170 delegações de 133 países e 37 organismos internacionais, segundo a TV Sim Brasil. Segundo o g1, citado pela SpaceMoney, a China enviará um vice-premiê e a Rússia, o presidente da Duma, enquanto os EUA mandarão um secretário adjunto, além do embaixador. A presidente interina da Venezuela, Delcy Rodríguez, confirmou presença; Javier Milei não foi convidado e Daniel Ortega não irá. Na sexta (1º), Lula disse que o quarto mandato terá o povo como protagonista, e a Esplanada dos Ministérios já está fechada ao trânsito até quarta (6). O operário ferido na queda de uma coluna do parlatório, na quinta (31), segue em observação, e a Polícia Federal fará perícia.",
+   "importa": "Será a primeira posse presidencial em 5 de janeiro, data fixada pela Emenda Constitucional 111, e Lula dará posse no mesmo dia aos 41 ministros. O peso das delegações é lido como sinal da política externa do novo mandato, num momento de atrito com Washington por tarifas e pelos ataques a Cuba e, agora, ao Irã; a escolha de Marco Aurélio de Carvalho para a Justiça segue criticada pela oposição, e o governo defende o nome.",
+   "observar": "O discurso de posse no Congresso, se a guerra no Irã muda a lista de chefes de Estado presentes e o resultado da perícia da PF.",
    "fontes": [
     {
+     "nome": "SpaceMoney (citando o g1)",
+     "url": "https://www.spacemoney.com.br/politica/posse-lula-delegacoes-china-russia-eua"
+    },
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2027/01/02/venezuela-confirma-presenca-posse-lula-milei-ortega-ficam-fora"
+    },
+    {
      "nome": "Revista Fórum",
-     "url": "https://revistaforum.com.br/politica/lula-ministros/"
+     "url": "https://revistaforum.com.br/politica/lula-quarto-mandato-povo-protagonista"
+    }
+   ]
+  },
+  {
+   "id": "ldo-2027-vetos",
+   "nivel": "alta",
+   "regiao": "Brasil",
+   "paises": [
+    "br"
+   ],
+   "titulo": "Lula veta 97 trechos da LDO e põe Congresso e Judiciário nos bloqueios de gastos",
+   "aconteceu": "Em edição extra do Diário Oficial de quinta (31), Lula vetou 97 trechos da Lei de Diretrizes Orçamentárias de 2027, segundo o Diário do Grande ABC. O principal derruba o dispositivo que livrava Legislativo, Judiciário, Ministério Público da União e Defensoria dos bloqueios feitos para cumprir a meta fiscal; com o veto, esses órgãos voltam a dividir o contingenciamento com os ministérios. Também caíram a proteção contra cortes para universidades, institutos federais, agências reguladoras e Embrapa, e o trecho que deixava deputados e senadores não reeleitos no comando de suas emendas individuais, segundo o Diário Carioca. A LDO fixa como meta um superávit primário de R$ 73,2 bilhões, com tolerância de R$ 36,6 bilhões a R$ 109,8 bilhões.",
+   "importa": "O governo alega que isentar os demais Poderes feria o interesse público e concentraria o ajuste em políticas do Executivo; para o Planalto, o trecho das emendas tiraria dos novos parlamentares, que tomam posse em 1º de fevereiro, o poder de decidir. Os vetos abrem a primeira queda de braço do novo mandato com um Congresso que ampliou o peso das emendas no orçamento.",
+   "observar": "A reação dos presidentes da Câmara e do Senado e a análise dos vetos em sessão conjunta depois do recesso; para derrubá-los são necessários 257 deputados e 41 senadores.",
+   "fontes": [
+    {
+     "nome": "Diário do Grande ABC",
+     "url": "https://www.dgabc.com.br/Noticia/4377365/lula-veta-trecho-da-ldo-que-livrava-judiciario-e-legislativo-de-cortes"
     },
     {
-     "nome": "TV Brasil",
-     "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/presidente-lula-anuncia-os-nomes-de-mais-21-ministros"
+     "nome": "Diário Carioca",
+     "url": "https://www.diariocarioca.com/2027/01/01/politica/lula-veta-trecho-ldo-emendas/"
+    }
+   ]
+  },
+  {
+   "id": "ucrania-tregua",
+   "nivel": "alta",
+   "regiao": "Conflitos e geopolítica",
+   "paises": [
+    "ua",
+    "ru",
+    "us"
+   ],
+   "titulo": "Fim da trégua: Rússia lança mais de 100 drones e mísseis contra a Ucrânia",
+   "aconteceu": "Logo depois do fim da trégua de Ano-Novo, na noite de sexta (1º), a Rússia atacou a Ucrânia com 107 drones, 46 deles a jato, e mísseis guiados Kh-59/69, segundo a Força Aérea ucraniana; 92 drones foram derrubados ou neutralizados, e houve impactos em nove locais, segundo o Ukrainska Pravda. Neste sábado, Kiev disse que ataques russos durante a pausa mataram 16 pessoas, entre elas uma criança, número maior que os seis mortos informados na sexta, segundo a AFP, reproduzida pelo 24 News. A Ucrânia contou 9.775 violações russas, e a Rússia acusou Kiev de 4.007.",
+   "importa": "A trégua de 48 horas, mediada pelos EUA, foi a segunda de três pausas negociadas em Abu Dhabi e evitou grandes ataques aéreos, mas não freou os combates no front. A volta imediata dos bombardeios mostra a fragilidade das conversas lideradas pela Casa Branca, a pouco mais de um mês do quinto aniversário da guerra.",
+   "observar": "A terceira trégua, do Natal ortodoxo, de 6 a 8 de janeiro, e a troca de 500 prisioneiros de cada lado prevista para por volta de 7 de janeiro.",
+   "fontes": [
+    {
+     "nome": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070418/"
     },
     {
-     "nome": "Gazeta do Povo",
-     "url": "https://www.gazetadopovo.com.br/republica/advogado-de-lulinha-na-justica-coroa-uso-da-maquina-estatal-em-causa-propria/"
+     "nome": "LB.ua",
+     "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+    },
+    {
+     "nome": "24 News (AFP)",
+     "url": "https://www.24newshd.tv/02-Jan-2027/fragile-new-year-truce-ukraine-russia-comes-end"
     }
    ]
   },
   {
    "id": "bolsonaro-recurso",
-   "nivel": "alta",
+   "nivel": "media",
    "regiao": "Brasil",
    "paises": [
     "br"
@@ -86,29 +138,55 @@
    ]
   },
   {
-   "id": "ucrania-tregua",
-   "nivel": "alta",
+   "id": "gaza-ano-novo",
+   "nivel": "media",
    "regiao": "Conflitos e geopolítica",
    "paises": [
-    "ua",
-    "ru"
+    "ps",
+    "il"
    ],
-   "titulo": "Trégua de Ano-Novo se mantém em grande parte na Ucrânia, apesar de acusações de violação",
-   "aconteceu": "A trégua de 48 horas mediada pelos EUA parecia se manter em grande parte na virada, e repórteres da AFP em Kiev não ouviram sirenes de ataque aéreo durante a pausa, segundo o Taipei Times. O Exército ucraniano disse que violações russas mataram seis civis e feriram 15, incluindo um adolescente atingido por drone num carro em Kharkiv, enquanto Moscou registrou 420 violações ucranianas, mas admitiu menor intensidade de fogo em toda a frente, segundo a RTÉ. Os dois países concluíram na quinta (31) a maior série de trocas de prisioneiros da guerra, com mais 350 de cada lado. Em mensagens de Ano-Novo, Vladimir Putin elogiou as tropas russas e Volodymyr Zelensky exaltou os drones e mísseis ucranianos, segundo a France 24 e o Japan Times.",
-   "importa": "É a segunda de três pausas de Natal e Ano-Novo negociadas pelos EUA, mas não houve avanço rumo a um acordo de paz. Antes da trégua, ataques dos dois lados deixaram mais de 20 mortos, entre eles 21 na cidade russa de Lgov, segundo autoridades russas; os dois lados negam atacar civis.",
-   "observar": "O fim da trégua às 18h01 de hoje (Brasília), a pausa do Natal ortodoxo, de 6 a 8 de janeiro, e nova troca de 500 por 500 prevista para por volta de 7 de janeiro.",
+   "titulo": "Ataques israelenses matam ao menos 18 em Gaza, o dia mais letal sob o novo governo",
+   "aconteceu": "Autoridades de Gaza disseram que ataques israelenses mataram ao menos 18 pessoas nesta sexta (1º), entre elas duas crianças, segundo a AFP, reproduzida pelo Malay Mail; o jornal paquistanês Dawn fala em 20 mortos. Na Cidade de Gaza, o socorrista Waleed al-Khalili e familiares, entre eles um adolescente de 15 anos e uma criança de 4, estavam entre sete mortos por artilharia no bairro de Tuffah. O Exército israelense disse ter feito vários ataques e eliminado mais de cinco terroristas, entre eles um atirador que teria participado do 7 de Outubro.",
+   "importa": "Foi o dia mais letal desde a posse do governo de Gadi Eisenkot, em dezembro, e o total de mortos em Gaza desde outubro de 2023 passou de 75 mil, segundo as autoridades locais, controladas pelo Hamas. Israel cobra o desarmamento do Hamas, com prazo até 15 de abril, enquanto chuva e frio pioram as condições nos acampamentos.",
+   "observar": "A visita de Jared Kushner a Israel no início de janeiro, a nova rodada de conversas com o Hamas no Cairo e o efeito da retomada da guerra com o Irã sobre Gaza.",
    "fontes": [
     {
-     "nome": "RTÉ (AFP)",
-     "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+     "nome": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2027/01/02/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children/249246"
     },
     {
-     "nome": "Taipei Times (AFP)",
-     "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428"
+     "nome": "Dawn",
+     "url": "https://epaper.dawn.com/DetailImage.php?StoryImage=02_01_2027_012_007"
     },
     {
-     "nome": "France 24",
-     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
+     "nome": "Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/israeli-strikes-kill-least-14-marking-stark-beginning-palestinians/"
+    }
+   ]
+  },
+  {
+   "id": "eua-canada-tarifas",
+   "nivel": "media",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "us"
+   ],
+   "titulo": "Trump eleva para 35% a tarifa sobre carros e autopeças do Canadá",
+   "aconteceu": "Trump assinou na quinta (31) uma proclamação que eleva de 25% para 35% a tarifa sobre carros de passeio importados do Canadá e estende a mesma taxa às principais autopeças, segundo a ABC News. A alta entra em vigor até uma semana depois da publicação do aviso do Departamento de Comércio no Federal Register, que ainda não havia saído na manhã desta sexta (1º), segundo a consultoria Corp-Intl. No texto, Trump diz que o Canadá se aproveita dos EUA há anos e que, sem as tarifas, o país perderia o interesse em negociar. A taxa é menor que os 50% que ele havia ameaçado em agosto.",
+   "importa": "A medida aprofunda a guerra comercial com o principal parceiro dos EUA e atinge uma indústria automotiva integrada dos dois lados da fronteira; ela veio um dia depois de Trump sancionar a lei que proíbe a venda de carros chineses nos EUA, segundo o Yahoo Finance.",
+   "observar": "A data de entrada em vigor, a resposta do governo de Mark Carney e o tratamento dos produtos cobertos pelo acordo EUA-México-Canadá.",
+   "fontes": [
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+    },
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-raises-tariffs-canadian-cars-162821900.html"
+    },
+    {
+     "nome": "Corp-Intl",
+     "url": "https://corp-intl.com/news/trump-canada-auto-tariffs-35-percent-proclamation"
     }
    ]
   },
@@ -119,22 +197,22 @@
    "paises": [
     "us"
    ],
-   "titulo": "Trump diz esperar que os Castro deixem Cuba e aciona lei da Guerra Fria contra Havana",
-   "aconteceu": "Ao chegar à festa de Ano-Novo em Mar-a-Lago na quinta (31), Trump disse a jornalistas que acha que a família Castro vai deixar Cuba, segundo a AFP, reproduzida pela EWN. Ele também acionou uma lei anticomunista da Guerra Fria, raramente usada, para investigar pessoas e organizações suspeitas de ligação com o governo cubano e mandou o secretário de Justiça priorizar sua aplicação, segundo a Al Jazeera. Em Havana, a virada teve canhões antiaéreos posicionados no centro da cidade, dias depois do bombardeio americano a um estaleiro militar no porto, segundo a AFP. Mais cedo, Trump disse à NBC que seu governo trabalha para retirar americanos presos na ilha.",
-   "importa": "A fala reforça a mensagem da Casa Branca de que só uma troca completa de governo satisfaria Washington; Miguel Díaz-Canel promete não se ajoelhar, mas pede diálogo. Brasil e México condenaram o ataque de segunda (28); Argentina e El Salvador apoiaram.",
-   "observar": "A posse do novo Congresso americano, em 3 de janeiro, e a cobrança dos democratas por uma votação sobre poderes de guerra.",
+   "titulo": "Raúl Castro fala pela 1ª vez desde o ataque dos EUA; Trump diz que os Castro vão sair",
+   "aconteceu": "No aniversário de 68 anos da Revolução Cubana, nesta sexta (1º), o ex-presidente Raúl Castro, de 95 anos, disse em seu primeiro pronunciamento desde o bombardeio americano ao porto de Havana que Cuba pode superar todos os obstáculos, segundo a Al Jazeera. Na véspera, em Mar-a-Lago, Trump disse esperar que Raúl e outros membros da família Castro deixem a ilha, e o Washington Times informa que o governo americano provavelmente tentaria levá-lo a julgamento nos EUA. Havana se diz aberta a um diálogo responsável e sério, desde que os EUA respeitem sua soberania. Trump também acionou uma lei anticomunista da Guerra Fria para investigar ligações com o governo cubano.",
+   "importa": "A Casa Branca sinaliza que só uma troca completa de governo a satisfaria, e Trump diz que o governo trabalha para retirar os americanos da ilha. Brasil e México condenaram o ataque de segunda (28); Argentina e El Salvador apoiaram.",
+   "observar": "Trump não descartou enviar tropas a Cuba, dizendo que todas as opções estão abertas, segundo a CNN; a posse do novo Congresso, no domingo (3), e a cobrança dos democratas por uma votação sobre poderes de guerra.",
    "fontes": [
     {
-     "nome": "EWN (AFP)",
-     "url": "https://www.ewn.co.za/2027/01/01/trump-says-he-expects-castros-to-leave-cuba"
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack"
+    },
+    {
+     "nome": "Washington Times",
+     "url": "https://www.washingtontimes.com/news/2027/jan/1/trump-says-expects-castros-leave-cuba-havana-signals-openness/"
     },
     {
      "nome": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
-    },
-    {
-     "nome": "Channels TV (AFP)",
-     "url": "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/"
     }
    ]
   },
@@ -145,8 +223,8 @@
    "paises": [
     "br"
    ],
-   "titulo": "Salário mínimo de R$ 1.743 passa a valer hoje; cobrança da CBS fica para março",
-   "aconteceu": "O decreto publicado em 23 de dezembro fixa o salário mínimo em R$ 1.743 a partir de hoje (1º), alta de R$ 122, ou 7,5%, sobre os R$ 1.621 atuais, com valor diário de R$ 58,10, segundo a Agência Brasil, reproduzida pelo O Povo. Aposentadorias, pensões e o BPC no valor do piso sobem automaticamente, segundo a CNN Brasil. Já a cobrança efetiva da CBS, que substitui PIS e Cofins, das novas alíquotas do IBS e do Imposto Seletivo foi adiada para 1º de março pelo acordo homologado pelo ministro Dias Toffoli, do STF, e as regras atuais seguem valendo em janeiro e fevereiro, segundo o InfoMoney.",
+   "titulo": "Salário mínimo de R$ 1.743 já vale; cobrança da CBS e do IBS fica para março",
+   "aconteceu": "O decreto publicado em 23 de dezembro fixa o salário mínimo em R$ 1.743 desde esta sexta (1º), alta de R$ 122, ou 7,5%, sobre os R$ 1.621 atuais, com valor diário de R$ 58,10, segundo a Agência Brasil, reproduzida pelo O Povo. Aposentadorias, pensões e o BPC no valor do piso sobem automaticamente, segundo a CNN Brasil. Já a cobrança efetiva da CBS, que substitui PIS e Cofins, das novas alíquotas do IBS e do Imposto Seletivo foi adiada para 1º de março pelo acordo homologado pelo ministro Dias Toffoli, do STF, e as regras atuais seguem valendo em janeiro e fevereiro, segundo o InfoMoney.",
    "importa": "O reajuste chega a milhões de trabalhadores e aposentados e pesa nas contas da Previdência. Pelos cálculos do governo, o adiamento da reforma tributária pode ter custo fiscal de até R$ 11,3 bilhões; Toffoli classificou a nova data como única e improrrogável.",
    "observar": "O pagamento de aposentadorias e benefícios do INSS já com o novo valor, de 26 de janeiro a 6 de fevereiro, segundo o Metrópoles, e a análise do acordo da reforma pelo plenário do STF.",
    "fontes": [
@@ -175,7 +253,7 @@
    "titulo": "Petróleo salta 7% no último pregão e fecha 2026 com a maior alta anual em cinco anos",
    "aconteceu": "O Brent subiu 7% na quinta (31) e fechou a US$ 90,33 o barril, com ganho de 48% em 2026; o WTI acumulou quase 41%, as maiores altas anuais desde 2021, segundo a CNBC. A disparada veio com a notícia de que Trump pesa novos ataques ao Irã. No mesmo dia, a coalizão liderada pela Arábia Saudita no Iêmen disse que os houthis começaram a espalhar minas navais à deriva no sul do Mar Vermelho e que 26 já foram encontradas e retiradas, segundo a CNBC e o The National.",
    "importa": "Com Ormuz sob restrições, o Mar Vermelho virou a rota alternativa do petróleo saudita, e as minas elevam o risco para o frete; um analista ouvido pela CNBC disse que, até agora, elas atingiram mais pescadores locais do que navios internacionais. Petróleo mais caro pressiona combustíveis e inflação no Brasil, onde a B3 só reabre em 4 de janeiro.",
-   "observar": "A reação no primeiro pregão de 2027 e eventuais reajustes de combustíveis pela Petrobras.",
+   "observar": "A reação no primeiro pregão de 2027, na segunda (4), depois dos incidentes com petroleiros em Ormuz, e eventuais reajustes de combustíveis pela Petrobras.",
    "fontes": [
     {
      "nome": "CNBC",
@@ -192,8 +270,57 @@
    ]
   },
   {
+   "id": "ue-gnl-russo-lituania",
+   "nivel": "baixa",
+   "regiao": "EUA e Europa",
+   "paises": [
+    "eu",
+    "ru"
+   ],
+   "titulo": "UE proíbe todo o gás natural liquefeito russo; Lituânia assume a presidência do bloco",
+   "aconteceu": "Desde esta sexta (1º), a União Europeia proíbe a importação de gás natural liquefeito (GNL) da Rússia também nos contratos de longo prazo, completando uma etapa do plano REPowerEU, segundo o Eunews e a agência WAM. O gás russo por gasoduto em contratos longos será barrado a partir de 30 de setembro, com possível adiamento até 1º de novembro. No mesmo dia, a Lituânia assumiu a presidência rotativa do Conselho da UE até junho, com segurança, defesa, apoio à Ucrânia e ampliação do bloco como prioridades, segundo a emissora LRT.",
+   "importa": "A Rússia vendia cerca de 21 milhões de toneladas de GNL por ano à UE, a maior parte em contratos longos, e a perda atinge sobretudo a Novatek. A troca de fornecedores, com EUA e Catar, acontece em plena alta do petróleo por causa da guerra com o Irã.",
+   "observar": "Os preços do gás na Europa em janeiro e a negociação do orçamento de longo prazo da UE, marcada para a segunda quinzena do mês.",
+   "fontes": [
+    {
+     "nome": "Eunews",
+     "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/"
+    },
+    {
+     "nome": "WAM",
+     "url": "https://www.wam.ae/en/article/c3z9mea-ban-all-russian-lng-imports-from-january-2027"
+    },
+    {
+     "nome": "LRT",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+    }
+   ]
+  },
+  {
+   "id": "milei-2027",
+   "nivel": "baixa",
+   "regiao": "América Latina e economia",
+   "paises": [
+    "ar"
+   ],
+   "titulo": "Milei promete menos inflação em 2027 e diz que disputará a reeleição sem gastança",
+   "aconteceu": "Em entrevista ao canal de streaming Laca Stream, na madrugada desta sexta (1º), da residência de Olivos, o presidente argentino Javier Milei previu para 2027 inflação menor, recuperação dos salários e crescimento, e disse que vai disputar a reeleição sem abandonar o equilíbrio fiscal nem recorrer ao que chamou de plan platita, segundo a agência Noticias Argentinas. Em mensagem de fim de ano nas redes, ele reconheceu que milhões ainda esperam a recuperação chegar de vez às suas casas, segundo o La Nación.",
+   "importa": "A Argentina, parceira do Brasil no Mercosul, vota para presidente em outubro, com primeiro turno previsto para 24 de outubro, e o desempenho da economia deve decidir a disputa.",
+   "observar": "Os dados de inflação de dezembro, em janeiro, e as reformas que Milei pretende enviar ao Congresso.",
+   "fontes": [
+    {
+     "nome": "Noticias Argentinas",
+     "url": "https://noticiasargentinas.com/politica/milei-salio-en-vivo-tras-ano-nuevo--vaticino-menos-inflacion-y-crecimiento-en-2027_a6b37a1d04ee6eb55b4cd788f"
+    },
+    {
+     "nome": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/"
+    }
+   ]
+  },
+  {
    "id": "fachin-choque-republicano",
-   "nivel": "media",
+   "nivel": "baixa",
    "regiao": "Brasil",
    "paises": [
     "br"
@@ -210,78 +337,46 @@
    ]
   },
   {
-   "id": "calor-chuva-virada",
-   "nivel": "media",
+   "id": "piso-professores-temporarios",
+   "nivel": "baixa",
    "regiao": "Brasil",
    "paises": [
     "br"
    ],
-   "titulo": "Alerta vermelho de calor segue até sábado em 1.964 municípios; PRF reforça estradas",
-   "aconteceu": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue válido até as 23h59 de sábado (2) para 1.964 municípios de 13 estados e do Distrito Federal, segundo a Agência Brasil. Na virada, o instituto previa calor intenso e risco de chuva em 17 capitais, com pancadas e trovoadas em cidades como Curitiba, Florianópolis, São Paulo e Rio de Janeiro, segundo o Jornal de Brasília. O Inmet diz que a frente fria que avança deve trazer só um alívio temporário.",
-   "importa": "O calor atravessa o feriado e aumenta o risco para idosos, crianças e doentes crônicos, enquanto as estradas recebem mais movimento: a PRF faz a Operação Ano Novo até domingo (3), com foco no combate à embriaguez ao volante.",
-   "observar": "Novas prorrogações do aviso e a chegada de frentes frias no começo de janeiro.",
+   "titulo": "Professores temporários passam a ter direito ao piso nacional do magistério",
+   "aconteceu": "Começou a valer nesta sexta (1º) a decisão do STF que obriga estados e municípios a pagar o piso nacional do magistério também aos professores temporários da educação básica, nas redes que ainda não faziam isso, segundo a CBN Goiânia e o site Fatos de Mato Grosso. O tribunal reconheceu o direito em abril de 2026 e, em outubro, fixou o início em 1º de janeiro de 2027, sem pagamento retroativo para quem já adotava o piso. A decisão não define um novo valor: o reajuste de 2027 ainda depende de ato do Ministério da Educação.",
+   "importa": "A medida reduz a diferença entre temporários e efetivos, mas a Confederação Nacional de Municípios alerta para o impacto nas contas das prefeituras.",
+   "observar": "O anúncio do novo valor do piso pelo MEC, até o fim de janeiro, e como cada rede vai aplicar a regra.",
    "fontes": [
     {
-     "nome": "Jornal de Brasília",
-     "url": "https://jornaldebrasilia.com.br/noticias/brasil/reveillon-deve-ter-calor-intenso-e-risco-de-chuva-em-17-capitais-brasileiras/"
+     "nome": "CBN Goiânia",
+     "url": "https://cbngoiania.com.br/tarde-cbn/professores-temporarios-da-rede-publica-passam-a-ter-direito-ao-piso-nacional-do-magisterio-1.3497085"
     },
     {
-     "nome": "O Povo (Agência Brasil)",
-     "url": "https://www.opovo.com.br/noticias/brasil/2026/12/30/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro.html"
+     "nome": "Fatos de Mato Grosso",
+     "url": "https://www.fatosdematogrosso.com.br/educacao/piso-do-magisterio-passa-a-valer-para-temporarios-nas-redes-que-ainda-nao-o-pagavam/21993"
     }
    ]
   },
   {
-   "id": "macron-despedida",
-   "nivel": "media",
-   "regiao": "EUA e Europa",
-   "paises": [
-    "fr"
-   ],
-   "titulo": "Em despedida, Macron diz que a história vai julgar seus dez anos e admite fracassos",
-   "aconteceu": "No último pronunciamento de Ano-Novo como presidente, exibido na quinta (31), Emmanuel Macron disse que servir a França foi a maior honra de sua vida e que caberá à história julgar seus dez anos no poder, segundo a AP. No discurso de 11 minutos, admitiu não ter convencido os franceses de que era preciso trabalhar mais tempo para preservar a Previdência e arrumar as contas públicas, defendeu a ajuda militar à Ucrânia e uma Europa mais soberana e chamou o voto de ato de resistência, sem apoiar nenhum candidato. Depois de gravar, viajou à Guiana Francesa para passar a virada com militares que combatem o garimpo ilegal, segundo o Newsy Today.",
-   "importa": "A França entra num ano eleitoral, com primeiro e segundo turnos em 11 e 25 de abril, e Macron não pode disputar um terceiro mandato seguido; ele entrega o cargo em maio. Críticos lembram promessas não cumpridas, como a meta de desemprego de 5%, e ele ainda quer aprovar a proibição de certas redes sociais para menores de 15 anos até 1º de abril.",
-   "observar": "O primeiro Conselho de Ministros de 2027, em 4 de janeiro, e o ritmo das campanhas presidenciais.",
-   "fontes": [
-    {
-     "nome": "Washington Times (AP)",
-     "url": "https://www.washingtontimes.com/news/2026/dec/31/macron-says-farewell-new-years-eve-address-history-judge-10-years/"
-    },
-    {
-     "nome": "Particle",
-     "url": "https://particle.news/story/macron-gives-final-televised-new-year-address-before-leaving-lyse"
-    },
-    {
-     "nome": "Newsy Today",
-     "url": "https://www.newsy-today.com/macron-admits-not-succeeded-everything-final-year-address/"
-    }
-   ]
-  },
-  {
-   "id": "gaza-prazo-hamas",
-   "nivel": "media",
+   "id": "onu-pollard",
+   "nivel": "baixa",
    "regiao": "Conflitos e geopolítica",
    "paises": [
-    "il",
-    "ps",
     "us"
    ],
-   "titulo": "Israel dá ao Conselho da Paz até 15 de abril para desarmar o Hamas em Gaza",
-   "aconteceu": "O ministro da Defesa de Israel, Avigdor Liberman, disse na quinta (31) à rádio do Exército que o Conselho da Paz, criado no cessar-fogo de outubro de 2025, tem até meados de abril para desarmar o Hamas e que, depois disso, Israel terá liberdade para agir como julgar necessário, segundo a AFP, reproduzida pelo Arab News e pelo Daily Sabah. Ele ressalvou que isso não significa uma invasão automática em 16 de abril. Segundo o Haaretz, Jared Kushner deve visitar Israel no início de janeiro para apresentar ao primeiro-ministro Gadi Eisenkot pedidos do Conselho, como a volta a Gaza de policiais treinados no Egito, antes de nova rodada de conversas com o Hamas no Cairo.",
-   "importa": "O desarmamento é o ponto mais travado do plano de paz. Mesmo com o cessar-fogo, ataques israelenses continuam quase diariamente, e mais de 1.800 moradores de Gaza foram mortos desde o início da trégua, segundo contagem da AFP com dados do Ministério da Saúde local, controlado pelo Hamas.",
-   "observar": "A visita de Kushner e as negociações no Cairo em janeiro.",
+   "titulo": "Catherine Pollard assume a ONU como interina, depois da saída de Guterres",
+   "aconteceu": "O mandato de António Guterres terminou à meia-noite de quinta (31). Em uma de suas últimas aparições, ele condenou no Conselho de Segurança o ataque americano a Cuba como violação do direito internacional. A guianense Catherine Pollard, aprovada por aclamação pela Assembleia Geral em 23 de dezembro, prestou juramento em dezembro e assumiu nesta sexta (1º) a secretaria-geral interina, até 28 de fevereiro, com todos os poderes do cargo, segundo a Al Jazeera e a France 24.",
+   "importa": "É a primeira vez que um secretário-geral chega ao fim do mandato sem sucessor escolhido, reflexo do impasse entre as potências com veto no Conselho de Segurança, numa ONU em grave aperto financeiro.",
+   "observar": "A retomada das votações no Conselho para escolher um nome definitivo até o fim de fevereiro.",
    "fontes": [
     {
-     "nome": "Arab News (AFP)",
-     "url": "https://www.arabnews.com/middle-east/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza-3018442"
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
     },
     {
-     "nome": "Daily Sabah (AFP)",
-     "url": "https://www.dailysabah.com/world/mid-east/israel-sets-april-15-deadline-for-hamas-disarmament-threatens-escalation"
-    },
-    {
-     "nome": "Haaretz",
-     "url": "https://www.haaretz.com/us-news/2026-12-31/ty-article/.premium/kushner-to-present-eisenkot-with-board-of-peace-requests-on-gaza-source-says/000001a2-cb08-de77-a7e7-fbb90f690000"
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
     }
    ]
   },
@@ -296,7 +391,7 @@
    "titulo": "Missão da ONU no Líbano encerra mandato de 48 anos sem plano claro para o dia seguinte",
    "aconteceu": "O mandato da Força Interina da ONU no Líbano (Unifil) terminou na quinta (31), depois de 48 anos. O coordenador interino da ONU para o Líbano, Jean Arnault, disse que a missão acaba sem uma visão clara do que virá depois, mas que a organização continuará apoiando o país, segundo o Arab News. Um oficial do Exército israelense disse a jornalistas que é um momento histórico para o Líbano retomar sua soberania e que o Exército libanês passa a ser responsável por desarmar o Hezbollah, segundo o JNS.",
    "importa": "Pela resolução 2844, os cerca de 7.500 integrantes da força saem ao longo de 2027, enquanto Israel ocupa uma faixa do sul do Líbano e o Hezbollah se recusa a desarmar. Líbano e França alertam para um vazio de segurança; Israel e EUA consideram a missão um fracasso.",
-   "observar": "Quem assume as funções da Unifil a partir de 1º de janeiro e qualquer escalada entre Israel e o Hezbollah.",
+   "observar": "Quem assume as funções da Unifil e qualquer escalada entre Israel e o Hezbollah no sul do Líbano.",
    "fontes": [
     {
      "nome": "Arab News",
@@ -313,24 +408,25 @@
    ]
   },
   {
-   "id": "sarney-semi-intensiva",
+   "id": "trump-lei-chips",
    "nivel": "baixa",
-   "regiao": "Brasil",
+   "regiao": "EUA e Europa",
    "paises": [
-    "br"
+    "us",
+    "cn"
    ],
-   "titulo": "Sarney, de 96 anos, deixa a UTI e vai para a semi-intensiva no Sírio-Libanês",
-   "aconteceu": "O ex-presidente José Sarney deixou na quinta (31) a UTI do Hospital Sírio-Libanês, em São Paulo, e foi para um leito de semi-intensiva, segundo o Estadão, citado pelo BNews; a pneumonia e a infecção urinária estão controladas, mas ainda não há previsão de alta. Ele está internado no hospital desde 18 de dezembro, transferido de São Luís, na quinta internação desde setembro, segundo o Diário do Centro do Mundo.",
-   "importa": "Sarney, presidente de 1985 a 1990, foi o primeiro civil a governar o país depois da ditadura militar; a melhora reduz a preocupação depois de semanas de internação.",
-   "observar": "Os próximos boletins médicos e a previsão de alta.",
+   "titulo": "Lei que limita chips de IA para a China vira lei sem a assinatura de Trump",
+   "aconteceu": "Trump anunciou no domingo (27) que não vai assinar a Lei de Modernização dos Controles de Exportação de 2026, aprovada por unanimidade no Congresso, por considerá-la desnecessária e prejudicial à relação com a China, segundo a NBC e a Al Jazeera. Ele também não vai vetá-la, e a AP informa que, assim, o texto vira lei em 1º de janeiro. A lei dá ao Congresso mais controle sobre a venda de chips avançados de inteligência artificial à China.",
+   "importa": "O texto nasceu da irritação bipartidária com chips da Nvidia que chegaram à China, e Pequim ameaçou retaliar. Alguns analistas lembram que, com o fim da legislatura, um veto de bolso ainda seria possível, o que a Casa Branca não indicou.",
+   "observar": "A aplicação das novas regras e a resposta da China, em plena trégua comercial que vai até julho.",
    "fontes": [
     {
-     "nome": "BNews",
-     "url": "https://www.bnews.com.br/noticias/politica/ultimo-dia-do-ano-traz-novidade-sobre-a-saude-do-ex-presidente-jose-sarney.html"
+     "nome": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
     },
     {
-     "nome": "Diário do Centro do Mundo",
-     "url": "https://www.diariodocentrodomundo.com.br/sarney-melhora-deve-deixar-uti-proximos-dias/"
+     "nome": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
     }
    ]
   },
@@ -360,59 +456,9 @@
      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/30/tarifa-trump-embraer-ameaca-empregos-eua"
     }
    ]
-  },
-  {
-   "id": "onu-pollard",
-   "nivel": "baixa",
-   "regiao": "Conflitos e geopolítica",
-   "paises": [
-    "us"
-   ],
-   "titulo": "Catherine Pollard assume hoje a ONU como interina, depois da saída de Guterres",
-   "aconteceu": "O mandato de António Guterres terminou à meia-noite de quinta (31). Em uma de suas últimas aparições, ele condenou no Conselho de Segurança o ataque americano a Cuba como violação do direito internacional. A guianense Catherine Pollard, aprovada por aclamação pela Assembleia Geral em 23 de dezembro, já prestou juramento e assume a secretaria-geral interina de 1º de janeiro a 28 de fevereiro, com todos os poderes do cargo, segundo a Al Jazeera e a France 24.",
-   "importa": "É a primeira vez que um secretário-geral chega ao fim do mandato sem sucessor escolhido, reflexo do impasse entre as potências com veto no Conselho de Segurança, numa ONU em grave aperto financeiro.",
-   "observar": "A retomada das votações no Conselho para escolher um nome definitivo até o fim de fevereiro.",
-   "fontes": [
-    {
-     "nome": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
-    },
-    {
-     "nome": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
-    }
-   ]
-  },
-  {
-   "id": "trump-lei-chips",
-   "nivel": "baixa",
-   "regiao": "EUA e Europa",
-   "paises": [
-    "us",
-    "cn"
-   ],
-   "titulo": "Lei que limita chips de IA para a China entra em vigor hoje, sem assinatura de Trump",
-   "aconteceu": "Trump anunciou no domingo (27) que não vai assinar a Lei de Modernização dos Controles de Exportação de 2026, aprovada por unanimidade no Congresso, por considerá-la desnecessária e prejudicial à relação com a China, segundo a NBC e a Al Jazeera. Ele também não vai vetá-la, e a AP informa que, assim, o texto vira lei em 1º de janeiro. A lei dá ao Congresso mais controle sobre a venda de chips avançados de inteligência artificial à China.",
-   "importa": "O texto nasceu da irritação bipartidária com chips da Nvidia que chegaram à China, e Pequim ameaçou retaliar. Alguns analistas lembram que, com o fim da legislatura, um veto de bolso ainda seria possível, o que a Casa Branca não indicou.",
-   "observar": "A entrada em vigor em 1º de janeiro e a resposta da China, em plena trégua comercial que vai até julho.",
-   "fontes": [
-    {
-     "nome": "NBC News",
-     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-    },
-    {
-     "nome": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
-    }
-   ]
   }
  ],
  "agenda": [
-  {
-   "data": "1º jan (hoje)",
-   "item": "Novo salário mínimo de R$ 1.743; a lei americana de controle de exportação de chips vira lei sem a assinatura de Trump; Catherine Pollard assume interinamente a ONU; entra em vigor a proibição iraniana em Ormuz a navios que atracarem em Israel; a trégua de Ano-Novo na Ucrânia termina às 18h01 (Brasília)",
-   "regiao": "Brasil / EUA / ONU / Irã / Ucrânia"
-  },
   {
    "data": "2 jan",
    "item": "Fim previsto do aviso vermelho de onda de calor do Inmet para 1.964 municípios",
@@ -420,23 +466,28 @@
   },
   {
    "data": "3 jan",
-   "item": "Posse do novo Congresso dos EUA, com maioria democrata e a cobrança por uma votação sobre poderes de guerra depois do ataque a Cuba; um ano da captura de Maduro",
-   "regiao": "EUA / Cuba / Venezuela"
+   "item": "Posse do novo Congresso dos EUA, com maioria democrata, que promete cortar o dinheiro da guerra com o Irã e cobra uma votação sobre poderes de guerra depois do ataque a Cuba; espaço aéreo iraniano fechado até o meio-dia local; chanceleres de Paquistão, Turquia, Egito, Arábia Saudita e Catar em Teerã (encontro pode ser afetado pelos ataques); um ano da captura de Maduro",
+   "regiao": "EUA / Irã / Venezuela"
   },
   {
    "data": "4 jan",
-   "item": "B3 volta a operar depois do feriado de Ano-Novo; primeiro Conselho de Ministros de 2027 na França",
+   "item": "B3 e mercados voltam a operar depois do feriado, com o efeito da retomada da guerra no Irã sobre o petróleo; primeiro Conselho de Ministros de 2027 na França",
    "regiao": "Brasil / França"
   },
   {
    "data": "5 jan",
-   "item": "Posse de Lula no quarto mandato e dos 41 ministros, no Palácio do Planalto, com 26 chefes de Estado e de governo previstos",
+   "item": "Posse de Lula no quarto mandato, no Congresso, e dos 41 ministros, no Planalto; festa na Esplanada das 11h às 23h",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "6 jan",
+   "item": "Posse dos governadores eleitos em 2026",
    "regiao": "Brasil"
   },
   {
    "data": "Início de jan",
-   "item": "Visita de Jared Kushner a Israel com pedidos do Conselho da Paz, antes de nova rodada de conversas com o Hamas no Cairo",
-   "regiao": "Israel / Gaza / EUA"
+   "item": "Visita de Jared Kushner a Israel com pedidos do Conselho da Paz, antes de nova rodada de conversas com o Hamas no Cairo; entra em vigor a tarifa de 35% dos EUA sobre carros e autopeças do Canadá, uma semana depois do aviso no Federal Register",
+   "regiao": "Israel / Gaza / EUA / Canadá"
   },
   {
    "data": "6–8 jan",
@@ -445,12 +496,12 @@
   },
   {
    "data": "7 jan",
-   "item": "Nova troca prevista de 500 prisioneiros de cada lado entre Ucrânia e Rússia, segundo Kiev; começa a contar o prazo de cinco dias corridos para André Mendonça responder ao pedido da PGR de tirá-lo do caso Master",
+   "item": "Nova troca prevista de 500 prisioneiros de cada lado entre Ucrânia e Rússia; começa a contar o prazo de cinco dias corridos para André Mendonça responder ao pedido da PGR de tirá-lo do caso Master",
    "regiao": "Ucrânia / Rússia / Brasil"
   },
   {
-   "data": "Semana de 11 jan",
-   "item": "Debate de investidura de Alberto Núñez Feijóo no Congresso espanhol, segundo a imprensa local (data ainda não oficial)",
+   "data": "12–13 jan",
+   "item": "Debate de investidura de Alberto Núñez Feijóo no Congresso espanhol",
    "regiao": "Espanha"
   },
   {
@@ -460,72 +511,78 @@
   },
   {
    "data": "Jan–fev",
-   "item": "Início previsto do envio da Força Internacional de Estabilização a Gaza; novo governo da Sérvia deve assumir depois de meados de janeiro",
-   "regiao": "Gaza / Sérvia"
+   "item": "Início previsto do envio da Força Internacional de Estabilização a Gaza; novo governo da Sérvia deve assumir depois de meados de janeiro; MEC deve anunciar o piso do magistério de 2027 até o fim de janeiro",
+   "regiao": "Gaza / Sérvia / Brasil"
   },
   {
    "data": "27–28 jan",
    "item": "Cúpula do Escudo das Américas em Medellín",
    "regiao": "Colômbia / EUA"
+  },
+  {
+   "data": "31 jan",
+   "item": "Fim da suspensão dos prazos processuais no STF",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Fevereiro",
+   "item": "Posse do novo Congresso e eleição das Mesas da Câmara e do Senado em 1º de fevereiro; depois do recesso, análise dos vetos à LDO; STF retoma os trabalhos e deve marcar o julgamento presencial do adiamento da reforma tributária",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Fev–mar",
+   "item": "Plenário do STF deve decidir o que fazer com as suspeitas sobre ministros no caso Master, segundo Fachin",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "28 fev",
+   "item": "Termina o mandato interino de Catherine Pollard na ONU",
+   "regiao": "ONU"
+  },
+  {
+   "data": "1º mar",
+   "item": "Começa a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, conforme o acordo homologado por Toffoli; passa a valer o limite do Banco Central de R$ 7 mil para o uso de dinheiro recebido à noite, nos fins de semana e feriados",
+   "regiao": "Brasil"
+  },
+  {
+   "data": "Março",
+   "item": "Vence o financiamento provisório do governo americano",
+   "regiao": "EUA"
+  },
+  {
+   "data": "11 e 25 abr",
+   "item": "Primeiro e segundo turnos da eleição presidencial francesa",
+   "regiao": "França"
+  },
+  {
+   "data": "15 abr",
+   "item": "Prazo fixado por Israel para o desarmamento do Hamas pelo Conselho da Paz",
+   "regiao": "Israel / Gaza"
+  },
+  {
+   "data": "30 jun",
+   "item": "Fim da presidência lituana do Conselho da UE; a Grécia assume em julho",
+   "regiao": "UE"
+  },
+  {
+   "data": "10 jul",
+   "item": "Fim da trégua comercial EUA–China, prorrogada por seis meses",
+   "regiao": "EUA / China"
+  },
+  {
+   "data": "30 set",
+   "item": "UE passa a proibir o gás russo por gasoduto em contratos de longo prazo (pode ser adiado até 1º de novembro)",
+   "regiao": "UE / Rússia"
+  },
+  {
+   "data": "24 out",
+   "item": "Primeiro turno previsto da eleição presidencial argentina",
+   "regiao": "Argentina"
   }
  ],
  "goias": {
-  "resumo": "Goiânia começa 2027 sob o alerta vermelho de calor, que vai até sábado, depois de uma virada com granizo em alguns bairros na tarde de quinta. Hoje passam a valer o orçamento municipal de R$ 11,7 bilhões, o estadual de R$ 54,3 bilhões e as novas regras do IPTU Social; na segunda (4), Thialu Guiotti toma posse na presidência da Câmara, e na quarta (6) Daniel Vilela assume o novo mandato.",
+  "resumo": "Goiânia vive o último dia do alerta de calor do Inmet, com o orçamento municipal já em vigor e os vetos de Sandro Mabel a mudanças dos vereadores, entre elas a obrigação de pagar as emendas dentro do ano e um reajuste de 69% para auditores fiscais, à espera do plenário depois do recesso. Na segunda (4), Thialu Guiotti assume a Câmara e os cartórios passam a exigir o Habite-se; na quarta (6), Daniel Vilela toma posse para o novo mandato, com discursos da base e da oposição.",
   "historias": [
-   {
-    "id": "go-chuva-granizo",
-    "nivel": "alta",
-    "regiao": "Goiânia",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Goiânia começa o ano sob alerta de calor, após granizo em bairros na tarde de quinta",
-    "aconteceu": "A chuva voltou a Goiânia na tarde de quinta (31), com granizo em pontos como o Jardim do Cerrado, temporal no Setor Oeste e água invadindo uma casa no Bairro Goiá, segundo vídeos de moradores publicados pelo Mais Goiás; não houve balanço oficial de danos. Para hoje, a previsão citada pelo Transmissão Política indica redução das chuvas na capital, sem acumulado previsto, mas com rajadas de vento de até 34 km/h; a chuva deve voltar no domingo (3), com 5,5 milímetros, e na segunda (4), com 7,3 milímetros. O Cimehgo atribui as chuvas irregulares a um bloqueio atmosférico e alerta para tempestades localizadas, com raios e granizo.",
-    "importa": "O aviso vermelho de onda de calor do Inmet segue até as 23h59 de sábado (2), e a sexta deve ter máxima de cerca de 36°C, segundo o Mais Goiás. Calor forte por vários dias seguidos aumenta o risco para idosos, crianças e doentes crônicos.",
-    "observar": "A volta da chuva no domingo e na segunda e a chegada da frente fria prevista para 4 ou 5 de janeiro.",
-    "fontes": [
-     {
-      "nome": "Mais Goiás",
-      "url": "https://www.maisgoias.com.br/clima-e-tempo/chuva-com-granizo-cai-em-goiania-no-ultimo-dia-de-2026-e-forma-cachoeira-em-casa-veja-videos/"
-     },
-     {
-      "nome": "Jornal O Goiás",
-      "url": "https://jornalogoias.com.br/previsao-do-tempo/previsao-e-clima/reveillon-goias-previsao-tempo-31-dezembro-2026-ano-novo/"
-     },
-     {
-      "nome": "Transmissão Política",
-      "url": "https://transmissaopolitica.com.br/cidades/2026/12/31/previsao-chuva-goiania-reveillon-2027/"
-     }
-    ],
-    "afeta": "Beba água, evite sol forte no meio do dia e cuide de idosos e crianças. Se o tempo virar, fique longe de árvores e fios; em emergência, ligue para o Samu (192), os Bombeiros (193) ou a Defesa Civil (199)."
-   },
-   {
-    "id": "go-codigo-tributario",
-    "nivel": "alta",
-    "regiao": "No seu bolso",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Novo IPTU Social vale a partir desta sexta: isenção total passa a exigir CadÚnico",
-    "aconteceu": "As alterações no Código Tributário de Goiânia aprovadas pela Câmara em 23 de dezembro foram publicadas no Diário Oficial do município de 29 de dezembro, segundo a Tribuna do Planalto e o Agora Tocantins. A isenção total do IPTU vale para imóvel residencial de valor venal de até R$ 185 mil, único no nome do contribuinte, com o dono inscrito no CadÚnico; quem cumpre os demais requisitos, mas não está no cadastro, terá 50% de desconto. Nos dois casos, fica isento da taxa do lixo. O texto também troca a Selic pelo IPCA na correção dos tributos e limita as multas a 75% do tributo, salvo fraude ou reincidência.",
-    "importa": "A prefeitura diz que a mudança amplia o IPTU Social e facilita a regularização de débitos; na votação, Coronel Urzêda (PL) e Kátia Maria (PT) votaram contra e disseram que dezenas de milhares de famílias perderão a isenção integral, segundo O Popular. A reportagem da Tribuna diz que a prefeitura ainda não esclareceu se o contribuinte precisa fazer um pedido nem a data exata de aplicação.",
-    "observar": "As orientações da Secretaria da Fazenda sobre como manter o benefício e a emissão dos carnês do IPTU 2027.",
-    "fontes": [
-     {
-      "nome": "Tribuna do Planalto",
-      "url": "https://tribunadoplanalto.com.br/goiania-preve-isencao-de-iptu-e-taxa-de-limpeza-para-imoveis-de-ate-r-185-mil/"
-     },
-     {
-      "nome": "Agora Tocantins",
-      "url": "https://agora-to.com.br/goiania-preve-isencao-de-iptu-e-taxa-de-limpeza-para-imoveis-de-ate-r-185-mil/"
-     },
-     {
-      "nome": "O Popular",
-      "url": "https://opopular.com.br/politica/vereadores-aprovam-atualizac-o-no-codigo-tributario-de-goiania-com-emenda-que-isenta-taxa-para-eventos-em-parques-1.3494726"
-     }
-    ],
-    "afeta": "Se você hoje não paga IPTU pelo programa social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o imposto subir."
-   },
    {
     "id": "go-vilela-posse",
     "nivel": "alta",
@@ -533,10 +590,11 @@
     "paises": [
      "go"
     ],
-    "titulo": "Posse de Vilela em 6 de janeiro terá honras militares, discursos e transmissão ao vivo",
+    "titulo": "Vilela toma posse na quarta (6) com honras militares e transmissão ao vivo",
     "aconteceu": "O governo de Goiás divulgou na quarta (30) como será a posse de Daniel Vilela (MDB) e do vice Luiz do Carmo (PSD) para o novo mandato: em 6 de janeiro, às 9h30, no Plenário Iris Rezende da Assembleia, conduzida pelo presidente Bruno Peixoto, segundo o portal goias.gov.br e o Transmissão Política. Na chegada, os dois recebem honras militares; a cerimônia terá discursos de representantes da base e da oposição e o primeiro discurso de Vilela empossado, seguido de entrevista coletiva. A TV Assembleia transmite ao vivo pela TV, pelo YouTube, pelo site da Alego e pelo aplicativo Deputados Aqui, e haverá telões no saguão da Casa.",
     "importa": "Será a primeira posse de governador de Goiás em 6 de janeiro, data fixada pela Emenda Constitucional 111. Vilela já apresentou os 42 nomes do primeiro escalão, com Renata Noleto (Economia), Rasivel Reis (Saúde) e Renato Brum (Segurança) mantidos; levantamento da coluna de Cileide Alves, no O Popular, aponta que só 7 dos 42 são mulheres.",
     "observar": "O discurso de posse, a entrada em vigor da reforma administrativa e a posse dos 41 deputados estaduais em 1º de fevereiro.",
+    "afeta": "Quem quiser acompanhar pode ir à Assembleia ou assistir pela TV Assembleia e pela internet. São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia.",
     "fontes": [
      {
       "nome": "Governo de Goiás",
@@ -550,8 +608,115 @@
       "nome": "O Popular",
       "url": "https://opopular.com.br/opiniao/coluna-da-cileide/homens-s-o-83-e-mulheres-so-16-7-da-equipe-do-governo-de-daniel-vilela-1.3496068"
      }
+    ]
+   },
+   {
+    "id": "go-codigo-tributario",
+    "nivel": "alta",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
     ],
-    "afeta": "Quem quiser acompanhar pode ir à Assembleia ou assistir pela TV Assembleia e pela internet. São essas pessoas que vão comandar hospitais estaduais, escolas, polícias e programas sociais que atendem quem mora em Goiânia."
+    "titulo": "Novo IPTU Social já vale: isenção total do imposto passa a exigir CadÚnico",
+    "aconteceu": "As alterações no Código Tributário de Goiânia aprovadas pela Câmara em 23 de dezembro foram publicadas no Diário Oficial do município de 29 de dezembro, segundo a Tribuna do Planalto e o Agora Tocantins. A isenção total do IPTU vale para imóvel residencial de valor venal de até R$ 185 mil, único no nome do contribuinte, com o dono inscrito no CadÚnico; quem cumpre os demais requisitos, mas não está no cadastro, terá 50% de desconto. Nos dois casos, fica isento da taxa do lixo. O texto também troca a Selic pelo IPCA na correção dos tributos e limita as multas a 75% do tributo, salvo fraude ou reincidência.",
+    "importa": "A prefeitura diz que a mudança amplia o IPTU Social e facilita a regularização de débitos; na votação, Coronel Urzêda (PL) e Kátia Maria (PT) votaram contra e disseram que dezenas de milhares de famílias perderão a isenção integral, segundo O Popular. A reportagem da Tribuna diz que a prefeitura ainda não esclareceu se o contribuinte precisa fazer um pedido nem a data exata de aplicação.",
+    "observar": "As orientações da Secretaria da Fazenda sobre como manter o benefício e a emissão dos carnês do IPTU 2027.",
+    "afeta": "Se você hoje não paga IPTU pelo programa social, confira se está no CadÚnico (a inscrição é feita no Cras): sem ele, a isenção vira desconto de 50%. Quem ampliou a casa sem atualizar o cadastro pode ver o imposto subir.",
+    "fontes": [
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/goiania-preve-isencao-de-iptu-e-taxa-de-limpeza-para-imoveis-de-ate-r-185-mil/"
+     },
+     {
+      "nome": "Agora Tocantins",
+      "url": "https://agora-to.com.br/goiania-preve-isencao-de-iptu-e-taxa-de-limpeza-para-imoveis-de-ate-r-185-mil/"
+     },
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/vereadores-aprovam-atualizac-o-no-codigo-tributario-de-goiania-com-emenda-que-isenta-taxa-para-eventos-em-parques-1.3494726"
+     }
+    ]
+   },
+   {
+    "id": "go-loa-goiania-vetos",
+    "nivel": "alta",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Mabel veta emendas pagas no ano e alta de 69% a auditores no orçamento de Goiânia",
+    "aconteceu": "O prefeito Sandro Mabel (União Brasil) sancionou a Lei Orçamentária de 2027, de R$ 11,739 bilhões, com vetos a mudanças feitas pelos vereadores, publicados no Diário Oficial de 30 de dezembro, segundo O Popular e o Diário de Goiás. Caíram o trecho que obrigava a prefeitura a executar todas as emendas impositivas dos vereadores dentro do ano, a reserva de dinheiro para aplicar um fator de 1,6945 nas tabelas dos auditores fiscais de Posturas e de Saúde Pública, o que daria aumento de 69,45%, e a inclusão do Centro-Dia da Pessoa Idosa entre as despesas do Fundo Municipal do Idoso. As reportagens falam em seis artigos vetados.",
+    "importa": "A prefeitura diz que o pagamento das emendas depende da arrecadação efetiva e, no caso dos auditores, cita uma liminar do Tribunal de Justiça de Goiás, de 17 de dezembro, que suspendeu a norma que embasava o reajuste; segundo o Portal Democrata, o veto não tira o reajuste já incorporado aos salários. Os vereadores indicaram R$ 198,7 milhões em emendas, 87% deles para organizações sociais e entidades, segundo O Popular.",
+    "observar": "A análise dos vetos pela Câmara depois do recesso, que termina em 10 de fevereiro; os vereadores podem mantê-los ou derrubá-los.",
+    "afeta": "O orçamento já vale e define o dinheiro de postos de saúde, escolas, asfalto e do subsídio que segura a passagem de ônibus em R$ 4,30. Se você depende de uma entidade apoiada por emenda de vereador, o repasse pode atrasar, já que a prefeitura não é mais obrigada a pagar tudo dentro do ano.",
+    "fontes": [
+     {
+      "nome": "O Popular",
+      "url": "https://opopular.com.br/politica/mabel-veta-mudancas-dos-vereadores-na-loa-2027-1.3497066"
+     },
+     {
+      "nome": "Diário de Goiás",
+      "url": "https://diariodegoias.com.br/mabel-veta-previsao-de-reajuste-de-quase-70-para-auditores-fiscais-de-goiania/561204/"
+     },
+     {
+      "nome": "Portal Democrata",
+      "url": "https://portaldemocrata.com.br/2027/01/01/mabel-veta-mudancas-propostas-por-vereadores-no-orcamento-de-goiania-para-2027/"
+     }
+    ]
+   },
+   {
+    "id": "go-calor-feriado",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Goiânia tem último dia do alerta de calor neste sábado; chuva deve voltar no domingo",
+    "aconteceu": "O primeiro dia de 2027 foi de sol entre nuvens e calor forte na capital, com máxima prevista entre 33°C e 35°C, segundo a Tribuna do Planalto e O Hoje, e índice ultravioleta extremo à tarde. Goiânia está entre as cidades do aviso de onda de calor do Inmet, que vale até as 23h59 deste sábado (2), segundo O Hoje. Na tarde de quinta (31), moradores registraram granizo em bairros como o Jardim do Cerrado, segundo o Mais Goiás.",
+    "importa": "Calor forte por vários dias seguidos aumenta o risco para idosos, crianças e doentes crônicos. O Cempa-Cerrado, da UFG, vê alta probabilidade de tempestades na primeira quinzena de janeiro, com calor acima da média, segundo o Mais Goiás.",
+    "observar": "A volta da chuva prevista para domingo (3) e segunda (4) e a chegada de uma frente fria.",
+    "afeta": "Beba água, evite sol forte no meio do dia e cuide de idosos e crianças. Se o tempo virar, fique longe de árvores e fios; em emergência, ligue para o Samu (192), os Bombeiros (193) ou a Defesa Civil (199).",
+    "fontes": [
+     {
+      "nome": "O Hoje",
+      "url": "https://ohoje.com/2027/01/01/goiania-comeca-2027-com-calor-de-ate-35c-e-aviso-de-onda-de-calor/"
+     },
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/previsao-tempo-goiania-goias-1-janeiro-2027/"
+     },
+     {
+      "nome": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/goiania/janeiro-pode-comecar-com-temporais-e-calor-acima-do-normal-em-goiania/"
+     }
+    ]
+   },
+   {
+    "id": "go-mabel-mendanha",
+    "nivel": "media",
+    "regiao": "Goiânia",
+    "paises": [
+     "go"
+    ],
+    "titulo": "Mabel chama Gustavo Mendanha para o Conselho de Governo e prepara troca de secretários",
+    "aconteceu": "O prefeito Sandro Mabel (União Brasil) convidou o ex-prefeito de Aparecida de Goiânia Gustavo Mendanha (PRD), que ficou fora do secretariado de Daniel Vilela, para integrar o Conselho de Governo da prefeitura, segundo a coluna Giro, do O Popular, e a CBN Goiânia nesta sexta (1º). Os conselheiros atuam como colaboradores eventuais, sem vínculo nem salário, mas podem receber ajuda de custo em missões da prefeitura. Mendanha declarou apoio à reeleição de Mabel na segunda (28), no Paço. Mabel também avalia os secretários e discute uma nova pasta para cuidar das licitações e possíveis fusões; entre quatro e cinco integrantes do primeiro escalão podem mudar, mas, segundo O Popular, a nova equipe só deve ser fechada mais adiante.",
+    "importa": "Para a colunista Fabiana Pulcinelli, da CBN, a aproximação busca reforçar a base de Mabel para 2028 num momento de atrito com o ex-governador Ronaldo Caiado (PSD), que transferiu o domicílio eleitoral para Goiânia. Mabel chega à metade do mandato com avaliações divergentes: 54,3% de aprovação no Instituto Directa e 56,3% de desaprovação no Paraná Pesquisas, em dezembro.",
+    "observar": "O anúncio das trocas no secretariado e a reação dos partidos da base na Câmara.",
+    "afeta": "Ainda não muda nada no dia a dia, mas as trocas podem mexer no ritmo de áreas como assistência social, licitações de obras e serviços da prefeitura em 2027.",
+    "fontes": [
+     {
+      "nome": "O Popular (Giro)",
+      "url": "https://opopular.com.br/opiniao/coluna-giro/mabel-convida-mendanha-para-conselho-de-governo-1.3497074"
+     },
+     {
+      "nome": "CBN Goiânia",
+      "url": "https://cbngoiania.com.br/tarde-cbn/mabel-convida-gustavo-mendanha-para-conselho-da-prefeitura-de-goiania-em-meio-a-atritos-com-caiado-1.3497100"
+     },
+     {
+      "nome": "Tribuna do Planalto",
+      "url": "https://tribunadoplanalto.com.br/prefeitos-de-goiania-aparecida-e-anapolis-preparam-reformas-administrativas-para-2027/"
+     }
+    ]
    },
    {
     "id": "go-loa-estado",
@@ -564,6 +729,7 @@
     "aconteceu": "O governo de Goiás publicou a Lei Orçamentária de 2027 (Lei 24.723), sancionada pelo governador Daniel Vilela (MDB), com receitas e despesas de R$ 54,3 bilhões, segundo o Transmissão Política na quinta (31). São R$ 35,27 bilhões do orçamento fiscal, R$ 17,64 bilhões da seguridade social, que inclui a saúde, e R$ 1,38 bilhão de investimentos das estatais não dependentes; a reportagem não menciona vetos. O texto, aprovado pela Alego em 21 de dezembro por 29 votos a 1, com o voto contrário de Antônio Gomide (PT), manteve a proposta original do governo, sem as emendas do relator que reforçavam a UEG.",
     "importa": "A oposição e a universidade reclamam de pouco dinheiro para o custeio da UEG; o governo nega cortes, diz que o orçamento total da universidade sobe 1,47% e promete suplementação. A lei autoriza o Executivo a abrir créditos suplementares ao longo do ano, com fontes como excesso de arrecadação e superávit de 2026.",
     "observar": "A divulgação dos anexos detalhados pela Secretaria da Economia e a negociação sobre as bolsas dos estudantes da UEG.",
+    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícias, rodovias e da UEG em 2027, o primeiro ano do novo mandato de Vilela.",
     "fontes": [
      {
       "nome": "Transmissão Política",
@@ -577,35 +743,7 @@
       "nome": "Jornal Opção",
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/alego-aprova-orcamento-de-r-543-bilhoes-para-2027-em-sessao-extraordinaria-e-mantem-texto-original-do-governo-907069/"
      }
-    ],
-    "afeta": "Define o dinheiro de hospitais estaduais, escolas, polícias, rodovias e da UEG em 2027, o primeiro ano do novo mandato de Vilela."
-   },
-   {
-    "id": "go-loa-goiania",
-    "nivel": "media",
-    "regiao": "Goiânia",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Mabel sanciona orçamento de R$ 11,7 bilhões de Goiânia para 2027, com seis vetos",
-    "aconteceu": "O prefeito Sandro Mabel (União Brasil) sancionou na quarta (30) a Lei Orçamentária de 2027 (Lei 11.790/2026), com receitas e despesas de R$ 11,739 bilhões, sendo R$ 7,567 bilhões do orçamento fiscal e R$ 4,171 bilhões da seguridade social, segundo o Jornal Opção. Mabel vetou integralmente seis artigos, do 17 ao 22; a reportagem não informa o conteúdo dos artigos vetados nem a justificativa. A lei mantém a autorização para a prefeitura abrir créditos suplementares por decreto de até 23% do orçamento, cerca de R$ 2,7 bilhões, e vale a partir desta sexta (1º). Saúde (R$ 2,414 bilhões) e Educação (R$ 2,412 bilhões) têm as maiores fatias, e os vereadores indicaram R$ 198,7 milhões em emendas impositivas.",
-    "importa": "A oposição critica a margem de 23% para remanejar o orçamento sem passar pela Câmara, segundo a CBN Goiânia. Os vetos voltam à Câmara, que pode mantê-los ou derrubá-los depois do recesso.",
-    "observar": "A publicação dos vetos no Diário Oficial, com os motivos, e a análise pela Câmara a partir de fevereiro.",
-    "fontes": [
-     {
-      "nome": "Jornal Opção",
-      "url": "https://www.jornalopcao.com.br/ultimas-noticias/mabel-sanciona-orcamento-de-r-117-bilhoes-para-goiania-em-2027-com-seis-vetos-908960/"
-     },
-     {
-      "nome": "CBN Goiânia",
-      "url": "https://cbngoiania.com.br/tarde-cbn/camara-de-goiania-aprova-orcamento-de-r-11-7-bilh-es-para-2027-1.3494692"
-     },
-     {
-      "nome": "O Popular",
-      "url": "https://opopular.com.br/politica/orcamento-de-2027-e-aprovado-pela-camara-de-goiania-com-receita-e-despesa-de-r-11-7-bilh-es-1.3494686"
-     }
-    ],
-    "afeta": "É daqui que sai o dinheiro de postos de saúde, escolas, asfalto, drenagem e do subsídio que segura a tarifa de ônibus em R$ 4,30 em 2027."
+    ]
    },
    {
     "id": "go-camara-posse-thialu",
@@ -618,6 +756,7 @@
     "aconteceu": "O vereador Thialu Guiotti (Avante), eleito por unanimidade, toma posse na presidência da Câmara de Goiânia na segunda (4), às 9h, e às 14h haverá sessão extraordinária, em pleno recesso, com quatro projetos, segundo O Hoje: o da Mesa que cria 120 cargos comissionados e dá reajuste de 12,38% aos servidores efetivos, a regularização de pequenas áreas públicas ocupadas por comércios, a permuta de um terreno municipal e mudanças na Comissão de Projetos Culturais. Se todos os cargos forem preenchidos, o custo extra será de cerca de R$ 692 mil por mês, sem encargos, segundo o Jornal Opção. Guiotti disse que a cidade não pode esperar o fim do recesso para votar projetos parados há meses.",
     "importa": "Ele promete apresentar em até 40 dias um cronograma para chamar os aprovados no concurso da Casa, que tem 62 vagas imediatas e 315 de cadastro de reserva, com prioridade sobre os comissionados, e afirma que a Câmara manterá autonomia para fiscalizar o prefeito Sandro Mabel. Guiotti sucede Romário Policarpo (Cidadania), que comandou a Casa por oito anos e vai para a Assembleia.",
     "observar": "A votação de 4 de janeiro, a posse dos suplentes em fevereiro e o fim do recesso, em 10 de fevereiro.",
+    "afeta": "A despesa extra com cargos sai do orçamento da Câmara, pago com impostos dos goianienses; quem passou no concurso da Casa deve acompanhar o cronograma prometido.",
     "fontes": [
      {
       "nome": "O Hoje",
@@ -631,8 +770,7 @@
       "nome": "Brasil em Folhas",
       "url": "https://brasilemfolhas.com.br/2026/12/thialu-guiotti-assume-camara-de-goiania-com-sessoes-extraordinarias/"
      }
-    ],
-    "afeta": "A despesa extra com cargos sai do orçamento da Câmara, pago com impostos dos goianienses; quem passou no concurso da Casa deve acompanhar o cronograma prometido."
+    ]
    },
    {
     "id": "go-habite-se",
@@ -641,10 +779,11 @@
     "paises": [
      "go"
     ],
-    "titulo": "Acabou a transição: cartórios de Goiânia exigem o Habite-se a partir de 4 de janeiro",
+    "titulo": "Cartórios de Goiânia passam a exigir o Habite-se a partir de segunda (4)",
     "aconteceu": "Terminou na quarta (30) o prazo para proprietários de imóveis em Goiânia garantirem a dispensa temporária do Certificado de Conclusão de Obra, o Habite-se, na averbação de construções nos cartórios, segundo a Prensa Mercosur e O Hoje. Pela regra de transição, certidões de dados cadastrais emitidas até a quarta, ou depois dela a partir de pedidos de alteração cadastral protocolados na Secretaria da Fazenda até aquele dia, ainda poderão ser usadas sem o documento. A partir de 4 de janeiro, o Habite-se passa a ser exigido nos cartórios de registro de imóveis da capital.",
     "importa": "A exigência busca regularizar o cadastro imobiliário, mas pode encarecer e atrasar a venda ou o financiamento de imóveis com construções não regularizadas. O protocolo sozinho não basta: é preciso levar ao cartório a certidão emitida pela Sefaz. A lei federal prevê dispensa para alguns casos, como certas construções residenciais de baixa renda.",
     "observar": "Como os cartórios vão aplicar a regra a partir de 4 de janeiro e se a prefeitura volta a mexer no prazo, já adiado duas vezes.",
+    "afeta": "Quem protocolou o pedido até a quarta (30) deve acompanhar a emissão da certidão na Sefaz; quem não protocolou vai precisar do Habite-se para registrar a construção em cartório a partir de 4 de janeiro.",
     "fontes": [
      {
       "nome": "Prensa Mercosur",
@@ -654,35 +793,7 @@
       "nome": "O Hoje",
       "url": "https://ohoje.com/2026/11/11/goiania-exigira-habite-se-para-averbacao-de-construcoes-a-partir-de-janeiro-de-2027/"
      }
-    ],
-    "afeta": "Quem protocolou o pedido até a quarta (30) deve acompanhar a emissão da certidão na Sefaz; quem não protocolou vai precisar do Habite-se para registrar a construção em cartório a partir de 4 de janeiro."
-   },
-   {
-    "id": "go-mabel-reforma",
-    "nivel": "media",
-    "regiao": "Goiânia",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Mabel avalia secretários e prepara reforma no Paço para a segunda metade do mandato",
-    "aconteceu": "O prefeito Sandro Mabel (União Brasil) dedica os últimos dias de dezembro a avaliar o desempenho de cada secretário e discute a criação de uma nova secretaria para melhorar a gestão, sobretudo das licitações, além de possíveis fusões de pastas, segundo a Tribuna do Planalto, com base em reportagens do Jornal Opção. Entre quatro e cinco integrantes do primeiro escalão podem ser trocados, e a pasta da Mulher, Assistência Social e Direitos Humanos, comandada por Erizânia Freitas, está entre as que podem mudar; nenhuma troca foi anunciada oficialmente. Mabel completou 68 anos na quinta (31) e recebeu nesta semana apoio de Gustavo Mendanha e de Thialu Guiotti a uma eventual candidatura à reeleição em 2028. Em vídeo de fim de ano publicado na quinta (31), Mabel disse ter encontrado a prefeitura com dívidas acima de R$ 5 bilhões e comemorou superávit de mais de R$ 1 bilhão e a melhora na limpeza da cidade, segundo a Tribuna do Planalto.",
-    "importa": "A reforma define quem vai tocar as obras e os serviços prometidos até 2028. Mabel chega ao fim do segundo ano com 54,3% de aprovação no Instituto Directa, mas outros institutos mostram números menos favoráveis, como o Paraná Pesquisas, que registrou 56,3% de desaprovação em dezembro.",
-    "observar": "O anúncio das trocas no secretariado e a reação dos partidos da base na Câmara.",
-    "fontes": [
-     {
-      "nome": "Tribuna do Planalto",
-      "url": "https://tribunadoplanalto.com.br/prefeitos-de-goiania-aparecida-e-anapolis-preparam-reformas-administrativas-para-2027/"
-     },
-     {
-      "nome": "Transmissão Política",
-      "url": "https://transmissaopolitica.com.br/cidades/2026/12/29/sandro-mabel-apoio-politico-paco-municipal-reeleicao-2028/"
-     },
-     {
-      "nome": "Tribuna do Planalto",
-      "url": "https://tribunadoplanalto.com.br/mabel-diz-que-goiania-esta-mais-limpa-ja-temos-ate-canteiro-de-flores/"
-     }
-    ],
-    "afeta": "Ainda não muda nada no dia a dia, mas as trocas podem afetar o ritmo de áreas como assistência social, licitações de obras e serviços da prefeitura em 2027."
+    ]
    },
    {
     "id": "go-reveillon-servicos",
@@ -691,10 +802,11 @@
     "paises": [
      "go"
     ],
-    "titulo": "Feriado de Ano-Novo: repartições fechadas, saúde em plantão e Mutirama aberto à noite",
-    "aconteceu": "Com o feriado desta sexta (1º), a maior parte das repartições municipais e estaduais fica fechada, e o expediente da prefeitura volta na segunda (4), segundo a Prefeitura de Goiânia. Unidades do Vapt Vupt, do Detran-GO e da AGR fecham em 31 de dezembro e 1º de janeiro, o Procon Goiás volta em 4 de janeiro e a Ceasa mantém a venda de produtos, segundo O Hoje. Cais, UPAs e o Pronto Socorro Psiquiátrico funcionam 24 horas, os oito Centros Municipais de Vacinação abrem das 8h às 18h, a coleta de lixo segue normal e o Atende Fácil só reabre na segunda. O Parque Mutirama abre de hoje a domingo (3), das 18h às 23h, segundo o Encontra Goiânia.",
-    "importa": "Quem precisa resolver pendências em órgãos públicos terá de esperar até 4 de janeiro. Nos shoppings, em 1º de janeiro, só a praça de alimentação abre, das 12h às 22h, segundo O Hoje.",
-    "observar": "O movimento nas unidades de saúde durante o calor do feriado.",
+    "titulo": "Fim de semana: saúde em plantão, Mutirama à noite e repartições só na segunda",
+    "aconteceu": "Depois do feriado desta sexta (1º), a maior parte das repartições municipais e estaduais só reabre na segunda (4), quando volta o expediente da prefeitura, segundo a Prefeitura de Goiânia. Unidades do Vapt Vupt, do Detran-GO e da AGR e o Atende Fácil também voltam na segunda; o Procon Goiás retoma o atendimento no dia 4, segundo O Hoje. Cais, UPAs e o Pronto Socorro Psiquiátrico funcionam 24 horas, e a coleta de lixo segue normal. O Parque Mutirama abre até domingo (3), das 18h às 23h, segundo o Encontra Goiânia.",
+    "importa": "Quem precisa resolver pendências em órgãos públicos terá de esperar até segunda, quando também passam a valer novas regras, como a exigência do Habite-se nos cartórios.",
+    "observar": "O movimento nas unidades de saúde durante o calor do fim de semana.",
+    "afeta": "Em emergência, procure Cais e UPAs, abertos 24 horas; Atende Fácil, Vapt Vupt e Detran só voltam na segunda, 4 de janeiro.",
     "fontes": [
      {
       "nome": "Prefeitura de Goiânia",
@@ -708,8 +820,7 @@
       "nome": "Encontra Goiânia",
       "url": "https://www.encontragoiania.com/feriado-de-reveillon-em-goiania-veja-o-que-funciona/"
      }
-    ],
-    "afeta": "Em emergência, procure Cais e UPAs, abertos 24 horas; Atende Fácil, Vapt Vupt e Detran só voltam na segunda, 4 de janeiro."
+    ]
    },
    {
     "id": "go-alego-presidencia",
@@ -722,6 +833,7 @@
     "aconteceu": "O deputado estadual eleito e vereador de Goiânia Lucas Kitão (Mobiliza), escolhido por Daniel Vilela para a Secretaria de Esporte e Lazer a partir de 6 de janeiro, vai deixar temporariamente o cargo no fim do mês para tomar posse na Assembleia em 1º de fevereiro e votar em Issy Quinan (MDB) para a presidência da Casa, segundo a Folha Z. Depois da votação, ele se licencia e volta à secretaria, e a vaga fica com o suplente Major Eldecirio. Issy reúne 34 dos 41 deputados eleitos, segundo o Transmissão Política e o Mais Goiás; Jamil Calife (PP) mantém a candidatura.",
     "importa": "Com apoio de quase toda a Casa, Issy deve suceder Bruno Peixoto, que vai para a Câmara dos Deputados, e a base de Vilela tende a controlar a Mesa e as comissões que votam orçamento e projetos do governo. A legislatura que termina promulgou 16 emendas à Constituição estadual, igualando o recorde da Casa, segundo a coluna Giro, do O Popular.",
     "observar": "A posse e a eleição da Mesa em 1º de fevereiro e se Issy chega à unanimidade com o apoio do PT.",
+    "afeta": "Não muda nada no dia a dia agora, mas define quem vai comandar a votação do orçamento, dos impostos e dos projetos estaduais nos próximos dois anos.",
     "fontes": [
      {
       "nome": "Folha Z",
@@ -735,31 +847,7 @@
       "nome": "O Popular (Giro)",
       "url": "https://opopular.com.br/opiniao/coluna-giro/alego-iguala-recorde-de-emendas-constitucionais-na-ultima-legislatura-1.3496466"
      }
-    ],
-    "afeta": "Não muda nada no dia a dia agora, mas define quem vai comandar a votação do orçamento, dos impostos e dos projetos estaduais nos próximos dois anos."
-   },
-   {
-    "id": "go-inflacao-goiania",
-    "nivel": "baixa",
-    "regiao": "No seu bolso",
-    "paises": [
-     "go"
-    ],
-    "titulo": "Goiânia fecha 2026 com a maior prévia de inflação entre 11 áreas do IBGE",
-    "aconteceu": "Pelo IPCA-15, a prévia da inflação divulgada pelo IBGE em 23 de dezembro, os preços em Goiânia subiram 6,29% em 12 meses, o maior índice entre as 11 áreas pesquisadas no país, contra 5,08% na média nacional, segundo o Enquanto Isso em Goiás. Só em dezembro, a alta na capital foi de 1,14%, quase o dobro dos 0,67% do Brasil. Em novembro, Goiânia já tinha registrado a maior alta de alimentos e bebidas entre as áreas pesquisadas, 2,33%, segundo o Mais Goiás.",
-    "importa": "A inflação acima da média corrói mais rápido o poder de compra de quem mora na capital, sobretudo das famílias de menor renda, que gastam mais com comida.",
-    "observar": "O IPCA fechado de dezembro, que o IBGE divulga em janeiro.",
-    "fontes": [
-     {
-      "nome": "Enquanto Isso em Goiás",
-      "url": "https://www.enquantoissoemgoias.com/noticia/5103/goiania/goias-brasil-mundo/goiania-fecha-2026-com-a-maior-inflacao-entre-as-11-areas-pesquisadas-pelo-ibge.html"
-     },
-     {
-      "nome": "Mais Goiás",
-      "url": "https://www.maisgoias.com.br/cidades/goiania/alimentos-e-bebidas-sobem-233-em-goiania-maior-alta-entre-areas-pesquisadas-pelo-ibge/"
-     }
-    ],
-    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter."
+    ]
    },
    {
     "id": "go-ipva-2027",
@@ -772,6 +860,7 @@
     "aconteceu": "A Secretaria da Economia de Goiás divulgou o calendário do IPVA 2027, com vencimentos no dia 15 de cada mês para todos os finais de placa. Quem pagar em cota única até 15 de janeiro tem desconto de 8%, que pode ser somado ao do programa Nota Fiscal Goiana, de até 10%; o imposto pode ser parcelado em até dez vezes, conforme o final da placa.",
     "importa": "Para quem tem carro ou moto, a primeira decisão de 2027 é escolher entre o desconto à vista e o parcelamento, já que a cota única e a primeira parcela vencem no mesmo dia.",
     "observar": "A consulta aos valores venais e às guias no site da Economia e do Detran-GO.",
+    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana.",
     "fontes": [
      {
       "nome": "Governo de Goiás",
@@ -781,16 +870,33 @@
       "nome": "Mais Goiás",
       "url": "https://www.maisgoias.com.br/cidades/goiania/ipva-2027-em-goias-pode-ter-descontos-acumulados-de-ate-18-entenda-o-calculo/"
      }
+    ]
+   },
+   {
+    "id": "go-inflacao-goiania",
+    "nivel": "baixa",
+    "regiao": "No seu bolso",
+    "paises": [
+     "go"
     ],
-    "afeta": "Quem tem veículo pode economizar 8% pagando tudo até 15 de janeiro, ou mais com crédito na Nota Fiscal Goiana."
+    "titulo": "Goiânia fecha 2026 com a maior prévia de inflação entre 11 áreas do IBGE",
+    "aconteceu": "Pelo IPCA-15, a prévia da inflação divulgada pelo IBGE em 23 de dezembro, os preços em Goiânia subiram 6,29% em 12 meses, o maior índice entre as 11 áreas pesquisadas no país, contra 5,08% na média nacional, segundo o Enquanto Isso em Goiás. Só em dezembro, a alta na capital foi de 1,14%, quase o dobro dos 0,67% do Brasil. Em novembro, Goiânia já tinha registrado a maior alta de alimentos e bebidas entre as áreas pesquisadas, 2,33%, segundo o Mais Goiás.",
+    "importa": "A inflação acima da média corrói mais rápido o poder de compra de quem mora na capital, sobretudo das famílias de menor renda, que gastam mais com comida.",
+    "observar": "O IPCA fechado de dezembro, que o IBGE divulga em janeiro.",
+    "afeta": "Na prática, a mesma compra no supermercado e as contas da casa ficaram, em média, mais de 6% mais caras em um ano em Goiânia, acima do reajuste que muitos salários vão ter.",
+    "fontes": [
+     {
+      "nome": "Enquanto Isso em Goiás",
+      "url": "https://www.enquantoissoemgoias.com/noticia/5103/goiania/goias-brasil-mundo/goiania-fecha-2026-com-a-maior-inflacao-entre-as-11-areas-pesquisadas-pelo-ibge.html"
+     },
+     {
+      "nome": "Mais Goiás",
+      "url": "https://www.maisgoias.com.br/cidades/goiania/alimentos-e-bebidas-sobem-233-em-goiania-maior-alta-entre-areas-pesquisadas-pelo-ibge/"
+     }
+    ]
    }
   ],
   "agenda": [
-   {
-    "data": "1º jan (hoje)",
-    "item": "Feriado de Ano-Novo; começa o mandato de Thialu Guiotti na presidência da Câmara de Goiânia (posse formal na segunda, 4); entram em vigor o orçamento municipal de 2027 (Lei 11.790/2026), o orçamento estadual (Lei 24.723) e as novas regras do Código Tributário de Goiânia (IPTU Social, taxa do lixo); novo salário mínimo de R$ 1.743",
-    "regiao": "Goiânia / Goiás"
-   },
    {
     "data": "2 jan",
     "item": "Fim previsto do aviso vermelho de onda de calor do Inmet",
